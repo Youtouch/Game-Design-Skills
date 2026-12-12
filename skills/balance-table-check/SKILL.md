@@ -33,6 +33,8 @@ Design audit of a stat table. Output: a findings list with numeric evidence, a s
 |---|---|---|---|---|---|
 | 1 | Dominated | Short Bow | Long Bow ≥ on all modeled stats at the same cost | high | give Short Bow a niche (draw speed, ammo) |
 
+For starting asymmetry (who goes first, seats, sides) and its compensation: [turn-order.md](turn-order.md).
+
 Worked example with the helper's output: [example.md](example.md) (table: [example.csv](example.csv)).
 
 ## Pitfalls

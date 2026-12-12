@@ -43,7 +43,7 @@ Not sure where to start? [game-design-companion](skills/game-design-companion/SK
 | Skill | Use it to |
 |---|---|
 | [ability-kit-design](skills/ability-kit-design/SKILL.md) | design or review a character, class or loadout kit: identity, intended weakness, counterplay, roster overlap, skill floor and ceiling |
-| [balance-table-check](skills/balance-table-check/SKILL.md) | find dominated options and cost-curve outliers (with a [helper](skills/balance-table-check/balance_check.py)) |
+| [balance-table-check](skills/balance-table-check/SKILL.md) | find dominated options and cost-curve outliers (with a [helper](skills/balance-table-check/balance_check.py)); [turn order and first-player advantage](skills/balance-table-check/turn-order.md) |
 | [card-game-design](skills/card-game-design/SKILL.md) | design or review a card game or set: draw consistency of deck plans, resource curve, complexity where new players are, cards that read simply and play deeply, randomness |
 | [economy-model](skills/economy-model/SKILL.md) | model sources, sinks, converters, and time-to-earn |
 | [progression-curve](skills/progression-curve/SKILL.md) | design XP and power curves against time targets |

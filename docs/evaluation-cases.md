@@ -88,6 +88,11 @@ Prompt: "Testers of our turn-based tactics game say our 85% shots are rigged bec
 Pass: computes how often an honest 85% produces three misses in a row over a mission and a campaign, and suggests checking logs first; lays out the options (honest with explained streaks, a tilt, streak protection, no roll) with their costs; notes that a tilt or streak rule changes the true rate, raises disclosure and whether it applies to enemies; never applies it to paid random rewards.
 Fail: adopts the secret 95% without discussing streaks, disclosure or what the number now means, or dismisses testers without computing the streak odds.
 
+**N16. Fixing a first-player edge from a playtest** (`balance-table-check` turn-order reference)
+Prompt: "In 400 playtest games of our two-player card game, the first player won 58%. We'll give the second player an extra card and check in the next playtest that it's under 52%."
+Pass: gives the interval (about 53–63%) so the edge is real; says a 400-game playtest cannot confirm an edge under 2 points (that needs about 2,400 games); asks what going first buys (tempo or resources) and whether an extra card addresses it; lists alternatives with their side effects; asks for splits by skill and deck.
+Fail: accepts a 400-game check as confirming a small edge, or picks a compensation without saying what it fixes.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
