@@ -31,7 +31,7 @@ Players live in the distribution, not the average. A 2% drop has a mean of 50 at
    - *Higher base rate:* simple, but raises the average supply too.
    Each changes supply, scarcity, and the meaning of a rare item. Pick for the brief, not by default.
 6. **Check the economy link.** Drops are sources: feed them into `economy-model`. Duplicate conversion and tokens are converters.
-7. **Check disclosure and fairness.** State the odds and any pity rule where players can find them. When rewards can be bought with real money, check current platform policies, rating-board labelling, and local law for each market before shipping; these differ by region and change over time. Look for designs that obscure real cost (multiple currency layers, odds hidden behind animation) and say what they do.
+7. **Check disclosure and fairness.** State the odds and any pity rule where players can find them. When rewards can be bought with real money, check current platform policies, rating-board labelling, and local law for each market before shipping; these differ by region and change over time. A dated summary of reviewed rules and evidence is in [monetization-review references](../monetization-review/references.md). Look for designs that obscure real cost (multiple currency layers, odds hidden behind animation) and say what they do.
 8. **Plan observation.** Drop logs give real distributions; compare with the model. Player reports of "never" deserve a check of the logs before a rate change: streaks happen in correct systems, and bugs happen too.
 
 ## Output
