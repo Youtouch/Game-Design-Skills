@@ -16,7 +16,7 @@ Players live in the distribution, not the average. A 2% drop has a mean of 50 at
 
 ## Procedure
 
-1. **Write the process exactly.** Independent rolls, drawing without replacement (shuffle bag), counters, guarantees, duplicate handling. If any of these is unknown, say so; they change every number below.
+1. **Write the process exactly.** Independent rolls, drawing without replacement (shuffle bag), counters, guarantees, duplicate handling. If any of these is unknown, say so; they change every number below. For what the items themselves carry (affixes, rarity, item power, special powers) and how much of a drop is useful: [itemization.md](itemization.md).
 2. **Compute the wait distribution,** not just the mean. Report the median and an unlucky percentile (90th, 99th). With [reward_math.py](reward_math.py):
    `python reward_math.py drop --p 0.02 --percentiles 50,90,99`
    For independent attempts, mean = 1/p and the q-th percentile is ⌈ln(1 − q) / ln(1 − p)⌉. Convert attempts to time or cost.

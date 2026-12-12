@@ -393,6 +393,11 @@ Prompt: "Our online RPG has guilds of up to 50. A weekly guild project needs 50,
 Pass: computes what median and large guilds can reach and scales targets to active members; works out time to guild levels with launch sources only; flags raids larger than most guilds and offers mixed or smaller groups; removes the link between personal quests and guild level; plans to track size distribution, churn and goal completion by size.
 Fail: raises rewards for completing the project, or plans features for the 50-member cap without checking real sizes.
 
+**N77. Every drop is junk** (`loot-table-design` itemization reference)
+Prompt: "In our action RPG, rares roll 6 affixes from a pool of 40, and a build uses about 10. A third of the pool is conditional bonuses. Players see about 300 rares an hour, and legendaries add +3 to 5% damage to one skill. Players say every drop is junk and they spend too long in the inventory. What should we change?"
+Pass: computes the chance a rare is useful with the hypergeometric distribution and turns it into useful items per hour; estimates time spent comparing; replaces or explains conditional affixes; weighs fewer, stronger affixes, a smaller pool or class-weighted drops; gives legendaries effects that change play and plans for escalation; checks where the best items come from; plans logs of pickups, equips and inventory time.
+Fail: raises drop rates or adds more affixes, or calls any change an improvement without measurement.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
