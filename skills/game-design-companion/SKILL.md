@@ -26,6 +26,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | difficulty ramps, bands, spikes | `difficulty-matrix` | `level-beat-chart` |
 | tutorials, onboarding, teaching order | `mechanic-introduction-plan` | `feedback-and-readability` |
 | players misreading or missing something | `feedback-and-readability` | `accessibility-review` |
+| HUD, menus, settings screens, navigation | `ui-and-hud` | `accessibility-review` |
 | systemic interactions, unintended combos | `systems-interaction-map` | `balance-table-check` |
 | stat tables, dominant options | `balance-table-check` | — |
 | currencies, sinks, grind | `economy-model` | `loot-table-design` |

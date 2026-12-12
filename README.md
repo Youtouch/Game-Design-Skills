@@ -34,6 +34,7 @@ Not sure where to start? [game-design-companion](skills/game-design-companion/SK
 | [mechanic-introduction-plan](skills/mechanic-introduction-plan/SKILL.md) | sequence teaching, practice, challenge, and combination |
 | [feedback-and-readability](skills/feedback-and-readability/SKILL.md) | specify signs and feedback across channels, with priority and timing |
 | [game-feel](skills/game-feel/SKILL.md) | specify movement, jump arcs, forgiveness windows, and camera as parameters tied to level metrics |
+| [ui-and-hud](skills/ui-and-hud/SKILL.md) | plan HUD and menus by information need, placement, flows and input navigation; heuristic pass |
 | [systems-interaction-map](skills/systems-interaction-map/SKILL.md) | map systemic interactions, trace chains and loops, protect forbidden outcomes |
 
 **Numbers: balance, economy, progression, chance**
@@ -78,6 +79,7 @@ graph LR
   atom --> matrix[difficulty-matrix] --> intro[mechanic-introduction-plan]
   atom --> feedback[feedback-and-readability]
   atom --> feel[game-feel] --> metrics
+  feedback --> ui[ui-and-hud]
   loop --> econ[economy-model]
   econ --> loot[loot-table-design]
   econ --> prog[progression-curve]
