@@ -1,6 +1,6 @@
 # Failure cost, checkpoints and retries
 
-What a failure takes from the player, where they start again, and how fast. McMillen treats the penalty as one of two factors of difficulty, with the chance of failing: the same jump is a different challenge when missing it costs one second or two minutes. Applies to any game with a fail state, and to games deciding whether to have one.
+What a failure takes from the player, where they start again, and how fast. McMillen treats the penalty as one of two factors of difficulty, with the chance of failing: the same jump is a different challenge when missing it costs one second or two minutes. Applies to any game with a fail state, and to games deciding whether to have one. Saves, reloading and quitting are in [saving](saving.md).
 
 ## What the sources support
 

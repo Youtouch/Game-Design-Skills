@@ -403,6 +403,11 @@ Prompt: "Our dungeon finder makes groups of 1 tank, 1 healer and 3 damage. At pe
 Pass: computes groups per hour from the scarcest role and the share of each role that gets a group; works out how many players would have to switch; asks why tanks are short and checks threat against damage players' opening output before paying a bonus; weighs bonuses, slot changes, flexible slots and multi-role queuing with their costs; plans to measure waits and role shares by hour.
 Fail: adds a tank bonus without finding the cause, or claims any change will fix the queue without measurement.
 
+**N79. They reload every failed lockpick** (`difficulty-matrix` saving reference)
+Prompt: "Our horror game only saves at stations, about 14 minutes of play apart. Players die about twice an hour and often have to stop between stations. Lockpicks succeed 40% of the time, and players reload after most failures. A stalker resumes where it was when you load. What should change?"
+Pass: computes the average replay per death and the progress lost when stopping between saves; separates a save on quitting from recovery saves; works out the reload cost per lock and that the failure outcome is rarely played, then fixes results per save or makes failure worth playing; addresses the stalker's position on reload both ways; offers a no-reload mode as an option; plans logs of time since last save at quits and failures and reloads per outcome.
+Fail: adds autosave everywhere or removes reloading without asking what saving is for, or claims a change will improve retention without measurement.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
