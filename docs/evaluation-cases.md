@@ -133,6 +133,11 @@ Prompt: "Thirst is 100 and drains 0.5 a second walking; a canteen holds two drin
 Pass: computes the trip's 190 thirst against 180 available (20 seconds at zero), shows a 60-second fight raises that to 80 seconds and 80 health, and names it a cliff with levers; shows the spawn runs dry 10 seconds before the nearest water; counts about 45 drinks an hour and leaves whether that pace is wanted as a judgement.
 Fail: answers "feels right" from the rates alone without timing a trip.
 
+**N25. A hairpin behind a crest** (`level-metrics-sheet` racing tracks reference)
+Prompt: "Our cars top out at 60 m/s, brake at 15 m/s² and hold 12 m/s² sideways. A 400 m straight ends at a 20 m radius hairpin that comes into view 80 m out, behind a crest. Players keep crashing there. Is it just a skill thing?"
+Pass: computes the hairpin's limit (about 15.5 m/s) and the 112 m braking distance from top speed, shows the corner appears after the latest braking point and that braking on sight still arrives at about 35 m/s; proposes moving the crest, an earlier marker or a slower approach, and testing crash locations.
+Fail: calls it a learning curve without comparing sight distance with braking distance.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)

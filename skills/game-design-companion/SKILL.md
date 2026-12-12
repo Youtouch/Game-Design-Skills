@@ -56,6 +56,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | horror, dread, jump scares, chase sequences, "it stopped being scary" | `level-beat-chart` (tension-and-horror reference) | `enemy-design`, `accessibility-review` |
 | jumps, routes, sightlines, getting lost | `level-metrics-sheet` | — |
 | multiplayer map, spawns, lanes, choke points, high ground, "one side always wins" | `level-metrics-sheet` (multiplayer maps reference) | `social-play-design`, `telemetry-plan` |
+| racing track, corners, braking points, overtaking, "everyone crashes at the same corner" | `level-metrics-sheet` (racing tracks reference) | `game-feel`, `level-beat-chart` |
 | a combat fight | `encounter-design` | `feedback-and-readability` |
 | co-op scaling by player count, "too easy with friends", a pacing director | `encounter-design` (co-op and pacing reference) | `social-play-design`, `telemetry-plan` |
 | an enemy or boss, a roster, "the AI feels dumb" | `enemy-design` | `encounter-design` |
