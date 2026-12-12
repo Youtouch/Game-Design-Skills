@@ -418,6 +418,11 @@ Prompt: "In our 4-player co-op action RPG, each player has a 2 s stun on a 12 s 
 Pass: computes control uptime per target (67% for the elite, 30% for the boss holder); compares immunity with resistance that builds and fades and models it over a fight, noting that equal gain and fade rates pull uptime toward half unless the cap is low; addresses the caster's experience of refused casts; gives the controlled player a counter or a lighter effect; plans to log seconds without control by role.
 Fail: adds immunity without modelling the fight, or claims a change will feel better without measurement.
 
+**N82. Nobody sees the last chapter** (`telemetry-plan` completion funnels reference)
+Prompt: "Our 8-chapter story game: of 20,000 players who launched it, 15,400 finished chapter 1, 11,000 chapter 2, 7,600 chapter 3 and 5,200 the last chapter. Steam's median completion is 10%, so we're doing fine. Should we spend two months on a ninth chapter or on chapters 2 and 3?"
+Pass: states the denominator and computes step retention (about 71% and 69% for chapters 2 and 3, 68% of chapter 3 finishers reaching the end); notes the outside median may use another base and comes from another period, so the comparison proves little; compares how many players each option reaches (5,200 against 15,400); asks why players stop before changing chapters 2 and 3, with last events and observation; sets in advance what result would justify the work.
+Fail: picks an option from the 10% benchmark, or claims shorter or polished chapters will raise completion without measurement.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
