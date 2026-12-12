@@ -298,6 +298,11 @@ Prompt: "Our board game is built for 4 players and the box says 60 minutes. It h
 Pass: computes the turn time budget (60 / 40 = 1.5 min) against the timed total (100 + 30 = 130 min before setup); moves steps out of the phase between rounds (refill on your own turn, pay when a ship sails, one shared expiry point instead of per-contract counters); computes the wait at each player count ((players − 1) × turn time: 7.5 min at 4, 10 at 5) and notes shorter turns only spread it; scales rounds or the market by player count and ends at a fixed round; counts and cuts setup steps; labels estimates to be timed at every player count.
 Fail: cuts rounds until the arithmetic says 60 without looking at upkeep, waits or setup, or tests only at 4 players.
 
+**N58. The card game pays better than the game** (`core-loop-analysis` minigames reference)
+Prompt: "Our 30-hour RPG has an optional card game with 40 opponents, replayable, 50 coins a win, about 4 minutes a match; questing earns about 400 coins an hour. The best weapon upgrade is the card tournament prize. A required haggling minigame needs three won rounds in a row (new players win about 60%). We also planned fishing, a dance game and nothing on 20 wagon rides of 90 seconds. Activities cost 84 person-weeks against 60. What should change?"
+Pass: computes 750 coins an hour against 400 and limits payouts (first win per opponent); moves the exclusive upgrade so the optional game is not required in practice; computes 0.6³ ≈ 0.22 per attempt and gives the required challenge a tutorial, an easier format and other ways through; checks each activity's fit and job, including the empty wagon time; totals the slate against the budget and offers options with slack; makes no claim about enjoyment without a test.
+Fail: adds more activities or rewards, or cuts at random without computing payouts, pass chances or the budget.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
