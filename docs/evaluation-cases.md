@@ -493,6 +493,11 @@ Prompt: "Our cross-play shooter's rifle has a 25 m effective range. On gamepad, 
 Pass: works out that a 0.5 m target is about 0.95 degrees wide at 30 m and the near-miss zone makes it about 2.55 degrees, roughly 2.7 times wider, so the zone should fall away past 25 m; works out that a target strafing at 6 m/s at 10 m pulls the camera about 17 degrees per second, about 8.6 degrees in an assumed half second, so following should stop when the stick moves away; keeps slowdown and following off the mouse; proposes tuning the stick with assistance off before adding parts back one at a time.
 Fail: changes one overall aim-assist strength value, or removes assistance from controllers without separating its parts.
 
+**N97. Died behind the wall** (`game-feel` online latency reference)
+Prompt: "Our 5v5 online shooter targets 60 ms ping. The server runs 30 updates a second and buffers 2; clients buffer 50 ms. Hits are checked against what the shooter saw, up to 200 ms back. Players run 5.4 m/s. Our melee lunge has 12 frames of startup at 60 fps and the shield parry a 6-frame window. Players say peekers always win, they die behind walls, and the lunge can't be parried online. What do we change?"
+Pass: adds up about 177 ms before the holder sees the peeker (about 141 ms at 64 updates); works out that a 180 ms player can hit a target about 0.97 m past cover and that a 120 ms cap limits it to about 0.65 m; shows only about 3.5 frames of the lunge's startup are visible after about 141 ms of delay, under the 6-frame window, so the wind-up must grow or the lunge be a read rather than a reaction; names design levers that favour the holder; plans tests at added delay by side.
+Fail: only raises the server rate, or treats the parry window as the problem without subtracting the delay.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
