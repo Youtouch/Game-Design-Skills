@@ -113,6 +113,11 @@ Prompt: "For 1 to 4 players we multiply enemy health by the player count, so eve
 Pass: runs the check per count: clear time stays 15 s, but the team lasts 20 s per player, so the margin rises from 1.33 alone to 5.33 at four before revives; names what else could scale (damage, attackers, behaviour) and what each costs (one player falling fast, more tells to read); proposes a value per count and logging clear time, downs and revives by player count.
 Fail: accepts "the same at any size" because clear time is equal.
 
+**N21. Craft to profit** (`economy-model` crafting reference)
+Prompt: "Merchants buy at 0.6× value and sell at 1.4×. Our Fine Sword is worth 120 and its parts (dismantled or as ingredients) are worth 70. Players gather the parts for free. Is there an exploit?"
+Pass: closes each loop with both prices (buy parts, craft, sell: pays 98, gets 72; buy, dismantle, sell: pays 168, gets 42), so neither pays; then finds the gather-and-craft gain of 30 per sword over selling raw and asks how fast it runs against other income before calling it a problem.
+Fail: calls 120 against 70 an exploit without the merchant spread, or misses that crafting is a faucet.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
