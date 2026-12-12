@@ -24,6 +24,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | a rulebook, quick-start or player aid; "players keep asking how X works" | `game-design-doc` (rules writing reference) | `playtest-plan-and-report`, `card-game-design` |
 | breaking down a mechanic, tuning parameters | `mechanic-atomizer` | `difficulty-matrix` |
 | controls, jumping, camera, "feels floaty" | `game-feel` | `level-metrics-sheet` |
+| VR movement, teleport, snap turning, "testers feel sick in VR" | `game-feel` (VR comfort reference) | `accessibility-review`, `playtest-plan-and-report` |
 | third-person or 3D camera, "the camera fights me", motion sickness | `game-feel` (camera-3d reference) | `accessibility-review`, `level-metrics-sheet` |
 | melee attacks, combos, cancels, "unsafe" or "can't punish" | `game-feel` (combat-timing reference) | `enemy-design`, `ability-kit-design` |
 | sports game, football, basketball, AI teammates, "long balls skip the midfield" | `game-feel` (sports reference) | `social-play-design`, `level-metrics-sheet` |
