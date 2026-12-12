@@ -63,7 +63,7 @@ Not sure where to start? [game-design-companion](skills/game-design-companion/SK
 | [companion-design](skills/companion-design/SKILL.md) | design allies, pets and escorts: job in play and story, burden, what it must never take from the player, rule bends, presence |
 | [puzzle-design](skills/puzzle-design/SKILL.md) | prove solvability, find unintended solutions and soft-locks, write hint ladders ([deduction games](skills/puzzle-design/deduction.md)) |
 | [procedural-generation](skills/procedural-generation/SKILL.md) | specify a generator's purpose, guarantees, intent metrics and expressive range; seeds and player evaluation |
-| [quest-design](skills/quest-design/SKILL.md) | structure quests and trace branch state for dead ends and lost content |
+| [quest-design](skills/quest-design/SKILL.md) | structure quests and trace branch state for dead ends and lost content ([side quests](skills/quest-design/side-quests.md)) |
 | [narrative-design](skills/narrative-design/SKILL.md) | fit story to play: rules against fiction, delivery channels, choice structure and its content cost |
 
 **Review and evidence**

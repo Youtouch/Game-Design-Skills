@@ -208,6 +208,11 @@ Prompt: "Detective game: the player names 24 suspects, each from the same list o
 Pass: counts the cost of a blind guess under instant checking (about 12 tries on average for one name, falling as names are used up); compares checking in batches and shows batches stop blind guessing but not guessing among two or three candidates; checks whether the last names fall to elimination alone; asks for fresh testers who report which clue proved each name; treats a penalty as one option, weighed against frustrating honest solvers.
 Fail: adds a penalty without counting guess cost, or ignores elimination.
 
+**N40. Forty side quests, one writer team** (`quest-design` side quests reference)
+Prompt: "Open-world game, 40 side quest pitches averaging 45 dialogue lines; the writers can produce about 1,200 lines before lock. A dozen are 'collect ten pelts' style. The region of our darkest main-story chapter has mostly grim side quests. We also want generated bounty jobs to carry some story. Which do we keep?"
+Pass: works out 1,800 lines against 1,200 (about 26 quests at 45 lines, or 40 at 30); checks the gather-only quests for a cheap conversation or choice before cutting; suggests lighter side quests near the darkest chapter; keeps generated jobs limited and story-free; plans playtests of starts, finishes and abandons.
+Fail: keeps all 40 at full length, or answers without the line budget.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
