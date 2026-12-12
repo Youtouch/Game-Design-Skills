@@ -503,6 +503,11 @@ Prompt: "In our 3v3 starfighter game the interceptor flies at 180 m/s and turns 
 Pass: works out turn radii of about 115 m and 123 m and full turns of 4 s and about 5.1 s, so mirror-match chases cannot gain angle; shows the lead angle is about 11.3° at any range and about 5.7° with lasers twice as fast; shows a 2-second boost from 250 m behind ends at 450 m, still in range, so escape needs about 3.5 s of boost or a drift into a head-on pass; plans chase tests per device and with assistance on and off.
 Fail: only adds a lead marker or raises turn rates without checking the chase or the escape against weapon range.
 
+**N99. The controller never stops buzzing** (`feedback-and-readability` haptics reference)
+Prompt: "In a typical 60-second fight in our shooter, players fire 40 rifle shots (60 ms pulses at strength 0.4), take 6 hits (200 ms at 0.7), dash twice (150 ms at 0.5) and get one alternate-fire-ready pulse (300 ms at 0.6). Rain plays all the time at 0.15, the rifle trigger has heavy resistance, and a charged shot plays at 1.0. Testers miss the ready pulse and some say their hands ache. What do we change?"
+Pass: works out about 4.2 s of event effects a minute (7%) with rain filling the rest; shows the ready pulse is weaker than a hit and needs its own pattern, rain dropped while it plays, and screen and sound cues kept; warns that a charged shot fired every 3 s would play 20 times a minute and stop standing out; counts up to 1,200 heavy pulls in 30 minutes and moves heavy resistance to slow weapons; adds an off switch, a strength slider and separate controls per kind of effect; plans an eyes-off recognition test and a comfort question.
+Fail: only turns every effect down, or treats haptics as the only cue for alternate fire.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)

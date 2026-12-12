@@ -49,6 +49,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | educational, serious or training game; quizzes between rounds; "they love it but test scores don't move" | `educational-game-design` | `mechanic-introduction-plan`, `playtest-plan-and-report` |
 | players misreading or missing something | `feedback-and-readability` | `accessibility-review` |
 | hit chances, success odds, "the RNG is rigged" | `feedback-and-readability` (displayed-odds reference) | `loot-table-design` |
+| rumble, vibration, haptics, adaptive or resistive triggers, "the controller never stops buzzing" | `feedback-and-readability` (haptics reference) | `game-feel`, `accessibility-review` |
 | HUD, menus, settings screens, navigation | `ui-and-hud` | `accessibility-review` |
 | health bars, damage numbers, diegetic or no HUD, "players can't tell if a hit landed", "players die without knowing they were low" | `ui-and-hud` (status display reference) | `feedback-and-readability`, `accessibility-review` |
 | sound, music, cluttered mix, "play by sound" | `audio-design` | `feedback-and-readability` |
