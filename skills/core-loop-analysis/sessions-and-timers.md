@@ -17,7 +17,7 @@ Developer statements and one live experiment notice. None reports a controlled c
 ## Procedure
 
 1. **Describe the windows players have.** When and for how long they can play (a 30-second wait, a 3-minute commute, a 25-minute evening), from research or stated as assumptions. Different windows suit different parts of the game.
-2. **Measure the smallest complete session**: from opening the game to a point where stopping loses nothing. Include loading and menus. If it is longer than the shortest target window, find what can be cut or made pausable.
+2. **Measure the smallest complete session**: from opening the game to a point where stopping loses nothing. Include loading and menus. If it is longer than the shortest target window, find what can be cut or made pausable. For saving on quit and what stopping loses, see `difficulty-matrix` ([saving](../difficulty-matrix/saving.md)).
 3. **Decide what an interruption costs.** For each activity: can it be paused, is progress saved mid-way, and does a live opponent lose or win if the player leaves? Activities that cannot survive an interruption belong in the longer windows.
 4. **List every real-time timer**: what it gates, its length, how many run at once, and whether work can be queued behind it.
 5. **Count the check-ins each timer asks for.** For a player awake about 16 hours who checks in a given number of times, how much of each timer's capacity sits idle? The difference in output between a player who checks often and one who checks a few times is the pressure the timer creates.

@@ -38,6 +38,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | difficulty ramps, bands, spikes | `difficulty-matrix` | `level-beat-chart` |
 | one difficulty, no easy mode, hard action game in the style of *Dark Souls*, "players quit at the third boss" | `difficulty-matrix` (one-difficulty reference) | `enemy-design`, `social-play-design` |
 | checkpoints, lives, respawn, "dying is tedious", whether to have a fail state | `difficulty-matrix` (failure-cost reference) | `level-beat-chart`, `narrative-design` |
+| save systems, save points, autosave, save scumming, Ironman or no-reload modes, "players lose progress when they quit" | `difficulty-matrix` (saving reference) | `core-loop-analysis`, `telemetry-plan` |
 | AI opponent for a strategy, card or board game, AI difficulty levels, "the AI cheats", "the AI is too easy once you learn it" | `difficulty-matrix` (computer opponents reference) | `balance-table-check`, `playtest-plan-and-report` |
 | tutorials, onboarding, teaching order | `mechanic-introduction-plan` | `feedback-and-readability` |
 | educational, serious or training game; quizzes between rounds; "they love it but test scores don't move" | `educational-game-design` | `mechanic-introduction-plan`, `playtest-plan-and-report` |
