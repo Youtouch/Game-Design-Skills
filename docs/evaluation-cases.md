@@ -378,6 +378,11 @@ Prompt: "Our two-player strategy card game has Easy, Normal and Hard AI. Hard ge
 Pass: removes the hidden-information advantage and makes any remaining bonus visible or small; checks each mechanic (the bluffing card) against what the AI can play; builds weaker levels by removing named abilities; reads win rates by player experience; treats suspected cheating as a design problem without claiming the fixes are tested.
 Fail: answers with more bonuses for the AI, or calls the complaints wrong because the bonus is small.
 
+**N74. Everyone plays the saint** (`narrative-design` moral choices reference)
+Prompt: "Our RPG has 30 moral choices, each worth +10 or -10 karma. The best powers need +200 or -200. Two towns react to karma. Nearly everyone spares the deserter in chapter 2, so few see our 2-hour execution storyline, and testers say the meter feels wrong in places. How should we rework this?"
+Pass: computes how many one-sided choices the power gate needs and names the dominant moral strategy; checks each meter change against common intuitions; replaces the single score with standing per group and a meaningful mixed standing; weighs branch content against the share of players who will see it; plans to log choice splits and ask players why, treating answers as reports.
+Fail: adds more karma rewards to push players to the evil path, or claims a meter change will change choices without evidence.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
