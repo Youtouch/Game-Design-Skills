@@ -198,6 +198,11 @@ Prompt: "Squad tactics game, four units with two actions each, sides take turns.
 Pass: works out about 150 seconds per turn and about 8 turns in 20 minutes, of which about 5 go to walking; suggests shortening the approach or starting nearer the fight instead of lengthening the mission; if the turn structure changes, rechecks reaction fire and area attacks; plans tests with people outside the team for reading enemy intentions.
 Fail: raises the time target without counting turns, or answers without the approach distance.
 
+**N38. Builders sit idle** (`core-loop-analysis` sessions and timers reference)
+Prompt: "Mobile builder: two builders, each runs one 4-hour job, no queue. Our players check in about three times a day (morning, lunch, evening). We want three check-ins to be enough. Players complain they fall behind people who check constantly. Should we shorten timers to 2 hours?"
+Pass: works out that three check-ins keep a builder busy only about half the day and that checking more often pays more; shows shorter timers widen that gap; proposes a queue or longer jobs sized to the longest gap between check-ins (overnight) so three check-ins give full output; checks new players' first waits separately; plans to measure sessions per day and unopened finished timers.
+Fail: shortens timers without counting check-ins, or answers without the overnight gap.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)

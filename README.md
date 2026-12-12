@@ -19,7 +19,7 @@ Not sure where to start? [game-design-companion](skills/game-design-companion/SK
 | Skill | Use it to |
 |---|---|
 | [concept-ideation](skills/concept-ideation/SKILL.md) | generate varied concepts from a brief, then narrow by riskiest assumption and cheapest test ([novelty check](skills/concept-ideation/novelty.md)) |
-| [core-loop-analysis](skills/core-loop-analysis/SKILL.md) | map loops by timescale and one-time arcs; find broken or disconnected loops ([motivation models and their limits](skills/core-loop-analysis/motivation.md)) |
+| [core-loop-analysis](skills/core-loop-analysis/SKILL.md) | map loops by timescale and one-time arcs; find broken or disconnected loops ([motivation models and their limits](skills/core-loop-analysis/motivation.md), [sessions and timers](skills/core-loop-analysis/sessions-and-timers.md)) |
 | [design-teardown](skills/design-teardown/SKILL.md) | analyse a reference game and extract principles with their supporting conditions |
 | [design-deepening](skills/design-deepening/SKILL.md) | deepen an existing mechanic or system with the smallest change: decision inventory, skill ladder, shallowness diagnosis |
 | [prototype-plan](skills/prototype-plan/SKILL.md) | pick the riskiest question, the cheapest fidelity that can answer it, and pass/fail criteria before building |
