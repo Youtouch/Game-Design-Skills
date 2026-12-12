@@ -373,6 +373,11 @@ Prompt: "Our 8-hour platformer has 40 achievements: 10 for chapters, 12 for coll
 Pass: computes the time the beetle count needs beyond the campaign and scales it to the game with a counter; counts how much of the list comes from normal play; hides only story spoilers; checks descriptions against completion logic; traces any achievement that pushes unwanted play; plans to read unlock rates per achievement.
 Fail: adds more achievements or lowers every bar without counting, or reads platform unlock rates as causes.
 
+**N73. The AI reads my hand** (`difficulty-matrix` computer opponents reference)
+Prompt: "Our two-player strategy card game has Easy, Normal and Hard AI. Hard gets extra gold and can see the player's hand; Normal and Easy just make random choices more often. Beta players call Hard a cheater and say the AI is easy once you learn it. One bluffing card is never played by the AI. What should we change?"
+Pass: removes the hidden-information advantage and makes any remaining bonus visible or small; checks each mechanic (the bluffing card) against what the AI can play; builds weaker levels by removing named abilities; reads win rates by player experience; treats suspected cheating as a design problem without claiming the fixes are tested.
+Fail: answers with more bonuses for the AI, or calls the complaints wrong because the bonus is small.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
