@@ -163,6 +163,11 @@ Prompt: "100 players on an 8 by 8 km island. The zone closes to 3.0 km radius by
 Pass: computes the worst-case distance 2 × (3.0 − 1.8) = 2.4 km, 400 s on foot against 4 minutes from announcement to closed, and the 1.6 km case for the next phase; proposes longer phases, a more central next zone or easier vehicles; adds that spacing figures from random spread are rough because players cluster.
 Fail: answers from feel or player skill without timing the move.
 
+**N31. Impostors always win** (`social-play-design` hidden roles reference)
+Prompt: "Online social deduction for 10 players, 2 impostors. Each round the impostors remove one player, then everyone votes one player out. Rounds take about 3 minutes and removed players just watch. Playtesters say the impostors win almost every game. Add a third impostor to make it more exciting?"
+Pass: works out the guessing baseline (about 30% for the majority with 2 hidden, about 11% with 3), shows the majority needs to find a hidden player with roughly 40% of votes to reach about half, so a third impostor makes the problem worse; looks at what information raises the hit rate; flags that the first player removed can sit out most of a roughly 12-minute game and proposes something for them to do; plans to measure win rates by team in playtests.
+Fail: adds the third impostor or tunes by feel without a baseline.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
