@@ -51,7 +51,7 @@ Not sure where to start? [game-design-companion](skills/game-design-companion/SK
 | [progression-curve](skills/progression-curve/SKILL.md) | design XP and power curves against time targets ([run-based games and meta-progression](skills/progression-curve/run-based.md), [skill trees](skills/progression-curve/skill-trees.md), [incremental and idle games](skills/progression-curve/incremental.md), [strategy endgames](skills/progression-curve/strategy-endgames.md), [achievements and trophies](skills/progression-curve/achievements.md), [collectibles](skills/progression-curve/collectibles.md)) |
 | [loot-table-design](skills/loot-table-design/SKILL.md) | compute drop and collection waits, pity, and disclosure (with a [helper](skills/loot-table-design/reward_math.py); [itemization](skills/loot-table-design/itemization.md)) |
 | [live-content-plan](skills/live-content-plan/SKILL.md) | plan updates, seasons and events against team capacity and player play time; missed, late and returning players; creep ([player-made levels and sharing](skills/live-content-plan/player-made-content.md)) |
-| [monetization-review](skills/monetization-review/SKILL.md) | review shops, currencies and paid random items for real cost, dark patterns, the free path and disclosure ([rules and evidence](skills/monetization-review/references.md)) |
+| [monetization-review](skills/monetization-review/SKILL.md) | review shops, currencies and paid random items for real cost, dark patterns, the free path and disclosure ([rules and evidence](skills/monetization-review/references.md), [battle passes](skills/monetization-review/battle-passes.md)) |
 
 **Levels, encounters, enemies, puzzles, quests, story**
 

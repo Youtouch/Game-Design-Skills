@@ -74,6 +74,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | inventory, bag space, carry weight, grid inventory, stash, "my bag is always full" | `economy-model` (inventory reference) | `loot-table-design`, `ui-and-hud` |
 | player trading, auction house, market, "nobody farms, they just buy" | `economy-model` (player trading reference) | `loot-table-design`, `telemetry-plan` |
 | shop, premium currency, loot boxes, live-ops offers | `monetization-review` | `economy-model` |
+| battle pass, season pass, premium reward track, tier skips, "the pass is a grind" | `monetization-review` (battle pass reference) | `live-content-plan`, `economy-model` |
 | update or season calendar, events, reward tracks, "events feel like a chore" | `live-content-plan` | `economy-model`, `monetization-review` |
 | level editor, player-made levels, sharing, ratings, curation, "nobody plays new levels" | `live-content-plan` (player-made content reference) | `telemetry-plan`, `level-brief` |
 | drop rates, gacha, pity, collections | `loot-table-design` | `economy-model` |
