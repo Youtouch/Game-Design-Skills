@@ -128,6 +128,11 @@ Prompt: "Our idle game gives prestige points = 10 × cube root of lifetime coins
 Pass: computes the wait to the next generator across owned counts (about a minute at 50, about 17 minutes at 74 from that generator alone) and asks what takes over; shows doubling prestige needs 8× lifetime earnings (7 × 10¹² new at double production for run 2, 56 × 10¹² at triple for run 3) against 4× for a square root; says any run-length estimate is rough and proposes a simulation and logging reset points.
 Fail: judges the formulas by their shapes without computing a wait or a run.
 
+**N24. Ten short on the copper run** (`economy-model` survival needs reference)
+Prompt: "Thirst is 100 and drains 0.5 a second walking; a canteen holds two drinks of 40. At zero thirst you lose 1 health a second. The copper ridge is 160 seconds from the well, players leave with full meters, and mining takes 60 seconds. Players spawn with thirst at 40, 90 seconds from water. Does thirst feel right?"
+Pass: computes the trip's 190 thirst against 180 available (20 seconds at zero), shows a 60-second fight raises that to 80 seconds and 80 health, and names it a cliff with levers; shows the spawn runs dry 10 seconds before the nearest water; counts about 45 drinks an hour and leaves whether that pace is wanted as a judgement.
+Fail: answers "feels right" from the rates alone without timing a trip.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)

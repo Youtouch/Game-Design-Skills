@@ -42,6 +42,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | a hero, class or loadout kit; "this character is unfair, useless or samey" | `ability-kit-design` | `balance-table-check`, `enemy-design` |
 | currencies, sinks, grind | `economy-model` | `loot-table-design` |
 | crafting, recipes, stations, dismantling, "crafting feels pointless" | `economy-model` (crafting reference) | `core-loop-analysis`, `progression-curve` |
+| hunger, thirst, survival meters, "I spend the whole game eating" | `economy-model` (survival needs reference) | `systems-interaction-map`, `difficulty-matrix` |
 | shop, premium currency, loot boxes, live-ops offers | `monetization-review` | `economy-model` |
 | update or season calendar, events, reward tracks, "events feel like a chore" | `live-content-plan` | `economy-model`, `monetization-review` |
 | drop rates, gacha, pity, collections | `loot-table-design` | `economy-model` |

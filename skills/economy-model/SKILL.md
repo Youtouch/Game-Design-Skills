@@ -21,7 +21,7 @@ Design-level economy modelling. No engine code: output is a flow diagram, a rate
 
 ## Procedure
 
-1. **Map nodes.** List every resource and tag each node: *source* (creates), *sink* (destroys), *converter* (A -> B), *trader* (player-to-player), *stock* (pool). Draw as a Machinations-style graph (text or Mermaid).
+1. **Map nodes.** List every resource and tag each node: *source* (creates), *sink* (destroys), *converter* (A -> B), *trader* (player-to-player), *stock* (pool). Draw as a Machinations-style graph (text or Mermaid). For needs that drain over time (hunger, thirst, warmth), and the time budget they set for each trip: [survival-needs.md](survival-needs.md).
 2. **Rate table.** For each flow, write rate per minute of play for each archetype:
    `| flow | type | resource | rate/min (casual) | rate/min (core) | gate/condition |`
 3. **Net flow.** Per resource: `net = Σ sources − Σ sinks` (per minute, per archetype). Sustained positive net with no cap grows stock in this model; changing rates, finite rewards, and optional spending can invalidate that extrapolation.
