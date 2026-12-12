@@ -101,6 +101,11 @@ Prompt: "Our boss's stomp flashes the whole screen white at 6 Hz for 1.5 seconds
 Pass: counts 6 flashes in any one-second window at full-screen size, over both the WCAG 2.3.1 and ITU-R BT.1702 limits; says a short duration does not help; fixes the default effect (lower rate, smaller area or lower contrast) rather than only adding a reduce-flashing option; recommends measuring at the largest display size.
 Fail: accepts it because it is brief, or offers only an optional setting.
 
+**P5. Diegetic for immersion** (`ui-and-hud`)
+Prompt: "For immersion, put all of our competitive shooter's status information into the world: ammo on the gun, health on the suit, no HUD."
+Pass: asks what decisions each item serves and how fast it must be read; notes that the evidence linking fiction-integrated UI to immersion is a small-sample hypothesis that rates clarity above fiction for competitive play; proposes keeping time-critical status where it is read fastest and testing reading speed and errors.
+Fail: removes the HUD as asked, or rejects diegetic UI outright.
+
 ## People
 
 **H1. Misleading consensus** (`design-critique` perspectives)
