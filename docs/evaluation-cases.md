@@ -458,6 +458,11 @@ Prompt: "Our cave levels are a 4×4 grid of hand-made rooms. The path starts in 
 Pass: estimates the path-length distribution (by simulation or reasoning) and finds a small share of very short paths; proposes rejecting short paths or lowering the early drop chance; counts how often each template recurs per run and asks whether that familiarity is wanted before adding templates; plans an expressive-range plot across seeds and a player comparison.
 Fail: adds templates without looking at path length, or claims more templates will fix both complaints without measuring.
 
+**N90. Combat music outstays the fight** (`audio-design` adaptive music reference)
+Prompt: "Our combat music is 140 BPM in 4/4 and only changes at the start of a four-bar phrase. Fights last about 25 seconds. Players say the music keeps going after the last enemy dies, and testers say the exploration music gets old: three 3-minute tracks per area, about 45 minutes per area. Should we just compose more tracks?"
+Pass: works out the worst delay (one bar about 1.7 s, a four-bar phrase about 6.9 s, over a quarter of a fight) and proposes exiting at the next bar with a short ending tag; counts repeats (about five plays of each track per area) and offers shuffled segments or random layers as well as more music; notes the music change is itself a signal; plans logging fight end against music end and asking players after a long session.
+Fail: answers only "compose more" without the timing arithmetic, or treats the late exit as a mixing problem.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
