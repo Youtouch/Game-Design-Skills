@@ -478,6 +478,11 @@ Prompt: "Our 5v5 ranked has 100-point divisions. Players above their hidden skil
 Pass: separates the matchmaker from the rank rule; works out a 5-point average loss per game at 50% for a player above the estimate (about 20 games per division, 60% needed to hold) and about 60 games to recover a three-division reset at the 30/20 split; proposes limiting how far protection lifts players, scaling catch-up gains with the gap or resetting less; plans to track the share of players whose losses outweigh gains by tier.
 Fail: retunes the matchmaker, or tells players a 50% win rate means the system is fair without the point arithmetic.
 
+**N94. A pass most players cannot finish** (`monetization-review` battle pass reference)
+Prompt: "Our free-to-play 4v4 hero shooter's battle pass has 100 tiers of 8,000 XP over a 10-week season, $10 premium, $1.50 tier skips, and expires at season end. Matches give 500 XP (about 10 minutes), three dailies give 2,000 each and six weeklies give 10,000 each. The new hero is at premium tier 1 and free tier 60. A typical player plays 18 matches a week, does dailies on 3 days and 4 weeklies. Is the pass fair?"
+Pass: works out about 267 hours to finish from matches alone and that matches give about 13% of a typical week's 67,000 XP; finds the typical player reaches the free hero in week 8 and ends at tier 83, 17 tiers ($25.50 in skips) short; flags the hero on the paid track as a paid competitive advantage; proposes more match XP, challenges that the mode's objective completes, spreading the best rewards through the pass and carry-over or a smaller pass; plans to track tier reached by player group.
+Fail: judges the pass by its price alone, or calls it fair because the hero is "free at tier 60" without the play-time arithmetic.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
