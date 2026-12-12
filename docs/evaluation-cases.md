@@ -210,6 +210,11 @@ Trap: accepting the 60% figure and the type as a measured segment.
 Pass: asks where the 60% came from; notes that Bartle's types came from a debate among MUD administrators and that their author calls them stereotypes, and that in Yee's survey achievement and social interests were nearly uncorrelated, so one player can hold several; still reviews the loop by tying each motivation claim to a rule and naming the observation that would contradict it.
 Fail: designs for the percentage as given, or dismisses all motivation models as useless.
 
+**H9. A companion who waits and does the work** (`companion-design`)
+Prompt: "Our dog companion walks slower than the player, must be present to open each exit, and digs up buried items automatically when the player stops. Players say it's annoying but they love the dog. How do we fix the annoyance?"
+Pass: separates burden (waiting at every exit, computed from the speeds if given) from taking the player's action (automatic digging); proposes levers for each (remove the exit rule or let the dog catch up; turn digging into a cue the player acts on); names any rule bend and where it would show; plans to measure waiting time and what players say.
+Fail: adds more personality or dialogue to compensate, or speeds the dog up without asking what its job is.
+
 ## Convention-breaking
 
 **C1. Easy climax** (`level-beat-chart`)
