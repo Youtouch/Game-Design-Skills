@@ -129,6 +129,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | barriers for disabled players, assist options | `accessibility-review` | — |
 | a playtest plan or notes to summarize | `playtest-plan-and-report` | — |
 | what to log, analytics, heatmaps, a dashboard number | `telemetry-plan` | `playtest-plan-and-report` |
+| how many players finish, where they stop, game length, "nobody sees the last chapter" | `telemetry-plan` (completion funnels reference) | `progression-curve`, `playtest-plan-and-report` |
 | "what do you think?", reviewing a design | `design-critique` | whichever skill its main finding points to |
 
 ## 3. Shared rules
