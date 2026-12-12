@@ -48,7 +48,7 @@ Not sure where to start? [game-design-companion](skills/game-design-companion/SK
 | [economy-model](skills/economy-model/SKILL.md) | model sources, sinks, converters, and time-to-earn ([crafting](skills/economy-model/crafting.md), [survival needs](skills/economy-model/survival-needs.md), [colony builders](skills/economy-model/colony-builders.md), [player trading](skills/economy-model/player-trading.md), [factory games](skills/economy-model/factories.md)) |
 | [progression-curve](skills/progression-curve/SKILL.md) | design XP and power curves against time targets ([run-based games and meta-progression](skills/progression-curve/run-based.md), [skill trees](skills/progression-curve/skill-trees.md), [incremental and idle games](skills/progression-curve/incremental.md), [strategy endgames](skills/progression-curve/strategy-endgames.md)) |
 | [loot-table-design](skills/loot-table-design/SKILL.md) | compute drop and collection waits, pity, and disclosure (with a [helper](skills/loot-table-design/reward_math.py)) |
-| [live-content-plan](skills/live-content-plan/SKILL.md) | plan updates, seasons and events against team capacity and player play time; missed, late and returning players; creep |
+| [live-content-plan](skills/live-content-plan/SKILL.md) | plan updates, seasons and events against team capacity and player play time; missed, late and returning players; creep ([player-made levels and sharing](skills/live-content-plan/player-made-content.md)) |
 | [monetization-review](skills/monetization-review/SKILL.md) | review shops, currencies and paid random items for real cost, dark patterns, the free path and disclosure ([rules and evidence](skills/monetization-review/references.md)) |
 
 **Levels, encounters, enemies, puzzles, quests, story**

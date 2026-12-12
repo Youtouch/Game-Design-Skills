@@ -243,6 +243,11 @@ Prompt: "Fighting game, 1,000 health. Simple controls do 20% less damage on spec
 Pass: computes that both schemes need 4 combos per round (300 against 276), so the damage penalty rarely matters, while the cooldown cuts anti-air uses from 7 to 2 in a 10 s exchange; asks which gap is intended and proposes tracking win rate by scheme and skill band before changing either value.
 Fail: raises the damage penalty without the arithmetic, or calls either scheme stronger with no match data.
 
+**N47. Nobody plays new levels** (`live-content-plan` player-made content reference)
+Prompt: "Our platformer's editor launched well: about 2,700 levels are published a day. The New list shows 20 per page and almost everyone stays on page one. The front page ranks by likes, and only finishers can like. Creators say their levels get zero plays. Add a forced 5-star rating after every level?"
+Pass: computes that a level stays on the first New page for about 11 minutes; notes that forced ratings tend to be skipped (the LittleBigPlanet account) and that likes from finishers push hard levels down; proposes a minimum number of plays for new levels, ranking per finish or per play, rotated human picks sized to the team, and shareable pages; plans to measure plays per new level in its first day.
+Fail: adds forced ratings without discussing how they are gamed or skipped, or answers without the time-on-page arithmetic.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
