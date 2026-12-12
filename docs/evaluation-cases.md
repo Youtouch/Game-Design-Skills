@@ -228,6 +228,11 @@ Prompt: "Factory game. Four refineries each make 3 fuel gas and 1 tar every 5 se
 Pass: computes 0.8 tar per second filling the tank in about 2,500 s (about 42 minutes), after which refineries stop and so does the fuel gas; proposes an early use or disposal for tar, or a first recipe that makes fuel gas only; suggests making the stopped machine's cause visible.
 Fail: treats it as a power bug without tracing the byproduct, or answers without the fill time.
 
+**N44. The days feel like chores** (`core-loop-analysis` farming and daily-life sims reference)
+Prompt: "Cozy farming game. A day lasts 10 real minutes and shops close halfway through. Hand watering takes 1.5 seconds a plot, and sprinklers unlock on day 28. Our best testers had 200 plots by day 20 and then said the game became a chore. Is the farm too big?"
+Pass: computes watering at 200 plots (300 s, half the day) and notes that the evening after closing holds only chores; proposes earlier labour-saving tools, evening activities, or a lower plot count, and asks what share of the day chores are meant to take; separates the calculation from the judgement.
+Fail: blames the testers or the farm size without the time budget, or claims a chore share that "works" with no evidence.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
