@@ -42,6 +42,7 @@ Not sure where to start? [game-design-companion](skills/game-design-companion/SK
 
 | Skill | Use it to |
 |---|---|
+| [ability-kit-design](skills/ability-kit-design/SKILL.md) | design or review a character, class or loadout kit: identity, intended weakness, counterplay, roster overlap, skill floor and ceiling |
 | [balance-table-check](skills/balance-table-check/SKILL.md) | find dominated options and cost-curve outliers (with a [helper](skills/balance-table-check/balance_check.py)) |
 | [economy-model](skills/economy-model/SKILL.md) | model sources, sinks, converters, and time-to-earn |
 | [progression-curve](skills/progression-curve/SKILL.md) | design XP and power curves against time targets |
@@ -105,6 +106,8 @@ graph LR
   atom --> systems[systems-interaction-map]
   feedback --> access[accessibility-review]
   loop --> social[social-play-design]
+  kit[ability-kit-design] --> balance
+  kit --> social
   beats --> test[playtest-plan-and-report]
   test --> tele[telemetry-plan]
   test --> critique[design-critique]
