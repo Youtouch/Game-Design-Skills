@@ -178,6 +178,11 @@ Prompt: "8-player raid boss: 2 tanks, 2 healers, 4 damage dealers at about 12,00
 Pass: shows the damage needed (about 57,100 per second over 420 s) exceeds the group's ideal 57,000, so it cannot be won; shows the far spot leaves about 0.3 s to react; computes a pull surviving 15 marks at 95% each (about 46%); proposes lower health, more time or nearer spots, and making a miss cost only that player.
 Fail: calls it a skill issue or tunes by feel without the damage and timing arithmetic.
 
+**N34. Nobody plays midfield** (`game-feel` sports reference)
+Prompt: "5-a-side online football on a 50 m pitch, one athlete per player. Players run 7 m/s, full kicks leave at 30 m/s, the keeper's dive takes 0.3 s. Players just boot it long and goals from 12 m feel random. We're thinking of removing offside to speed it up. Thoughts?"
+Pass: times a 40 m long ball (about 1.3 s) against a defender's 20 m recovery (about 2.9 s), so long balls beat the defence; shows a 12 m shot leaves the keeper about 0.1 s to choose; notes removing offside makes long balls stronger; proposes shorter full-power range or slower shots and a faster dive; plans tests with fans and newcomers.
+Fail: removes offside or tunes kick power by feel without timing ball against runners.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
