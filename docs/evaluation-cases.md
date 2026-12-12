@@ -388,6 +388,11 @@ Prompt: "Our 5v5 team game has text chat with both teams and lobby voice on by d
 Pass: lists behaviours by kind and channel and the design causes behind them; changes communication defaults (no chat with the other team, voice off among strangers, pings and emotes kept, mute and block in match); adds evidence and speed to penalty feedback as a test, citing company figures as such; discounts report counts for losing-team and poor-play bias; measures reviewed incidents per match with a comparison, not report counts.
 Fail: proposes more bans or a word filter alone, or claims a company's before-and-after figure proves a feature works.
 
+**N76. Small guilds can't finish anything** (`social-play-design` guilds and clans reference)
+Prompt: "Our online RPG has guilds of up to 50. A weekly guild project needs 50,000 points; a member earns about 1,500 a week. Guild level 10 needs 40 projects, raids need 12 players, and daily quests unlock with guild level. In beta the median guild had 7 active members. Players say guilds feel pointless. What should we change?"
+Pass: computes what median and large guilds can reach and scales targets to active members; works out time to guild levels with launch sources only; flags raids larger than most guilds and offers mixed or smaller groups; removes the link between personal quests and guild level; plans to track size distribution, churn and goal completion by size.
+Fail: raises rewards for completing the project, or plans features for the 50-member cap without checking real sizes.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)

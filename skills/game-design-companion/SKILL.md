@@ -111,6 +111,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | moral choices, karma or morality meters, good and evil paths, faction reputation, "everyone plays the saint" | `narrative-design` (moral choices reference) | `quest-design`, `progression-curve` |
 | co-op, versus, roles, griefing | `social-play-design` | — |
 | toxicity, abusive chat, reports and penalties, commendations or endorsements, voice chat defaults, "our players are toxic" | `social-play-design` (disruptive behaviour reference) | `ranking-and-matchmaking`, `telemetry-plan` |
+| guilds, clans, crews, clan progression or weekly clan goals, "small clans can't finish anything" | `social-play-design` (guilds and clans reference) | `progression-curve`, `encounter-design` |
 | party game, couch co-op, phones as controllers, mixed groups, "too hard with two, too easy with four" | `social-play-design` (party games reference) | `playtest-plan-and-report`, `mechanic-introduction-plan` |
 | asynchronous play, turns hours apart, ghosts, messages or structures from other players, "matches take weeks" | `social-play-design` (asynchronous play reference) | `telemetry-plan`, `ranking-and-matchmaking` |
 | build and raid, players attack each other's bases or dungeons, base layouts, "one army beats every base", "I lose everything overnight" | `social-play-design` (build and raid reference) | `live-content-plan`, `ranking-and-matchmaking` |
