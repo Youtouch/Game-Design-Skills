@@ -66,7 +66,7 @@ Not sure where to start? [game-design-companion](skills/game-design-companion/SK
 | [puzzle-design](skills/puzzle-design/SKILL.md) | prove solvability, find unintended solutions and soft-locks, write hint ladders ([deduction games](skills/puzzle-design/deduction.md); [co-op puzzles](skills/puzzle-design/coop.md); [time loops](skills/puzzle-design/time-loops.md)) |
 | [procedural-generation](skills/procedural-generation/SKILL.md) | specify a generator's purpose, guarantees, intent metrics and expressive range; seeds and player evaluation |
 | [quest-design](skills/quest-design/SKILL.md) | structure quests and trace branch state for dead ends and lost content ([side quests](skills/quest-design/side-quests.md)) |
-| [narrative-design](skills/narrative-design/SKILL.md) | fit story to play: rules against fiction, delivery channels, choice structure and its content cost ([character creators](skills/narrative-design/character-creators.md); [romance and relationships](skills/narrative-design/relationships.md); [moral choices and reputation](skills/narrative-design/moral-choices.md); [environmental storytelling](skills/narrative-design/environmental-storytelling.md)) |
+| [narrative-design](skills/narrative-design/SKILL.md) | fit story to play: rules against fiction, delivery channels, choice structure and its content cost ([character creators](skills/narrative-design/character-creators.md); [romance and relationships](skills/narrative-design/relationships.md); [moral choices and reputation](skills/narrative-design/moral-choices.md); [environmental storytelling](skills/narrative-design/environmental-storytelling.md); [dialogue and conversation systems](skills/narrative-design/dialogue.md)) |
 
 **Review and evidence**
 

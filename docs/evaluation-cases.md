@@ -423,6 +423,11 @@ Prompt: "Our 8-chapter story game: of 20,000 players who launched it, 15,400 fin
 Pass: states the denominator and computes step retention (about 71% and 69% for chapters 2 and 3, 68% of chapter 3 finishers reaching the end); notes the outside median may use another base and comes from another period, so the comparison proves little; compares how many players each option reaches (5,200 against 15,400); asks why players stop before changing chapters 2 and 3, with last events and observation; sets in advance what result would justify the work.
 Fail: picks an option from the 10% benchmark, or claims shorter or polished chapters will raise completion without measurement.
 
+**N83. Players mow through the interrogation** (`narrative-design` dialogue reference)
+Prompt: "Our detective game's interrogation is a hub with 6 topics, each with an opening and 3 follow-ups. Testers ask everything in order, 10 of 12 choices are just polite or rude, and an option labelled 'Push harder' makes the detective grab the suspect, so testers reload. Should we switch to a three-option branching tree, three turns deep?"
+Pass: counts replies for both structures (24, or 48 with repeat lines, against 39 of which one play sees 3); classifies what each choice varies and moves choices to points where the reply is least predictable; rewrites the paraphrase so it shows the act and tone and tests players' expectations before choosing; gives the suspect initiative against exhaustive questioning; handles repeats.
+Fail: switches structure without counting content, adds more polite and rude options, or claims a change will feel more natural without testing.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
