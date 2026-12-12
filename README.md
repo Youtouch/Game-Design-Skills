@@ -56,7 +56,7 @@ Not sure where to start? [game-design-companion](skills/game-design-companion/SK
 | Skill | Use it to |
 |---|---|
 | [level-brief](skills/level-brief/SKILL.md) | set a level's goals, mechanics, constraints, and success criteria |
-| [level-beat-chart](skills/level-beat-chart/SKILL.md) | chart pacing and demands for linear and nonlinear routes |
+| [level-beat-chart](skills/level-beat-chart/SKILL.md) | chart pacing and demands for linear and nonlinear routes ([tension and horror](skills/level-beat-chart/tension-and-horror.md)) |
 | [level-metrics-sheet](skills/level-metrics-sheet/SKILL.md) | model routes, traversal, and sightlines; audit a layout ([spatial lessons](skills/level-metrics-sheet/spatial-reasoning.md)) |
 | [encounter-design](skills/encounter-design/SKILL.md) | design combat encounters with roles, arenas, waves, and a pressure check |
 | [enemy-design](skills/enemy-design/SKILL.md) | specify enemies and rosters: senses, states, attack timelines and punish windows, designed mistakes, intent signals ([stealth](skills/enemy-design/stealth.md); [bosses](skills/enemy-design/bosses.md)) |

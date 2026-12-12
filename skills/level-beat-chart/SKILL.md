@@ -19,7 +19,7 @@ Describe plausible experience sequences and the assumptions behind them. Demand 
 2. **Describe each beat.** Record actions, provisional duration, available evidence, and intended experience. Functions can include invitation, practice, challenge, rest, discovery, reorientation, or climax; combine them when useful.
 3. **Record demands separately.** Keep threat, execution, and cognitive/information demands visible. Optional rating scales or additive totals need explicit meanings and assumptions. Equal totals can conceal very different demands.
 4. **Check learning opportunities.** Separate actual prerequisites from a preferred teaching sequence. Prior familiarity, contextual help, exploration, and coupled discovery can each provide an opportunity. Completion through a bypass does not establish the intended skill.
-5. **Shape pacing against intent.** A rising sawtooth is one option. An easy climax can leave attention for narrative; sustained quiet can serve ritual or exploration. State what changes on return, including knowledge, viewpoint, shortcuts, or deliberately repeated travel.
+5. **Shape pacing against intent.** A rising sawtooth is one option. An easy climax can leave attention for narrative; sustained quiet can serve ritual or exploration. State what changes on return, including knowledge, viewpoint, shortcuts, or deliberately repeated travel. For dread, scares and chases: [tension and horror](tension-and-horror.md).
 6. **Present the relevant sequences.** Use a table or graph. Calculate transit separately from voluntary stops and observed durations; mark omitted dynamics.
 
 ## Review questions
