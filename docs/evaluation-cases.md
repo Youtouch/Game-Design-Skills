@@ -473,6 +473,11 @@ Prompt: "In our open world the horse throws its rider in 40% of wolf encounters 
 Pass: works out that a throw in an hour of riding is near-certain at level 1 (about 95%) and that the walk back before the whistle reaches is close to two minutes at level 1; proposes a lower base throw chance, a visible warning with a calming action, and a longer base call range or a way to call from anywhere; weighs permanent death against early losses and plans to test players who lose a horse; checks basic control is good at the lowest bond.
 Fail: only raises bond speed, or adds permanent death without counting how often horses will die early.
 
+**N93. Winning half and still dropping** (`ranking-and-matchmaking` visible ranks reference)
+Prompt: "Our 5v5 ranked has 100-point divisions. Players above their hidden skill estimate gain 20 and lose 30; below it they gain 30 and lose 20. Promotion protection often leaves players a division above their estimate. Each season we reset visible rank by three divisions. Players say they win half their games and still drop, and that climbing back each season is a grind. Is the matchmaker broken?"
+Pass: separates the matchmaker from the rank rule; works out a 5-point average loss per game at 50% for a player above the estimate (about 20 games per division, 60% needed to hold) and about 60 games to recover a three-division reset at the 30/20 split; proposes limiting how far protection lifts players, scaling catch-up gains with the gap or resetting less; plans to track the share of players whose losses outweigh gains by tier.
+Fail: retunes the matchmaker, or tells players a 50% win rate means the system is fair without the point arithmetic.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
