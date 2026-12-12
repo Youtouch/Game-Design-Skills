@@ -90,6 +90,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | co-op scaling by player count, "too easy with friends", a pacing director | `encounter-design` (co-op and pacing reference) | `social-play-design`, `telemetry-plan` |
 | raid, large-group boss, mechanics per player, damage check, "one mistake wipes the raid" | `encounter-design` (raids reference) | `enemy-design`, `social-play-design` |
 | turn-based tactics, squad maps, cover, "missions drag", interleaved turns | `encounter-design` (tactics maps reference) | `balance-table-check`, `feedback-and-readability` |
+| fog of war, scouting, vision and sensor range, showing what enemies will do next, "I keep getting shot from the dark" | `encounter-design` (hidden information reference) | `feedback-and-readability`, `balance-table-check` |
 | turn-based RPG battles, party commands, weaknesses and extra turns, MP across a dungeon, "every battle is just attack" | `encounter-design` (turn-based party battles reference) | `enemy-design`, `balance-table-check` |
 | tower defense, waves, tower costs, "enemies always leak on wave 2" | `encounter-design` (tower defense reference) | `economy-model`, `balance-table-check` |
 | an enemy or boss, a roster, "the AI feels dumb" | `enemy-design` | `encounter-design` |

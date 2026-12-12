@@ -18,7 +18,7 @@ Developer accounts: a postmortem and interviews. None reports measured player ou
 1. **Set the mission budget**: target minutes, turns, and decisions per turn (units × actions). Estimate seconds per decision from play, and add the enemy phase.
 2. **Measure the approach**: distance from the start to the first fight or objective, against movement per turn. Turns spent walking are turns not spent deciding anything hard.
 3. **Write the turn structure**: whole sides in turn, interleaved units, or something else, and what it makes safe or dangerous (reaction fire, area attacks, focus fire). Recheck those abilities whenever the structure changes.
-4. **Lay out cover, lines of sight and entries**: where each side can stand safely, how the player can reach a better angle, and where enemies wait or appear. Decide what the player sees before they commit.
+4. **Lay out cover, lines of sight and entries**: where each side can stand safely, how the player can reach a better angle, and where enemies wait or appear. Decide what the player sees before they commit. For fog of war, scouting, sight against threat range and showing enemy intent: [hidden information](hidden-information.md).
 5. **Count what the player must read each turn**: enemy intentions, previews, hazards, timers. Test with people outside the team, since designers read their own indicators easily.
 6. **Check for no-win layouts**: starting positions or enemy placements where every option loses, or where an enemy sits where nothing the player has can reach or move it. Fix the map rather than relying on the player to find a trick.
 7. **Choose hand-made or generated maps** by map size, number needed and how much quality control each map needs (`procedural-generation`).
