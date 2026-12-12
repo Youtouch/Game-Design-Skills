@@ -59,6 +59,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | board or tabletop game, turn length, player count, upkeep, setup time, "it runs twice as long as the box says", "five players is boring" | `tabletop-game-design` | `card-game-design`, `game-design-doc` (rules writing reference) |
 | a hero, class or loadout kit; "this character is unfair, useless or samey" | `ability-kit-design` | `balance-table-check`, `enemy-design` |
 | fighting-game cast, archetypes, reach and matchups, "our roster is all rushdown" | `ability-kit-design` (fighting-game rosters reference) | `game-feel`, `balance-table-check` |
+| stuns, fears, roots, slows, crowd control chains, diminishing returns, "I spent the fight stunned", "bosses are stunlocked" | `ability-kit-design` (crowd control reference) | `enemy-design`, `balance-table-check` |
 | currencies, sinks, grind | `economy-model` | `loot-table-design` |
 | crafting, recipes, stations, dismantling, merge-game boards and item chains, "crafting feels pointless" | `economy-model` (crafting reference) | `core-loop-analysis`, `progression-curve` |
 | hunger, thirst, survival meters, "I spend the whole game eating" | `economy-model` (survival needs reference) | `systems-interaction-map`, `difficulty-matrix` |

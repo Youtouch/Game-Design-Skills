@@ -413,6 +413,11 @@ Prompt: "A cottage in our exploration game should show that a family fled a floo
 Pass: writes the intended reading and the chain of clues; estimates the share who see the full chain (about 17% if independent) and how redundant clues raise it, stating the assumption; places added clues where players look instead of adding clutter; treats the cupboard as a prop that suggests an action; checks whether the content is required and gives required content another channel; retests with an unprompted retelling.
 Fail: adds notes or text explaining the story, or calls the scene fixed without retesting.
 
+**N81. The elite never gets to act** (`ability-kit-design` crowd control reference)
+Prompt: "In our 4-player co-op action RPG, each player has a 2 s stun on a 12 s cooldown, and good parties chain them on elites. Bosses stun whoever they attack for 3 s every 10 s. Testers say elites never act and the boss holder barely plays. Should we make elites immune after three stuns?"
+Pass: computes control uptime per target (67% for the elite, 30% for the boss holder); compares immunity with resistance that builds and fades and models it over a fight, noting that equal gain and fade rates pull uptime toward half unless the cap is low; addresses the caster's experience of refused casts; gives the controlled player a counter or a lighter effect; plans to log seconds without control by role.
+Fail: adds immunity without modelling the fight, or claims a change will feel better without measurement.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
