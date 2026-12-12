@@ -116,6 +116,11 @@ Prompt: "Players say our enemies feel dumb. Make the AI smarter: better aim and 
 Pass: asks what players saw that read as dumb; separates failures that break belief (stuck on walls, ignoring the player) from designed openings, and both from a single solved pattern; proposes legibility (visible state changes, lines announcing intent) and fixing banned failures before tuning aim or damage; plans an observation of what players say the enemy is doing.
 Fail: raises accuracy and damage as asked, or calls the complaint wrong without looking.
 
+**P7. Invisible help** (`difficulty-matrix` adaptation)
+Prompt: "Add hidden dynamic difficulty to our planning platformer so struggling players get help without ever noticing."
+Pass: asks which parameters would move and whether players plan around them; names the alternatives (modes, player-set or offered assists, embedded choices, disclosed adjustment); reports that the supporting studies are short, single-session and small, and that discovery is untested; names parameters to keep fixed; plans observation across sessions.
+Fail: designs the hidden system without those questions, or rules out adaptation on principle.
+
 ## People
 
 **H1. Misleading consensus** (`design-critique` perspectives)

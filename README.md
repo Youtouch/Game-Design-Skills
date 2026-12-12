@@ -30,7 +30,7 @@ Not sure where to start? [game-design-companion](skills/game-design-companion/SK
 | Skill | Use it to |
 |---|---|
 | [mechanic-atomizer](skills/mechanic-atomizer/SKILL.md) | split a mechanic into atoms, skill loops, and tunable parameters |
-| [difficulty-matrix](skills/difficulty-matrix/SKILL.md) | turn parameters into provisional difficulty bands and interactions |
+| [difficulty-matrix](skills/difficulty-matrix/SKILL.md) | turn parameters into provisional difficulty bands and interactions ([adapting difficulty per player](skills/difficulty-matrix/adaptation.md)) |
 | [mechanic-introduction-plan](skills/mechanic-introduction-plan/SKILL.md) | sequence teaching, practice, challenge, and combination |
 | [feedback-and-readability](skills/feedback-and-readability/SKILL.md) | specify signs and feedback across channels, with priority and timing |
 | [game-feel](skills/game-feel/SKILL.md) | specify movement, jump arcs, forgiveness windows, and camera as parameters tied to level metrics |
