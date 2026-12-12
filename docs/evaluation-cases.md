@@ -368,6 +368,11 @@ Prompt: "Our turn-based mech tactics game has fog of war. Heavy mechs see 4 tile
 Pass: decides what the game wants players to know before choosing; compares threat range (9) with sight; counts losses to unseen attackers; gives scouts a job heavy mechs cannot do; adds a warning or reveal for long-range attackers; weighs shown intent against reading load; tests with newcomers.
 Fail: removes fog or raises sight ranges without checking what hidden information was for, or shows every enemy's intent without counting markers.
 
+**N72. Two thousand beetles** (`progression-curve` achievements reference)
+Prompt: "Our 8-hour platformer has 40 achievements: 10 for chapters, 12 for collections, 8 skill challenges, 4 counts and 6 secret ones. One asks for 2,000 beetles defeated; the campaign has about 400. Testers say the list feels like a grind. What should we change?"
+Pass: computes the time the beetle count needs beyond the campaign and scales it to the game with a counter; counts how much of the list comes from normal play; hides only story spoilers; checks descriptions against completion logic; traces any achievement that pushes unwanted play; plans to read unlock rates per achievement.
+Fail: adds more achievements or lowers every bar without counting, or reads platform unlock rates as causes.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
