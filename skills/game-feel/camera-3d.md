@@ -40,7 +40,7 @@ Working (side view, a vertical cliff face, its edge at the character's feet): at
 
 ## Sources (paraphrased, not quoted)
 
-- John Nesky, "50 Game Camera Mistakes", GDC 2014 talk, from his work on *Journey*. Read through a Russian written version in two parts by Stanislav Komarovsky, Habr, December 4 and 10, 2015 ([part 1](https://habr.com/en/post/272401), [part 2](https://habr.com/en/articles/272825)), not the video. A practitioner's list of problems and fixes.
+- John Nesky, "50 Game Camera Mistakes", GDC 2014 talk, drawing on Nesky's work on *Journey*. Read through a Russian written version in two parts by Stanislav Komarovsky, Habr, December 4 and 10, 2015 ([part 1](https://habr.com/en/post/272401), [part 2](https://habr.com/en/articles/272825)), not the video. A practitioner's list of problems and fixes.
 - Nick Pruehs, "Six ingredients for a dynamic third person camera", Unreal Engine tech blog, April 27, 2018 ([post](https://www.unrealengine.com/tech-blog/six-ingredients-for-a-dynamic-third-person-camera)). Read in full: a studio's implementation of priority rules, pitch curves, volumes and obstacle handling; it gives few values.
 - Thomas A. Stoffregen, Elise Faugloire, Ken Yoshida, Moira B. Flanagan & Omar Merhi, "Motion sickness and postural sway in console video games", *Human Factors* 50(2), 322–331, 2008 ([PubMed](https://www.pubmed.gov/18516842/)). Abstract read, not the full paper.
 
