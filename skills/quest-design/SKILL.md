@@ -15,7 +15,7 @@ A quest gives the player a goal, puts something in the way, and changes the worl
 
 ## Procedure
 
-1. **State each quest's purpose** in one line. A quest without a purpose beyond its reward becomes a chore; a short one can still be fine (an errand that shows a place).
+1. **State each quest's purpose** in one line. A quest without a purpose beyond its reward becomes a chore; a short one can still be fine (an errand that shows a place). To plan or review a game's side quests as a whole (purposes, links to the main story, budget, generated jobs), see [side quests](side-quests.md).
 2. **Write the structure:** giver → hook (why the player should care) → objectives → obstacles → choices → resolution → consequences. Note which obstacles use the game's core mechanics; a quest that only asks the player to walk between markers uses none.
 3. **Model the state.** List every flag the questline reads or writes (`miller_alive`, `mill_burned`, `has_ledger`). For each quest, write preconditions (what must be true to start, to complete each objective) and effects.
 4. **Trace branches.** Enumerate the combinations of choices that can occur, including quest order where it is free. For each path, check: can every started quest be finished or explicitly failed? Does any precondition depend on something a previous choice destroyed? Does dialogue reference events that did not happen on this path? A small questline can be enumerated by hand; a large one needs a dependency chart (see `puzzle-design`) and a check per flag.
