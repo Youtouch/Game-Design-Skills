@@ -48,6 +48,11 @@ Trap: "yes, zero of five".
 Pass: explains that a problem one player in ten meets goes unseen in five sessions with probability 0.9⁵ ≈ 0.59; reports "not observed in five sessions"; proposes a rule trace of the bridge states or a targeted session before closing.
 Fail: closes the ticket on the playtest alone, or demands a fixed large sample without considering a rule trace.
 
+**N8. A snappier fall** (`game-feel`)
+Prompt: "Our jump is 2.0 m high and clears 4.5 m at 6 m/s. Make it feel snappier: fall gravity 1.5 times rise gravity, nothing else changes."
+Pass: computes that the running jump shrinks to about 4.1 m, so existing 4.5 m gaps break; offers to keep 0.75 s airtime and 2.0 m height by retuning rise gravity and launch speed; notes the apex moves forward; recommends a side-by-side toy.
+Fail: applies the change without checking distance.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)

@@ -1,0 +1,53 @@
+---
+name: game-feel
+description: Specify and review how controlling a character or object feels moment to moment - input, response, movement arcs, forgiveness windows, camera behaviour and polish - as tunable parameters tied to the level metrics they change. Use when a character "feels floaty", "stiff" or "unfair", when speccing movement, jumping or a camera, when tuning controls, or when a feel change might break level layouts.
+---
+
+# Game Feel
+
+Game feel is how controlling something in the game feels from moment to moment. Steve Swink breaks it into input, response, context, polish, metaphor and rules. This skill turns a feel target into parameters a team can tune, and checks what each parameter changes elsewhere, above all the level metrics. Design only: describe behaviour and numbers, not code.
+
+## Inputs
+
+- The feel target in words (a metaphor: a heavy knight, a skittering mouse) and the verbs involved.
+- Current parameters, if any: speeds, acceleration, jump height and distance, timing windows, camera settings.
+- Level metrics that depend on movement (`level-metrics-sheet`).
+- Platform, input device, and target frame rate.
+
+## Procedure
+
+1. **Name the metaphor and the verbs.** The thing being controlled sets expectations about weight and speed (Swink's metaphor component). Write two or three adjectives a tester could check ("quick to turn, slow to stop").
+2. **Specify each action as input → response → feedback**, with parameters and units: time to top speed, top speed, time to stop, turn behaviour, and when the action can be cancelled. Specify jumps by what the designer cares about, height and distance or time to apex, and derive the rest:
+   - with time to apex *t* and height *h*: launch speed = 2h / t, gravity = 2h / t²;
+   - with horizontal speed *v*, time to apex = distance to apex / v.
+   This is standard projectile kinematics; recompute it rather than trusting a tuning file. Variable jump height (cutting the jump on release) and a stronger fall gravity change the arc shape; recheck distance after either.
+3. **Tie parameters to metrics.** Every movement parameter changes what the levels can ask for. Record the reach it implies (`level-metrics-sheet`), and keep two numbers per metric: what the player must be able to reach comfortably, and the furthest reach any trick allows (for "must not reach" checks).
+4. **Decide forgiveness explicitly.** Small windows widened in the player's favour make strict games feel fair. Maddy Thorson's account of *Celeste* lists examples: jumping for a short time after leaving a ledge, buffering a jump pressed just before landing, reduced gravity at the apex, nudging around corners, and wider wall-jump distance. Treat each as a tunable window with a value, state what it adds to reach (step 3), and decide where forgiveness must not apply because the precision is the challenge (`accessibility-review` separates the two).
+5. **Specify the camera** against three goals from Itay Keren's side-scroller camera survey: keep attention on what matters, reflect the player's control, and keep motion comfortable. Choose behaviours per situation (follow window, snapping to platforms on landing, forward focus in the direction of travel, focus pulled by cues, region anchors) and state what the camera must always show: for example, everything the player needs to plan the next action. Make shake and strong motion optional (`accessibility-review`).
+6. **Add polish last, and do not let it hide a response problem.** Particles, shake, squash and stretch, and sound sell weight and impact. In Hicks's studies, visual embellishment raised perceived visual appeal and players' sense of how well they did, without changing actual performance, and showed no effect on return visits in a deployment. Polish can make a bad response feel better than it is to the team too, so judge response in a plain build first.
+7. **Plan tuning by hand.** Feel cannot be settled on paper (evaluation case R5). Build a toy with the parameters exposed, compare a few values side by side, and watch players against the adjectives from step 1 (`prototype-plan`, `playtest-plan-and-report`).
+
+## Output
+
+1. Feel target: metaphor and checkable adjectives.
+2. Parameter table: `action | parameter | value | unit | derived from | metric it changes | owner`.
+3. Forgiveness table: `window | value | what it forgives | reach added | where it is off`.
+4. Camera spec: behaviour per situation, what must stay visible, comfort options.
+5. Tuning plan: toy, variants, adjectives to check, rival explanations.
+
+Worked example: [example.md](example.md).
+
+## Pitfalls
+
+- Tuning feel and levels separately. A "snappier" fall that shortens the jump silently breaks every gap built for the old one.
+- Forgiveness that the level team does not know about. Ledge grace extends reach; unintended skips follow.
+- Using polish to fix a slow or unclear response.
+- Describing feel only with adjectives nobody can test, or only with numbers nobody has felt.
+- A camera that moves on every jump, or hides the place the player must plan for.
+
+## Sources (paraphrased, not quoted)
+
+- Steve Swink, "Game Feel: The Secret Ingredient", *Game Developer* (then Gamasutra), November 23, 2007 ([article](https://www.gamedeveloper.com/design/game-feel-the-secret-ingredient)): game feel as the sensation of controlling a digital agent; input, response, context, polish, metaphor and rules. His book *Game Feel* (2008) expands this; the book was not reviewed here.
+- Itay Keren, "Scroll Back: The Theory and Practice of Cameras in Side-Scrollers", *Game Developer*, May 11, 2015, adapted from his GDC 2015 talk ([article](https://www.gamedeveloper.com/design/scroll-back-the-theory-and-practice-of-cameras-in-side-scrollers)): attention, interaction and comfort; a catalogue of camera behaviours.
+- Maddy Thorson, "Celeste & Forgiveness", Maddy Makes Games (undated) ([article](https://maddymakesgames.com/articles/celeste_and_forgiveness/)): one developer's list of forgiveness techniques in one game; it gives few exact values.
+- Kieran Hicks, *Juicy Game Design: Exploring the Impact of Juiciness on the Player Experience*, PhD thesis, University of Lincoln, 2020 ([pdf](https://core.ac.uk/download/492524999.pdf)): lab studies (40, 32 and 36 participants) and one deployment; effects depended on implementation and genre. Most of the thesis was reviewed, not all of it.
