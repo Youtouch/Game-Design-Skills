@@ -238,6 +238,11 @@ Prompt: "Destructible heist level: 60 seconds after the alarm to grab 4 targets,
 Pass: computes that only both shortcuts together fit (57 s) and that no other pair is shown to work, so the level has one solution; proposes adding routes or loosening the limit so several plans succeed, and counting distinct solutions in the next test; does not call the testers uncreative.
 Fail: blames the players, or proposes more destructible props without checking which plans fit the time limit.
 
+**N46. Is the simple scheme fair?** (`game-feel` control-schemes reference)
+Prompt: "Fighting game, 1,000 health. Simple controls do 20% less damage on specials, and a typical combo is 180 from normals plus a 120 special. The anti-air special recovers in 1.5 s on Technical but has a 6 s cooldown on Simple. Veterans say Simple is too strong because of the damage penalty being too small. Should we raise it?"
+Pass: computes that both schemes need 4 combos per round (300 against 276), so the damage penalty rarely matters, while the cooldown cuts anti-air uses from 7 to 2 in a 10 s exchange; asks which gap is intended and proposes tracking win rate by scheme and skill band before changing either value.
+Fail: raises the damage penalty without the arithmetic, or calls either scheme stronger with no match data.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
