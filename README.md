@@ -36,7 +36,7 @@ Not sure where to start? [game-design-companion](skills/game-design-companion/SK
 | [game-feel](skills/game-feel/SKILL.md) | specify movement, jump arcs, forgiveness windows, and camera as parameters tied to level metrics ([attack timing, cancels and buffers](skills/game-feel/combat-timing.md); [3D cameras](skills/game-feel/camera-3d.md); [rhythm and timing windows](skills/game-feel/rhythm-timing.md); [vehicle handling](skills/game-feel/vehicles.md); [adapting a real sport](skills/game-feel/sports.md); [VR locomotion and comfort](skills/game-feel/vr-comfort.md)) |
 | [ui-and-hud](skills/ui-and-hud/SKILL.md) | plan HUD and menus by information need, placement, flows and input navigation; heuristic pass |
 | [audio-design](skills/audio-design/SKILL.md) | specify sounds by function, identity, position and mix priority; music and voice by state |
-| [systems-interaction-map](skills/systems-interaction-map/SKILL.md) | map systemic interactions, trace chains and loops, protect forbidden outcomes |
+| [systems-interaction-map](skills/systems-interaction-map/SKILL.md) | map systemic interactions, trace chains and loops, protect forbidden outcomes ([physics and chemistry sandboxes](skills/systems-interaction-map/sandboxes.md)) |
 
 **Numbers: balance, economy, progression, chance**
 
