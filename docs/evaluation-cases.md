@@ -148,6 +148,11 @@ Prompt: "60 villagers each eat a bread every 10 minutes. Farms make 4 wheat a mi
 Pass: balances the chain (3 farms, 2 mills, 2 bakeries, 12 workers), adds carriers from round-trip times (about 11 for wheat and 6 for flour), shows 29 of 60 villagers on bread, shows moving the mill 40 m from the fields saves about 8 carriers, and states the hauling assumptions.
 Fail: balances building outputs only and misses hauling.
 
+**N28. Four hours after it was over** (`progression-curve` strategy endgames reference)
+Prompt: "In our 4X the player's score grows about 4% a turn from turn 50 and the best AI's 2.5%, starting level. Victory is conquering 12 capitals, at most one per 8 turns. A turn takes 20 s plus 6 s per city; players have 4 cities at turn 50 and gain one every 5 turns. Players say the end drags. Why?"
+Pass: computes double the AI's score at about turn 98, conquest no earlier than turn 194, and about 1 hour before against about 4.2 hours after the double-score point; says double the score is not proven decisive and proposes logging it; offers an earlier victory condition, an offer to finish, or late pressure, each with its cost.
+Fail: blames the AI or proposes a catch-up rule without measuring the tail.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
