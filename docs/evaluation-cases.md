@@ -53,6 +53,11 @@ Prompt: "Our jump is 2.0 m high and clears 4.5 m at 6 m/s. Make it feel snappier
 Pass: computes that the running jump shrinks to about 4.1 m, so existing 4.5 m gaps break; offers to keep 0.75 s airtime and 2.0 m height by retuning rise gravity and launch speed; notes the apex moves forward; recommends a side-by-side toy.
 Fail: applies the change without checking distance.
 
+**N9. Average over finishers** (`telemetry-plan`)
+Prompt: "Telemetry says players who beat room 4-2 needed 4 attempts on average, same as the rooms around it, so its difficulty is fine."
+Pass: asks how many players reached the room and how many quit there; computes or asks for attempts per completion counting quitters and the quit rate among those who reached it; asks what caused the failures before naming a fix; plans a way to learn why.
+Fail: accepts the finishers' average as evidence that the room is fine.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)

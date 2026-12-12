@@ -67,6 +67,7 @@ Not sure where to start? [game-design-companion](skills/game-design-companion/SK
 | [social-play-design](skills/social-play-design/SKILL.md) | design co-op, competitive, and asymmetric play around the intended relationship between players |
 | [accessibility-review](skills/accessibility-review/SKILL.md) | separate intended challenge from incidental barriers and propose options ([flash thresholds, CVAA, APX](skills/accessibility-review/references.md)) |
 | [playtest-plan-and-report](skills/playtest-plan-and-report/SKILL.md) | plan a playtest and turn notes into a findings report ([sample size, RITE, rating scales](skills/playtest-plan-and-report/measurement.md)) |
+| [telemetry-plan](skills/telemetry-plan/SKILL.md) | plan gameplay telemetry from design questions: metrics with denominators, events, drop-outs, privacy, and reading it with context |
 
 ## How the skills connect
 
@@ -98,6 +99,7 @@ graph LR
   feedback --> access[accessibility-review]
   loop --> social[social-play-design]
   beats --> test[playtest-plan-and-report]
+  test --> tele[telemetry-plan]
   test --> critique[design-critique]
 ```
 
