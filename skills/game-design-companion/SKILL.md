@@ -48,6 +48,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | quests, branching, consequences | `quest-design` | — |
 | story, lore, dialogue systems, story vs mechanics | `narrative-design` | `quest-design` |
 | co-op, versus, roles, griefing | `social-play-design` | — |
+| snowballing, "games are decided early", catch-up or comeback rules | `social-play-design` (leads-and-comebacks reference) | `systems-interaction-map` |
 | ranked play, matchmaking, queues, smurfs, "unfair matches" | `ranking-and-matchmaking` | `social-play-design` |
 | barriers for disabled players, assist options | `accessibility-review` | — |
 | a playtest plan or notes to summarize | `playtest-plan-and-report` | — |
