@@ -30,7 +30,7 @@ Not sure where to start? [game-design-companion](skills/game-design-companion/SK
 | Skill | Use it to |
 |---|---|
 | [mechanic-atomizer](skills/mechanic-atomizer/SKILL.md) | split a mechanic into atoms, skill loops, and tunable parameters |
-| [difficulty-matrix](skills/difficulty-matrix/SKILL.md) | turn parameters into provisional difficulty bands and interactions ([adapting difficulty per player](skills/difficulty-matrix/adaptation.md); [failure cost and checkpoints](skills/difficulty-matrix/failure-cost.md); [games with one difficulty](skills/difficulty-matrix/one-difficulty.md)) |
+| [difficulty-matrix](skills/difficulty-matrix/SKILL.md) | turn parameters into provisional difficulty bands and interactions ([adapting difficulty per player](skills/difficulty-matrix/adaptation.md); [failure cost and checkpoints](skills/difficulty-matrix/failure-cost.md); [games with one difficulty](skills/difficulty-matrix/one-difficulty.md); [computer opponents](skills/difficulty-matrix/computer-opponents.md)) |
 | [mechanic-introduction-plan](skills/mechanic-introduction-plan/SKILL.md) | sequence teaching, practice, challenge, and combination |
 | [educational-game-design](skills/educational-game-design/SKILL.md) | design a game that teaches something outside the game: build the content into the winning action, remove cues that bypass it, plan scaffolding, spaced sessions and a test outside the game |
 | [feedback-and-readability](skills/feedback-and-readability/SKILL.md) | specify signs and feedback across channels, with priority and timing ([displayed odds](skills/feedback-and-readability/displayed-odds.md)) |
