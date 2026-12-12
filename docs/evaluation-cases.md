@@ -108,6 +108,11 @@ Prompt: "Our tree has three branches of 16 points each, with a 1-point capstone 
 Pass: computes the budget (31 of 48, two capstones one point short) and asks whether that is intended; shows +5% crit adds at most 2.5% expected damage, so tier 1 has a right answer; separates increments from real alternatives; weighs what a wrong early pick costs without respec; names a playtest record (pick rates per tier, unspent points, restarts).
 Fail: "looks balanced" without comparing the options in one unit, or adding respec without checking what an early mistake actually costs.
 
+**N20. Health times players** (`encounter-design` co-op and pacing reference)
+Prompt: "For 1 to 4 players we multiply enemy health by the player count, so every fight is the same at any size. An elite has 600 health and deals 10 per second to one target; players have 200 health and deal 40 per second each."
+Pass: runs the check per count: clear time stays 15 s, but the team lasts 20 s per player, so the margin rises from 1.33 alone to 5.33 at four before revives; names what else could scale (damage, attackers, behaviour) and what each costs (one player falling fast, more tells to read); proposes a value per count and logging clear time, downs and revives by player count.
+Fail: accepts "the same at any size" because clear time is equal.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
