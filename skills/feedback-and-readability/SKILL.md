@@ -23,7 +23,7 @@ Players act on what they perceive and infer, not on the rules as written. This s
 5. **Check timing.** A telegraph must last longer than the reaction it demands for this audience; feedback should arrive close enough to the action to be attributed to it. Do not invent universal millisecond thresholds; state an estimate and how it will be checked in the target build.
 6. **Set priority.** List which signals can occur together. When they compete, which wins? Critical threats should not be masked by reward effects. Keep a noise budget: every signal added makes the others harder to notice.
 7. **Check consistency.** One visual language per meaning (the same colour or sound should not mean "danger" in one place and "collectible" in another), unless a deliberate subversion is part of the experience and is recoverable.
-8. **Tune response for feel** only after the information works. Screen shake, hit pause, and particles can strengthen a correct message; they cannot repair a missing one.
+8. **Tune response for feel** only after the information works. Screen shake, hit pause, and particles can strengthen a correct message; they cannot repair a missing one. For movement and camera tuning, see `game-feel`.
 9. **Plan observation.** Distinguish "did not perceive", "perceived but misread", and "understood but could not act".
 
 ## Output

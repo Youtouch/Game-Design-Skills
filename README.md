@@ -79,6 +79,7 @@ graph LR
   teardown[design-teardown] --> idea
   gdd --> loop[core-loop-analysis]
   loop --> atom[mechanic-atomizer]
+  loop --> deep[design-deepening]
   atom --> matrix[difficulty-matrix] --> intro[mechanic-introduction-plan]
   atom --> feedback[feedback-and-readability]
   atom --> feel[game-feel] --> metrics
