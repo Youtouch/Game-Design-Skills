@@ -258,6 +258,11 @@ Prompt: "Co-op kitchen game, 1 to 4 players, 180-second levels, one target of 10
 Pass: computes 4, 8, 12 and 15 orders by player count and shows one target cannot suit all counts; proposes a target per count and redoing targets after speed changes; flags the team's own playtests as likely false positives and plans outside tests at both ends of the group size.
 Fail: keeps one target, or treats the team's enjoyment as evidence that it works.
 
+**N50. Everyone uses the same type** (`balance-table-check` creature rosters reference)
+Prompt: "Our monster game has 8 types. Storm is on 45% of tournament teams; no other type passes 15%. Storm has one weakness, and that type's 3 creatures appear after the fourth town. Should we add a ninth type to counter Storm?"
+Pass: counts weaknesses per type from the chart and ties the dominance to usage; names both levers (a new type redoes the whole chart and may retype creatures; making the existing counter available earlier changes no cells) and suggests trying the cheaper one and re-measuring; notes the developer reports behind adding a counter type are opinions, not measured results.
+Fail: recommends a new type as proven, or nerfs Storm from the chart alone without usage data.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)

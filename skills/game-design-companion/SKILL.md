@@ -44,6 +44,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | physics or element sandbox, many solutions, building tools, destructible worlds, "everyone solves it the same way" | `systems-interaction-map` (sandboxes reference) | `puzzle-design`, `playtest-plan-and-report` |
 | stat tables, dominant options | `balance-table-check` | — |
 | going first, seat or side advantage, "player 2 always loses" | `balance-table-check` (turn-order reference) | `card-game-design`, `telemetry-plan` |
+| creature collecting, type chart, team building, fusion, "everyone uses the same type" | `balance-table-check` (creature rosters reference) | `telemetry-plan`, `progression-curve` |
 | a card game, deck-builder or set; "my deck never works", "games are decided by the draw" | `card-game-design` | `balance-table-check`, `loot-table-design` |
 | roguelike deckbuilder, card offers after fights, card removal, "I never draw my best card" | `card-game-design` (deckbuilders reference) | `progression-curve`, `telemetry-plan` |
 | a hero, class or loadout kit; "this character is unfair, useless or samey" | `ability-kit-design` | `balance-table-check`, `enemy-design` |
