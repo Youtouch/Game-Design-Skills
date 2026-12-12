@@ -138,6 +138,11 @@ Prompt: "Our cars top out at 60 m/s, brake at 15 m/s² and hold 12 m/s² sideway
 Pass: computes the hairpin's limit (about 15.5 m/s) and the 112 m braking distance from top speed, shows the corner appears after the latest braking point and that braking on sight still arrives at about 35 m/s; proposes moving the crest, an earlier marker or a slower approach, and testing crash locations.
 Fail: calls it a learning curve without comparing sight distance with braking distance.
 
+**N26. Three Archers for wave 1** (`encounter-design` tower defense reference)
+Prompt: "Path 30 tiles, grunts move 1 tile a second, spawn 0.5 s apart. Wave 1: 10 grunts of 60 health; wave 2: 12 of 70. Archers cost 50, deal 20 a second and cover 4 tiles of path. Players start with 150 and get 5 per kill. Is the opening fair?"
+Pass: computes the 8.5 s window and 170-damage cap per Archer, shows 3 Archers cap at 510 against 600 so at least 2 grunts leak, carries the reduced income into wave 2 (570 or at most 760 against 840), states the cap ignores overkill and targeting, and proposes more starting money or lower health.
+Fail: judges fairness from tower and enemy stats without timing a wave.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
