@@ -57,6 +57,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | open world, map density, "empty world", too many map icons | `level-beat-chart` (open worlds reference) | `level-metrics-sheet`, `quest-design` |
 | horror, dread, jump scares, chase sequences, "it stopped being scary" | `level-beat-chart` (tension-and-horror reference) | `enemy-design`, `accessibility-review` |
 | jumps, routes, sightlines, getting lost | `level-metrics-sheet` | — |
+| metroidvania, ability gates, backtracking, shortcuts, sequence breaks | `level-metrics-sheet` (ability-gated worlds reference) | `level-beat-chart`, `feedback-and-readability` |
 | multiplayer map, spawns, lanes, choke points, high ground, "one side always wins" | `level-metrics-sheet` (multiplayer maps reference) | `social-play-design`, `telemetry-plan` |
 | racing track, corners, braking points, overtaking, "everyone crashes at the same corner" | `level-metrics-sheet` (racing tracks reference) | `game-feel`, `level-beat-chart` |
 | a combat fight | `encounter-design` | `feedback-and-readability` |
