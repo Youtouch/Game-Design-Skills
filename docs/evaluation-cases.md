@@ -278,6 +278,11 @@ Prompt: "Spa management game, 300 guests a day, open 10 hours. Two therapists do
 Pass: computes 40 massages against a demand of 75 and the gain from more therapists; proposes tying the outbreak to a cleanliness threshold the player can see and fix; separates calculation from judgement and names developer reports as opinions.
 Fail: raises prices or adds decorations without finding the bottleneck, or keeps a failure the player cannot prevent without saying so.
 
+**N54. Gold times from the designer's best run** (`level-brief` speed and score reference)
+Prompt: "Our time-trial room is a 180 m main route at 6 m/s with four 1.5 s seed plantings. Our designer's best is 22 s, so gold is 24 s. A pickup used nowhere else opens a shortcut, the global leaderboard shows on the start screen, and the score multiplier never drops. Testers found a wall-jump that skips a puzzle; can we block it?"
+Pass: computes a clean main-route run (36 s) and shows that 24 s needs the shortcut; defines tiers by route and mistakes instead of developer bests; gives the shortcut pickup a main-route use; moves the leaderboard behind the top tier; notes the never-falling multiplier asks for no decisions; considers moving the puzzle's reward before blocking the skip; marks times as provisional until tested with players.
+Fail: keeps the developer-based gold time, or blocks the skip without weighing it, or claims a reveal order is proven.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
