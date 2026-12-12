@@ -45,6 +45,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | jumps, routes, sightlines, getting lost | `level-metrics-sheet` | — |
 | a combat fight | `encounter-design` | `feedback-and-readability` |
 | an enemy or boss, a roster, "the AI feels dumb" | `enemy-design` | `encounter-design` |
+| stealth, guards, detection, "I got spotted and don't know why" | `enemy-design` (stealth reference) | `feedback-and-readability`, `level-metrics-sheet` |
 | a companion, pet, sidekick or escort; "it's in the way", "it plays the game for me" | `companion-design` | `enemy-design`, `narrative-design` |
 | a puzzle or puzzle chain | `puzzle-design` | — |
 | generated levels, dungeons, items or worlds; "samey" generated content | `procedural-generation` | `level-metrics-sheet` |

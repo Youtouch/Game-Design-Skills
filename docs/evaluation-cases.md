@@ -220,6 +220,11 @@ Prompt: "Our dog companion walks slower than the player, must be present to open
 Pass: separates burden (waiting at every exit, computed from the speeds if given) from taking the player's action (automatic digging); proposes levers for each (remove the exit rule or let the dog catch up; turn digging into a cue the player acts on); names any rule bend and where it would show; plans to measure waiting time and what players say.
 Fail: adds more personality or dialogue to compensate, or speeds the dog up without asking what its job is.
 
+**H10. Spotted for no reason** (`enemy-design` stealth reference)
+Prompt: "In our stealth level, players crossing a lit courtyard keep getting spotted and say it's random. The guard's meter fills in 2.5 s in light, the courtyard is 6 m wide, and players crouch at 2 m/s. Sprinting is 5 m/s. What's wrong?"
+Pass: computes that a crouched crossing takes 3 s, longer than the fill, so crouching always fails and only sprinting works; checks whether sprint noise reaches the guard; asks whether the meter is visible early enough for players to see why; proposes levers (shadow, slower fill, a readable patrol) tied to the level's intent.
+Fail: calls the detection random or tunes values without computing time in sight.
+
 ## Convention-breaking
 
 **C1. Easy climax** (`level-beat-chart`)
