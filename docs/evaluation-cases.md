@@ -173,6 +173,11 @@ Prompt: "Online action RPG with an open gold auction house. Our best ring drops 
 Pass: works out self-found time (about 3.3 hours average, 2.3 median) against copies dropped across players (about 1,200 an hour, most unwanted by their finders), so the price falls and buying takes minutes; shows the fee removes a tiny share of gold created and does not restore the hunt; offers levers such as binding chase items, party or in-person trade, or accepting a gold hunt; proposes measuring the share of upgrades bought against found.
 Fail: raises the fee or cuts the drop rate without comparing finding against buying.
 
+**N33. One mistake wipes the raid** (`encounter-design` raids reference)
+Prompt: "8-player raid boss: 2 tanks, 2 healers, 4 damage dealers at about 12,000 each, tanks 3,000, healers 1,500. 24 million health, enrage at 8 minutes, one 60-second phase where it can't be hit. Every 90 seconds 3 marked players must each reach a spot within 6 seconds in a 40 m arena (run speed 7 m/s) or everyone dies. Testers say it feels impossible. Is it a skill issue?"
+Pass: shows the damage needed (about 57,100 per second over 420 s) exceeds the group's ideal 57,000, so it cannot be won; shows the far spot leaves about 0.3 s to react; computes a pull surviving 15 marks at 95% each (about 46%); proposes lower health, more time or nearer spots, and making a miss cost only that player.
+Fail: calls it a skill issue or tunes by feel without the damage and timing arithmetic.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
