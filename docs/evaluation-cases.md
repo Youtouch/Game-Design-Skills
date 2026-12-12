@@ -488,6 +488,11 @@ Prompt: "At 60 fps our dodge is invulnerable on frames 3-10 and moves 3 m; our p
 Pass: works out that dodging through a 3-frame blade pass allows 6 frames, the same precision as the parry; shows a dodge away cannot punish (about 20 frames to return plus 40 to land, against 40 of recovery) while a parry can; concludes the issue is that only the parry pays off, not the window; proposes giving the dodge its own job (an unparryable attack with its own telegraph) and testing parry success per attack before resizing.
 Fail: shrinks the parry window without comparing what each action gives, or gives a reaction-time figure with no source.
 
+**N96. The rifle snipes on controller** (`game-feel` aiming reference)
+Prompt: "Our cross-play shooter's rifle has a 25 m effective range. On gamepad, the crosshair slows to 40% within 3 degrees of a target, the camera turns with a moving target at 50% of its angular speed, and shots within 0.8 degrees of a target's edge count as hits at any distance; mouse players get the near-miss hits too. Targets are 0.5 m wide. Controller players hit rifle shots at 30 m and complain the camera drags them off new enemies. What do we change?"
+Pass: works out that a 0.5 m target is about 0.95 degrees wide at 30 m and the near-miss zone makes it about 2.55 degrees, roughly 2.7 times wider, so the zone should fall away past 25 m; works out that a target strafing at 6 m/s at 10 m pulls the camera about 17 degrees per second, about 8.6 degrees in an assumed half second, so following should stop when the stick moves away; keeps slowdown and following off the mouse; proposes tuning the stick with assistance off before adding parts back one at a time.
+Fail: changes one overall aim-assist strength value, or removes assistance from controllers without separating its parts.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
