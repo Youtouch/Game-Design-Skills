@@ -104,6 +104,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | co-op, versus, roles, griefing | `social-play-design` | — |
 | party game, couch co-op, phones as controllers, mixed groups, "too hard with two, too easy with four" | `social-play-design` (party games reference) | `playtest-plan-and-report`, `mechanic-introduction-plan` |
 | asynchronous play, turns hours apart, ghosts, messages or structures from other players, "matches take weeks" | `social-play-design` (asynchronous play reference) | `telemetry-plan`, `ranking-and-matchmaking` |
+| build and raid, players attack each other's bases or dungeons, base layouts, "one army beats every base", "I lose everything overnight" | `social-play-design` (build and raid reference) | `live-content-plan`, `ranking-and-matchmaking` |
 | spectators, streaming, esports broadcast, audience voting, "viewers can't follow it" | `social-play-design` (spectators reference) | `feedback-and-readability`, `ui-and-hud` |
 | snowballing, "games are decided early", catch-up or comeback rules | `social-play-design` (leads-and-comebacks reference) | `systems-interaction-map` |
 | one versus many, killer and survivors, monster and hunters, "nobody wants to play the killer" | `social-play-design` (one versus many reference) | `ranking-and-matchmaking`, `telemetry-plan` |

@@ -333,6 +333,11 @@ Prompt: "Our mystery takes place in a town that resets every 20 minutes, and onl
 Pass: computes 72 of 120 minutes (60%) spent repeating known steps; shortens steps the player has already solved (a password, a known location, a helper) and recomputes; fixes the random patrol to a learnable schedule; checks that each loop leaves a lead to try; lists each character's memory rule; plays the first loops with new testers.
 Fail: lengthens the loop or adds a skip without measuring the repeated time or keeping the first pass through each step.
 
+**N65. Robbed overnight** (`social-play-design` build-and-raid reference)
+Prompt: "Players build trap vaults and raid each other's vaults while the owner is offline. A successful raid takes 20% of stored coins. Most players get about 3 raids overnight and 70% succeed. Raiders choose from three vaults sorted by rating, and at the top level everyone uses the same loadout. Players complain when they log in. Should we add a shield after each raid?"
+Pass: computes the expected share kept (0.86³ ≈ 64%) before choosing; weighs rewards from stars with nothing stolen, a cap on losses, or defense rewards; computes raids per vault for the median builder under rating-sorted lists; builds a loadout-against-vault matrix and treats one dominant loadout as its own problem; checks trap fairness and replays for builders.
+Fail: adds a shield without computing losses, or treats the complaints as only a loss problem.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
