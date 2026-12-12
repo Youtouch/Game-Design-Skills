@@ -49,6 +49,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | sound, music, cluttered mix, "play by sound" | `audio-design` | `feedback-and-readability` |
 | systemic interactions, unintended combos | `systems-interaction-map` | `balance-table-check` |
 | physics or element sandbox, many solutions, building tools, destructible worlds, "everyone solves it the same way" | `systems-interaction-map` (sandboxes reference) | `puzzle-design`, `playtest-plan-and-report` |
+| day-night cycle, weather, storms, "nobody goes out at night", "rain is just annoying" | `systems-interaction-map` (time and weather reference) | `level-beat-chart`, `telemetry-plan` |
 | stat tables, dominant options | `balance-table-check` | — |
 | going first, seat or side advantage, "player 2 always loses" | `balance-table-check` (turn-order reference) | `card-game-design`, `telemetry-plan` |
 | shooter weapons against other players, time to kill, "one gun is best at every range" | `balance-table-check` (shooter weapons reference) | `level-metrics-sheet`, `telemetry-plan` |
