@@ -28,6 +28,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | difficulty ramps, bands, spikes | `difficulty-matrix` | `level-beat-chart` |
 | tutorials, onboarding, teaching order | `mechanic-introduction-plan` | `feedback-and-readability` |
 | players misreading or missing something | `feedback-and-readability` | `accessibility-review` |
+| hit chances, success odds, "the RNG is rigged" | `feedback-and-readability` (displayed-odds reference) | `loot-table-design` |
 | HUD, menus, settings screens, navigation | `ui-and-hud` | `accessibility-review` |
 | sound, music, cluttered mix, "play by sound" | `audio-design` | `feedback-and-readability` |
 | systemic interactions, unintended combos | `systems-interaction-map` | `balance-table-check` |

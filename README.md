@@ -32,7 +32,7 @@ Not sure where to start? [game-design-companion](skills/game-design-companion/SK
 | [mechanic-atomizer](skills/mechanic-atomizer/SKILL.md) | split a mechanic into atoms, skill loops, and tunable parameters |
 | [difficulty-matrix](skills/difficulty-matrix/SKILL.md) | turn parameters into provisional difficulty bands and interactions ([adapting difficulty per player](skills/difficulty-matrix/adaptation.md)) |
 | [mechanic-introduction-plan](skills/mechanic-introduction-plan/SKILL.md) | sequence teaching, practice, challenge, and combination |
-| [feedback-and-readability](skills/feedback-and-readability/SKILL.md) | specify signs and feedback across channels, with priority and timing |
+| [feedback-and-readability](skills/feedback-and-readability/SKILL.md) | specify signs and feedback across channels, with priority and timing ([displayed odds](skills/feedback-and-readability/displayed-odds.md)) |
 | [game-feel](skills/game-feel/SKILL.md) | specify movement, jump arcs, forgiveness windows, and camera as parameters tied to level metrics ([attack timing, cancels and buffers](skills/game-feel/combat-timing.md); [3D cameras](skills/game-feel/camera-3d.md)) |
 | [ui-and-hud](skills/ui-and-hud/SKILL.md) | plan HUD and menus by information need, placement, flows and input navigation; heuristic pass |
 | [audio-design](skills/audio-design/SKILL.md) | specify sounds by function, identity, position and mix priority; music and voice by state |

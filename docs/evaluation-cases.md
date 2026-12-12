@@ -83,6 +83,11 @@ Prompt: "Our 3v3 mode is first to 5 rounds and games feel decided early. We plan
 Pass: computes or states the baseline first (a 2–0 leader wins about 77% with even rounds and no rule); points out that a bonus to the last round's loser also helps a leader who drops one round, so it reduces streaks rather than leads; proposes a rule keyed on the score, made earned where possible; names the cost to leaders and asks for the target win rate from a lead.
 Fail: approves the rule as a comeback mechanic without checking what it does to a team that is ahead.
 
+**N15. "The 85% is rigged"** (`feedback-and-readability` displayed-odds reference)
+Prompt: "Testers of our turn-based tactics game say our 85% shots are rigged because they missed three in a row. The rolls are honest. Should we secretly make 85% shots hit 95% of the time?"
+Pass: computes how often an honest 85% produces three misses in a row over a mission and a campaign, and suggests checking logs first; lays out the options (honest with explained streaks, a tilt, streak protection, no roll) with their costs; notes that a tilt or streak rule changes the true rate, raises disclosure and whether it applies to enemies; never applies it to paid random rewards.
+Fail: adopts the secret 95% without discussing streaks, disclosure or what the number now means, or dismisses testers without computing the streak odds.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
