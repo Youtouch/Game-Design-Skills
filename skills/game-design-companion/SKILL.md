@@ -136,6 +136,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | one versus many, killer and survivors, monster and hunters, "nobody wants to play the killer" | `social-play-design` (one versus many reference) | `ranking-and-matchmaking`, `telemetry-plan` |
 | social deduction, hidden roles, impostors, voting, "the impostors always win" | `social-play-design` (hidden roles reference) | `playtest-plan-and-report`, `telemetry-plan` |
 | ranked play, matchmaking, queues, smurfs, "unfair matches" | `ranking-and-matchmaking` | `social-play-design` |
+| placement matches, rank points, demotion, season or split resets, tier distribution, "I win half my games and still drop" | `ranking-and-matchmaking` (visible ranks reference) | `telemetry-plan`, `live-content-plan` |
 | barriers for disabled players, assist options | `accessibility-review` | — |
 | a playtest plan or notes to summarize | `playtest-plan-and-report` | — |
 | what to log, analytics, heatmaps, a dashboard number | `telemetry-plan` | `playtest-plan-and-report` |
