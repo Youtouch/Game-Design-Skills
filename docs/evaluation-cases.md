@@ -268,6 +268,11 @@ Prompt: "Four-player asynchronous tactics game, fixed turn order, 30 rounds. Pla
 Pass: computes 9 hours between a player's turns and about 15 days per match; offers free order within a round or simultaneous orders with a timer and names the conflict rule either needs; flags capture of offline players and offers resolution without the defender or parallel competition; plans to measure drop-outs rather than assume the cause.
 Fail: shortens the match without computing the wait, or keeps raids on offline players without noting the cost to them.
 
+**N52. The same plan costs more for some players** (`card-game-design` auto battlers reference)
+Prompt: "Auto battler, 8 players, shared pool. Two-costs: 12 kinds, 18 copies each. At level 6 a slot is a two-cost 35% of the time, 5 slots, rerolls cost 2 gold. A player holds 4 of a unit and needs 9; two other players hold 4 and 3. Others have bought 40 other two-costs. Is going for three stars reasonable?"
+Pass: computes the per-slot chance from tier odds and copies left (about 0.015 contested, 0.028 if uncontested), the per-shop chance, and the gold to finish (about 200 against about 80); says contested units must be visible so players can switch; treats the cost tables as the game's own numbers, not a general rule.
+Fail: uses the tier odds alone, ignores copies held by other players, or calls the plan good or bad without the gold figure.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
