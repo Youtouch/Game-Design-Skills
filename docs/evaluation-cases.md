@@ -318,6 +318,11 @@ Prompt: "Our match-3 game's levels 43, 44 and 45 test at 93%, 94% and 92% losses
 Pass: turns difficulty into expected attempts per win (about 14, 17 and 13) and sums the run; spaces hard levels with easier ones rather than easing all; cuts elements to three or four and gives the new blocker its own look and an easier introduction; shortens the hard level by cutting goal and moves together; calibrates bot figures against human testers; proposes a live test of easier versions watching dropout and spending, without claiming which wins.
 Fail: adds moves to every level, or keeps the run because hard levels earn more, without computing attempts or naming the trade-off.
 
+**N62. The tier-6 order** (`economy-model` crafting reference, merge boards step)
+Prompt: "In our merge game two items make one of the next tier. Players hold 100 energy, each spawn costs 1, and the order board shows four orders, all for tier-6 items. The board has 35 cells. Players say they keep selling items and running out of energy. Should we raise the energy cap?"
+Pass: computes 2⁵ = 32 spawns per tier-6 order and 128 for the board, against 100 energy; notes the cells tied up by items in progress; mixes order difficulty (easy, medium, hard) rather than only raising the cap; checks how full the board is when players return; sends paid energy questions to monetization review.
+Fail: raises the cap or adds paid energy without computing spawns per order.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
