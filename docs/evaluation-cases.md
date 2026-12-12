@@ -433,6 +433,11 @@ Prompt: "In our action-adventure quarry level, 5 of 12 testers searched over 3 m
 Pass: locates the problem at one decision point rather than the whole level; tries layered quieter cues there before paint and limits paint to that route; separates reaching the goal from learning the way back and notes that a marker may help the first while teaching less; adds a landmark at the return junction; offers stronger guidance as a setting; retests with criteria set in advance.
 Fail: paints everything or restores the marker without locating the problem, or claims the change will work without a retest.
 
+**N85. Poison never matters** (`ability-kit-design` status effects reference)
+Prompt: "In our party RPG, two archers apply poison (8 per second for 5 s, and 4 per second for 8 s) and a new copy replaces the old one. Poison arrows have a 25% chance to poison every 2 s shot, the other arrow deals 10 more per hit, fights last about 12 s and bosses are immune. Testers say poison never matters. Should we double poison damage?"
+Pass: shows that a weaker copy replacing a stronger one visibly lowers damage and proposes a merge rule that keeps total damage; compares expected poison damage over a 12 s fight with the plain arrow and finds direct damage wins mostly because of when poison lands; replaces boss immunity with a reduced, visible effect; adds reminder text where poison is gained; plans to measure uptime and pick rates in ordinary and boss fights.
+Fail: doubles the number without checking stacking, landing time or boss immunity, or claims the change will raise use without a test.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
