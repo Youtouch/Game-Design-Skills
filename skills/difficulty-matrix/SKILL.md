@@ -17,7 +17,7 @@ Turn atomic parameters into graded intensity levels so challenge can be dialled 
 3. **Define provisional levels** useful to this audience and decision. Five named bands are an optional convention, not a validated scale. Give each parameter a value per band.
 4. **Model combinations.** Keep the parameter vector as the primary description. When parameters combine into one demand (for example, several timings into a single reaction window), derive that quantity explicitly. If a weighted score helps compare drafts, disclose weights, units, and the untested additive assumption; it is not measured perceived difficulty.
 5. **Inspect interactions.** Identify combinations that may amplify demands. Proposed caps are hypotheses until checked; do not assume a score proves safety or that two parameters can never peak together.
-6. **Set demand targets** by phase, audience, and ability stage, as bands or parameter vectors. Mark which phases are optional or opt-in.
+6. **Set demand targets** by phase, audience, and ability stage, as bands or parameter vectors. Mark which phases are optional or opt-in. If difficulty will change per player (modes, assists, automatic adjustment), decide who changes it and which parameters stay fixed: see [adaptation](adaptation.md).
 7. **Plan validation:** which observations distinguish misunderstanding, execution difficulty, intended challenge, and participation barriers. Record audience, exposure, assists, and build; failure counts alone do not confirm perceived difficulty.
 
 ## Output
@@ -38,5 +38,6 @@ Worked example: [example.md](example.md) (sprout seed, with a derived timing win
 - Sunder Iyer, "Rational Game Design in a Hurry", dev.to, 2021 (difficulty matrix, sweet spot).
 - Luke McMillan, "The Rational Design Handbook: An Intro to RLD", Game Developer, 2013 (complexity vs difficulty, modifiers, playtest regression).
 - Chris McEntee, "Rational Design: The Core of Rayman Origins", Game Developer, 2012.
+- Difficulty adaptation sources (Denisova & Cairns 2015; Smeddinck et al. 2016; Chen 2007; Hunicke & Chapman) are in [adaptation.md](adaptation.md).
 
 Evidence standards: [demands and observation](../design-critique/demands-and-observation.md), [source boundaries](../design-critique/sources.md). Bibliography entries outside that review are background references, not re-verified claims.
