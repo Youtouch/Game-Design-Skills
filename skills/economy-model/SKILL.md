@@ -31,7 +31,7 @@ Design-level economy modelling. No engine code: output is a flow diagram, a rate
 6. **Sink health.** Ratio `sinks/sources` per resource. No universal ratio establishes inflation or stall. Inspect reserves, finite goals, optional spending, changing rates, and the desired accumulation path; a ratio above one drains stock only while those flows persist. Name which sinks scale with wealth (taxes, % fees, repairs) vs fixed sinks.
 7. **Converter loops.** Multiply exchange rates around every cycle (A->B->C->A). A product > 1 indicates gross gain per cycle. Check fees, rounding, limits, time, availability, and repeatability before claiming unbounded gain or an exploit; a bounded profitable trade can be intentional. For crafting (recipe access, pricing crafted items against their parts, stations): [crafting.md](crafting.md). For automated production lines (machine counts per target rate, recipes with more than one output, transport limits), see [factory and automation games](factories.md).
 8. **Stress cases.** Re-run with the top 1% player (max rate), a returning player (large lump), and a payer (purchased currency). Flag where outcomes diverge by more than the design intent.
-9. **Verdict and levers.** For each issue, name the lever: change rate, add or scale a sink, add a cap, add decay, or gate by time.
+9. **Verdict and levers.** For each issue, name the lever: change rate, add or scale a sink, add a cap, add decay, or gate by time. For carry limits, bags and stashes as a cap (slots, weight, grids, soft limits, trips to sell): [inventory.md](inventory.md).
 
 ## Output template
 
