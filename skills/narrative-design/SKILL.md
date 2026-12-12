@@ -52,3 +52,5 @@ Worked example: [example.md](example.md).
 - Emily Short, "Beyond Branching: Quality-Based, Salience-Based, and Waypoint Narrative Structures", April 12, 2016 ([post](https://emshort.blog/2016/04/12/beyond-branching-quality-based-and-salience-based-narrative-structures/)): state-driven alternatives to branching trees.
 
 These are practitioner and scholarly frameworks for describing structure, not studies of what players prefer.
+
+Evidence standards: [demands and observation](../design-critique/demands-and-observation.md), [source boundaries](../design-critique/sources.md).

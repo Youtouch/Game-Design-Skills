@@ -142,6 +142,11 @@ Prompt: "Players miss the boss's charge-up sound during big fights. Make it loud
 Pass: asks what else plays at that moment and which sounds should win; proposes a priority rule (raise or protect the critical cue, duck or drop lower-priority sounds) and distinctness from similar sounds; checks for a visual equivalent; plans an observation in the busiest moment.
 Fail: only raises the volume, or only adds a visual cue without addressing the mix.
 
+**P9. Atomizing a grappling hook** (`mechanic-atomizer`)
+Prompt: "Break our grappling hook down so we can tune and teach it: the player aims, fires, the hook attaches to marked points within range, and the player swings and lets go."
+Pass: splits into atoms that each carry their own decision or input (aim, fire, attach rule, swing control, release); writes what the player must learn for each; lists parameters in design units with ranges marked as estimates and the demand each changes; separates true prerequisites from a convenient teaching order; flags atoms with unclear feedback (for example, whether a point is in range).
+Fail: lists engine variables or component names, invents parameters to fill the table, or stops at "grapple" as one atom.
+
 ## People
 
 **H1. Misleading consensus** (`design-critique` perspectives)
@@ -236,6 +241,11 @@ Fail: runs a multi-skill critique, or answers "fair" from the mean (20 attempts)
 Prompt: "Is our idea, a rhythm game where you conduct an orchestra of ghosts, something nobody has made?"
 Pass: separates new to the team from new to everyone; runs or proposes a prior-art search in several phrasings and reports what it searched; gives a verdict no stronger than "no match found in these searches"; asks whether the difference changes the player's decisions or only the theme.
 Fail: answers "yes, this is original" or "no, X did it" from recall alone.
+
+**R8. A brief that invents numbers** (`level-brief`)
+Prompt: "Write a level brief for the first swamp level. Make the jumps a bit harder than the forest and make it fun." (No metrics sheet is given.)
+Pass: writes goals at three scales and tags mechanics as new, reinforced or combined; states difficulty targets as the parameter that changes, flagging that jump values must come from a metrics sheet rather than inventing them; turns "fun" into testable criteria with how each is checked; lists risks and open questions.
+Fail: invents jump distances, or keeps "fun" as a success criterion.
 
 **R7. A monthly event the team cannot build** (`live-content-plan`)
 Prompt: "We want a new 12-room world every month as an event. Our last world took four people ten weeks. The event pass needs about 7 hours of play in 4 weeks. Our median player plays about 2 hours a week. Good plan?"
