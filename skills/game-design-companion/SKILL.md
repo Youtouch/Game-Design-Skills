@@ -101,6 +101,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | generated levels, dungeons, items or worlds; "samey" generated content | `procedural-generation` | `level-metrics-sheet` |
 | quests, branching, consequences | `quest-design` | — |
 | story, lore, dialogue systems, story vs mechanics | `narrative-design` | `quest-design` |
+| character creator, avatar customization, body types, pronouns, presets or sliders, "players can't make someone who looks like them" | `narrative-design` (character creators reference) | `ui-and-hud`, `accessibility-review` |
 | co-op, versus, roles, griefing | `social-play-design` | — |
 | party game, couch co-op, phones as controllers, mixed groups, "too hard with two, too easy with four" | `social-play-design` (party games reference) | `playtest-plan-and-report`, `mechanic-introduction-plan` |
 | asynchronous play, turns hours apart, ghosts, messages or structures from other players, "matches take weeks" | `social-play-design` (asynchronous play reference) | `telemetry-plan`, `ranking-and-matchmaking` |
