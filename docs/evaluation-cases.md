@@ -288,6 +288,11 @@ Prompt: "Players have 150 health. SMG: 0.07 s between shots, 18/12/9 damage at 5
 Pass: computes shots and time to kill per range (rifle 0.50 s everywhere, fastest at every range; marksman 1.20 s and shotgun fastest nowhere); shows a 20% buff alone does not give them a range (marksman 72 still needs 3 shots); proposes changes that give each weapon a range and recomputes; notes every-shot-hits times favour fast-firing weapons; asks what the overall time to kill should reward; plans provisional bounds for post-launch data.
 Fail: applies the buff without computing per-range times, or treats the table as a ranking without accuracy.
 
+**N56. A short-reach grappler for an all-rush cast** (`ability-kit-design` fighting-game rosters reference)
+Prompt: "Our fighter has 8 characters: five ground rushers, two ground zoners, one air rusher. Longest normals are 1.1, 1.3, 1.4, 1.2, 1.6, 1.8, 1.3 and 1.5 m. We want to add a grappler with a 0.9 m longest normal and 1.8 m/s walk. Players also want the zoner's weak recovery removed."
+Pass: maps the cast and counts cells (no air zoner; five ground rushers, some overlapping); computes the grappler's gap to the median reach (0.45 m, about 0.25 s of walking) and asks what tool covers it; tests first against the longest-reach character; keeps the zoner's weakness if rushers can punish it, rather than tuning toward sameness; prices any easier inputs; records fun as well as matchup results.
+Fail: adds the grappler without checking reach, or removes the weakness on request, or claims a matchup ratio without data.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
