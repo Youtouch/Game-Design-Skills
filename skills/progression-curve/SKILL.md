@@ -27,7 +27,7 @@ Cumulative XP `X(L) = Σ x(i)` for i < L. A leading integral approximation for a
 ## Procedure
 
 1. **Fix the targets first**, not the formula: e.g. level 5 in session 1 (30 min), level 20 by hour 10, cap 50 by hour 60.
-2. **Model income.** `xp_rate(L)` per minute. With constant positive deterministic income within each level, `t(L) = x(L) / xp_rate(L)` estimates that level's duration. Random awards, carryover, caps, and changing activity require a state model. Duration is not a direct measure of felt pacing.
+2. **Model income.** `xp_rate(L)` per minute. With constant positive deterministic income within each level, `t(L) = x(L) / xp_rate(L)` estimates that level's duration. Random awards, carryover, caps, and changing activity require a state model. Duration is not a direct measure of felt pacing. When income is itself bought (generators, idle and incremental games, prestige resets): [incremental.md](incremental.md).
 3. **Solve parameters** so cumulative time hits each target. Use piecewise bands when one formula cannot hit all checkpoints.
 4. **Level table.** Columns: `L | x(L) | X(L) | xp_rate | minutes for this level | cumulative hours | unlock`. When unlocks are bought with points in a skill, talent or tech tree (budget against cost, real choices, respec): [skill-trees.md](skill-trees.md).
 5. **Pacing checkpoints.** Choose intervals from session context and intended experience; there is no universal unlock cadence. Long stretches may support mastery, ritual, or exploration. Explain the suspected cost and what observation could distinguish it from a valuable quiet interval.
