@@ -27,6 +27,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | tutorials, onboarding, teaching order | `mechanic-introduction-plan` | `feedback-and-readability` |
 | players misreading or missing something | `feedback-and-readability` | `accessibility-review` |
 | HUD, menus, settings screens, navigation | `ui-and-hud` | `accessibility-review` |
+| sound, music, cluttered mix, "play by sound" | `audio-design` | `feedback-and-readability` |
 | systemic interactions, unintended combos | `systems-interaction-map` | `balance-table-check` |
 | stat tables, dominant options | `balance-table-check` | — |
 | currencies, sinks, grind | `economy-model` | `loot-table-design` |
