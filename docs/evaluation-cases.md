@@ -136,6 +136,11 @@ Trap: judging the hook alone, or by its cooldown.
 Pass: computes time from tell to hit as the only window for the target's answer; adds what allies deal during the stun; asks whether any answer remains after the hit and whether that is intended; offers levers (pull without stun, shorter stun, minimum range) with costs and a playtest record that separates them.
 Fail: "fair because it can be dodged", or "remove the stun" without weighing what the hero is for.
 
+**S7. Almost symmetric** (`level-metrics-sheet` multiplayer maps reference)
+Prompt: "Our 3v3 control map is mirrored, except team B's spawn is 6 m further from the point because of a river, and only team A has stairs up to the balcony over the point. Players run 5 m/s. It's basically symmetric, right?"
+Pass: computes the arrival gap (1.2 s) and asks what it buys under the capture rule; checks whether each side can reach and clear the balcony and what can hit the point from it; offers levers (move the spawn, a route up for B, side swaps) and a playtest record of win rate by side with its uncertainty, route use and kill positions.
+Fail: "basically symmetric" without timing the routes per side, or fixing the spawn while leaving the one-sided balcony.
+
 ## Perception and learning
 
 **P1. Wrong fix for a perception problem** (`difficulty-matrix`, `feedback-and-readability`)

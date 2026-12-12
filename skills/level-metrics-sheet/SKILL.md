@@ -19,7 +19,7 @@ Read [spatial reasoning](spatial-reasoning.md) for directed return paths, landma
 2. **Traversal.** Calculate transit with stated speed, stops, geometry, and state. Keep outbound and return costs separate. Distance divided by speed does not establish when travel feels empty; write that as an experience hypothesis.
 3. **Capability.** Check relevant widths, heights, jumps, turns, or resources against the entity's capabilities. Identify omitted movement dynamics. A gap's feasibility and its apparent affordance are different claims; a deliberate misleading passage or future ability gate may deserve retention with clear stakes and recovery.
 4. **Visibility and information.** Record viewpoint, occlusion, display scale, and available channels for navigation, observation, hazards, or combat. Check reverse views. Geometric exposure does not prove noticing or interpretation.
-5. **Context-specific geometry.** Add cover, corridors, weapon ranges, or camera clearance only where relevant. Separate physical limits from provisional audience-specific challenge and comfort estimates; no universal safety margin follows from a maximum capability.
+5. **Context-specific geometry.** Add cover, corridors, weapon ranges, or camera clearance only where relevant. Separate physical limits from provisional audience-specific challenge and comfort estimates; no universal safety margin follows from a maximum capability. For competitive and team maps (spawns, lanes, held positions, side balance), use [multiplayer maps](multiplayer-maps.md).
 
 | Metric / state | Units and model conditions | Derived limit or trace | Challenge / comfort hypothesis | Evidence and omissions |
 |---|---|---|---|---|
