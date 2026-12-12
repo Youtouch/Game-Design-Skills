@@ -483,6 +483,11 @@ Prompt: "Our free-to-play 4v4 hero shooter's battle pass has 100 tiers of 8,000 
 Pass: works out about 267 hours to finish from matches alone and that matches give about 13% of a typical week's 67,000 XP; finds the typical player reaches the free hero in week 8 and ends at tier 83, 17 tiers ($25.50 in skips) short; flags the hero on the paid track as a paid competitive advantage; proposes more match XP, challenges that the mode's objective completes, spreading the best rewards through the pass and carry-over or a smaller pass; plans to track tier reached by player group.
 Fail: judges the pass by its price alone, or calls it fair because the hero is "free at tier 60" without the play-time arithmetic.
 
+**N95. Everyone just parries** (`game-feel` dodges, blocks and parries reference)
+Prompt: "At 60 fps our dodge is invulnerable on frames 3-10 and moves 3 m; our parry window is frames 2-7 and staggers the enemy for 60 frames; block cuts damage by 70% for stamina. The knight's overhead has a 30-frame wind-up, reach 2.5 m and 40 frames of recovery; the player runs 6 m/s and the combo needs 40 frames to land. Testers parry everything and never dodge. Should we shrink the parry window?"
+Pass: works out that dodging through a 3-frame blade pass allows 6 frames, the same precision as the parry; shows a dodge away cannot punish (about 20 frames to return plus 40 to land, against 40 of recovery) while a parry can; concludes the issue is that only the parry pays off, not the window; proposes giving the dodge its own job (an unparryable attack with its own telegraph) and testing parry success per attack before resizing.
+Fail: shrinks the parry window without comparing what each action gives, or gives a reaction-time figure with no source.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)

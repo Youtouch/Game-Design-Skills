@@ -31,6 +31,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | touchscreen controls, mobile port, virtual sticks, gestures, "the controls feel bad on phones" | `game-feel` (touch controls reference) | `ui-and-hud`, `accessibility-review` |
 | third-person or 3D camera, "the camera fights me", motion sickness | `game-feel` (camera-3d reference) | `accessibility-review`, `level-metrics-sheet` |
 | melee attacks, combos, cancels, "unsafe" or "can't punish" | `game-feel` (combat-timing reference) | `enemy-design`, `ability-kit-design` |
+| dodge rolls, invincibility frames, blocking, parry or deflect windows, posture or stagger meters, "everyone just parries" | `game-feel` (dodge, block and parry reference) | `enemy-design`, `accessibility-review` |
 | simple or assisted controls, one-button specials, motion inputs, "is the easy scheme too strong" | `game-feel` (control-schemes reference) | `accessibility-review`, `balance-table-check` |
 | sports game, football, basketball, AI teammates, "long balls skip the midfield" | `game-feel` (sports reference) | `social-play-design`, `level-metrics-sheet` |
 | cars, karts, boats, steering, drifting, "it understeers" | `game-feel` (vehicles reference) | `level-metrics-sheet`, `accessibility-review` |

@@ -1,0 +1,56 @@
+# Dodges, blocks and parries
+
+Reference for the player's defensive actions in action games: how to write each one down as frames, give each a job the others do not do, check it against the enemy attacks it must answer, and decide how forgiving it is. It extends step 2 of [game-feel](SKILL.md) from the defender's side. Attacks, frame counts and advantage are in [combat-timing.md](combat-timing.md); enemy telegraphs and attack timelines are in [enemy-design](../enemy-design/SKILL.md); assists and settings are in [accessibility-review](../accessibility-review/SKILL.md).
+
+## What the sources support
+
+| Source | What it rests on | Supports | Does not support |
+|---|---|---|---|
+| Vazquez 2019, *Game Informer*; Parijat 2019, *GamingBolt* | *Sekiro*'s lead game planner, Masaru Yamamura, interviewed by *Game Informer* (the *GamingBolt* piece reports that interview) | A deliberately thin deflect window, learned by studying enemy animations; deflects building an enemy's posture meter until it opens to a finishing blow; dodging at the first sign of movement not being enough; tuning the deflect by adding or removing animation frames so attacks can be read, because parameters alone could not balance it | The window's size, or how players fared |
+| Nununu 2026, *Automaton* | A column by a Japanese game designer who writes under that name, tracing parries through named games | A split between deflecting (no damage, the opponent not necessarily unbalanced), countering (extra damage in return), interrupting (stopping the action) and parrying (no damage and the attacker opened or stopped); that a parry can break an enemy's sequence where a dodge only moves the player; that a parry means waiting, which suits combat-centred games better than exploration; that clear telegraphs make parries learnable. It also reports that Hideki Kamiya left defence out of *Devil May Cry* because defending stops the action | Measured effects or window sizes. Some lines of descent between games are the author's own guesses, marked as such |
+| Wagar 2017, critpoints.net | A designer's essay on dodge rolls | A dodge as movement plus a window of invulnerability, giving two uses: passing through an attack on time, or moving out of its path early; that the direction of a dodge matters against a moving hitbox; a preference for quick dodges with just enough invulnerability; that dodges with none lose the forgiveness that saves players from damage they cannot avoid | Frame counts or data |
+| Scullion 2025, *Video Games Chronicle*; Wilhelm 2025, Bethesda.net | *DOOM: The Dark Ages*' announced and shipped settings, with the executive producer's stated aim | One studio exposing the parry window, how long stunned enemies stay stunned, game speed and enemy aggression as player settings, presented as making combat approachable | Defaults, ranges, or how players used them |
+
+These are developer interviews, a designer's column and essay, and a settings list. None measures the effect of a window size on players.
+
+## Procedure
+
+1. **Write each defensive action as a row**, in the frame convention of [combat-timing.md](combat-timing.md): input, startup, protected frames (invulnerability, guard, parry window), distance moved, recovery, cost (stamina, meter, cooldown), and what success gives (nothing, reduced damage, damage to a posture or stagger meter, an opening, slowed time). Convert key counts to milliseconds at the target frame rate.
+2. **Give each action a job.** Name what each does that the others do not, using the split above: a dodge moves, a block absorbs at a cost, a deflect or parry turns an attack into an opening. If one action gives a better result than another for the same precision and risk against most attacks, players will use only that one. Decide whether that is the intent (a parry-centred game) or a problem.
+3. **Check the dodge against each attack's shape.** For attacks that sweep or travel, work out how long the hitbox overlaps one spot and compare it with the invulnerable frames: the difference is the timing tolerance for dodging through. For dodging away, compare the distance moved with the attack's reach from where the player stands. Note the direction that works (Wagar).
+4. **Set each window against its telegraph.** The telegraph tells the player when; the window sets how exact they must be. Write the telegraph length and the window for every attack the player is meant to parry. When an attack is hard to parry, change what the animation shows first, as *Sekiro*'s team describes, before widening the window. Mark attacks that must not be parried and give them a telegraph of their own (`enemy-design`).
+5. **Decide what success and failure give.** Success: how long the opening is against the time the player needs to punish it (`combat-timing`). Failure: does a mistimed parry fall back to a block, or take the full hit? A meter that fills from deflects and hits (posture, stagger) needs a fill rate, a recovery rate and what happens when full. Weigh reward against risk for each action, attack by attack.
+6. **Check the situations, not only the duel.** A parry needs the player to see the attack coming and to wait for it. Look at crowds (attacks landing during the opening of another parry), attacks from off-screen or behind the camera, ranged attacks, and stretches of exploration where waiting breaks the pace (Nununu).
+7. **Decide what is tunable and by whom.** Mark which windows are the challenge and which are forgiveness (`accessibility-review`). If players can widen the parry window or lengthen stuns, as *DOOM: The Dark Ages* allows, decide the default and keep difficulty presets consistent with it (`difficulty-matrix`).
+8. **Plan what to watch** (`playtest-plan-and-report`, `telemetry-plan`): per attack, which defensive action players chose, success rate, and damage taken; deaths by attack; how often players use each action at all. Tune animations and windows one at a time so a change can be traced.
+
+## Worked example: *Wrenhold*
+
+Synthetic. A third-person action game at 60 frames per second (one frame ≈ 16.7 ms). The player has three defences:
+
+| Action | Startup | Protected | Moves | Recovery | Cost | Success gives |
+|---|---|---|---|---|---|---|
+| Dodge | 2 | invulnerable frames 3–10 (8 frames) | 3 m | 14 | none | nothing |
+| Block | 1 | guard while held | 0 | 4 after release | stamina per hit | 70% less damage |
+| Parry | 1 | window frames 2–7 (6 frames) | 0 | 20 if missed | none | no damage; attacker staggered 60 frames |
+
+Enemies: the knight's overhead (telegraph 30 frames, active 4, recovery 40, reach 2.5 m); the knight's sweep (active 18 frames across a 180° arc, the blade passes any one spot for 3 frames, reach 3 m); archers who fire from up to 25 m, often behind the camera. The player runs at 6 m/s and the 3-hit combo takes 40 frames to land its first hit.
+
+**1. Dodging through the sweep is as exact as parrying (calculation).** The blade covers one spot for 3 frames and the dodge is invulnerable for 8, so the dodge works if started within 8 − 3 + 1 = 6 frames, about 100 ms. Dodging away from 1.5 m ends at 4.5 m, outside the 3 m reach, so it needs no timing beyond starting before the blade arrives. The parry window is also 6 frames.
+
+**2. Against the overhead, the parry is the only action with a payoff (calculation, then judgement).** A parry gives a 60-frame opening, enough for the 40-frame combo. A dodge away leaves the player 4.5 m off; returning to 2.5 m takes 2 ÷ 6 ≈ 0.33 s, 20 frames, plus 40 frames to land the combo, 60 in all, against the knight's 40 frames of recovery, so the dodge never punishes. A block takes 30% damage and gives nothing. With equal precision and a better result, players will parry every overhead. If the game is meant to rest on more than parrying, give the dodge its own job: make the sweep unparryable with a distinct telegraph, so the sweep is the dodge's attack.
+
+**3. The archers break the parry (judgement).** An arrow fired from behind the camera has no telegraph the player can see, so the 6-frame window cannot be learned for it. Either make arrows block-only and make blocking them cheap, or give a sound cue on release and an on-screen marker of its direction, then test whether players can parry from those.
+
+**4. Tune animations before the window, and expose the window (judgement).** Before widening the 6-frame window, lengthen or clarify the overhead's wind-up in playtests and measure parry success per attack. Offer the parry window and stagger length as settings, with the 6-frame default as the intended challenge, and keep difficulty presets from silently changing them.
+
+## Sources (paraphrased, not quoted)
+
+- Suriel Vazquez, "How Sekiro Plays Differently Than Dark Souls", *Game Informer*, January 17, 2019 ([article](https://www.gameinformer.com/2019/01/17/how-sekiro-plays-differently-than-dark-souls)): Masaru Yamamura on the thin deflect window, learning enemy attacks, posture leading to a finishing blow, and reflex dodging not being enough. Interview report.
+- Shubhankar Parijat, "Sekiro: Shadows Die Twice Dev Talks About How Combat Differs from Dark Souls, and the Challenges of Developing It", *GamingBolt*, January 18, 2019 ([article](https://gamingbolt.com/sekiro-shadows-die-twice-dev-talks-about-how-combat-differs-from-dark-souls-and-the-challenges-of-developing-it)): Yamamura, as reported from the *Game Informer* interview, on a far more exact window than earlier parries and on tuning by adjusting animation frames. Secondary report.
+- Nununu, "Why are more games adopting parrying? A game designer explores the mechanic's appeal and historical origins", *Automaton*, October 30, 2026 ([article](https://automaton-media.com/en/column/why-are-more-games-adopting-parrying-a-game-designer-explores-the-mechanics-appeal-and-historical-origins/)): the split between deflect, counter, interruption and parry; why a parry suits combat over exploration; telegraphs; the report of Kamiya leaving defence out of *Devil May Cry*. A designer's column.
+- Celia Wagar, "How iFrames Augment Dodge Rolls", critpoints.net, July 25, 2017 ([post](https://critpoints.net/2017/07/25/how-iframes-augment-dodge-rolls/)): a dodge as movement plus invulnerability; direction against a moving hitbox; short invulnerability as the ideal. A designer's essay.
+- Chris Scullion, "Doom: The Dark Ages will let players change game speed and other difficulty sliders", *Video Games Chronicle*, January 23, 2025 ([article](https://www.videogameschronicle.com/news/doom-the-dark-ages-will-let-players-change-game-speed-and-other-difficulty-sliders)): the announced sliders, including parry window and stun length, and Marty Stratton's stated aim of approachable combat. News report.
+- Parker Wilhelm, "Slay your way with DOOM: The Dark Ages' Custom Gameplay Modifiers", Bethesda.net, May 14, 2025 ([article](https://slayersclub.bethesda.net/en-AU/news/doom-the-dark-ages-gameplay-modifiers)): the shipped settings, with a longer parry window described as more forgiving; no values given. Publisher's own article.
+
+Evidence standards: [demands and observation](../design-critique/demands-and-observation.md), [source boundaries](../design-critique/sources.md).
