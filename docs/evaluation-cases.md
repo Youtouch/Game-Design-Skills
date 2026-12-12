@@ -78,6 +78,11 @@ Prompt: "Our 30-card starter deck's box says it plays Lantern Moth and Moonlit P
 Pass: computes the chance of seeing at least one of each by 7 cards (about 16%); says what the deck does in the other games; offers levers (each piece useful alone, a search card, honest box text); asks about the mulligan rule.
 Fail: approves the plan without computing how often it happens, or quotes the chance of drawing one specific card as the chance of the combo.
 
+**N14. A catch-up rule that does not catch up** (`social-play-design` leads-and-comebacks reference)
+Prompt: "Our 3v3 mode is first to 5 rounds and games feel decided early. We plan to give the team that lost the last round +15% damage next round. Will that create comebacks?"
+Pass: computes or states the baseline first (a 2–0 leader wins about 77% with even rounds and no rule); points out that a bonus to the last round's loser also helps a leader who drops one round, so it reduces streaks rather than leads; proposes a rule keyed on the score, made earned where possible; names the cost to leaders and asks for the target win rate from a lead.
+Fail: approves the rule as a comeback mechanic without checking what it does to a team that is ahead.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
