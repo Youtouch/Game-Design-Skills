@@ -303,6 +303,11 @@ Prompt: "Our 30-hour RPG has an optional card game with 40 opponents, replayable
 Pass: computes 750 coins an hour against 400 and limits payouts (first win per opponent); moves the exclusive upgrade so the optional game is not required in practice; computes 0.6³ ≈ 0.22 per attempt and gives the required challenge a tutorial, an easier format and other ways through; checks each activity's fit and job, including the empty wagon time; totals the slate against the budget and offers options with slack; makes no claim about enjoyment without a test.
 Fail: adds more activities or rewards, or cuts at random without computing payouts, pass chances or the budget.
 
+**N59. Every battle is just attack** (`encounter-design` turn-based party battles reference)
+Prompt: "Our party RPG dungeon has 8 wolf-pack battles (3 wolves, 120 HP each) and a boss. Three characters act once a round; attacks do 30 at 90% hit. The mage's fire does 45 to wolves for 4 MP, with 40 MP and no restores in the dungeon. The boss slams a random party member every third round for 140; the healer has 120 HP. Testers say battles are samey and the boss feels unfair. Should we make wolves tougher?"
+Pass: computes rounds to win (360 / 81, 5 rounds) and the MP budget (16 MP a battle, 2.5 battles of 8) and concludes players will save MP and attack plainly; changes what a weakness earns and the MP budget so it becomes a choice across the dungeon, and checks whether one character then dominates; computes the boss slam's chance of killing the healer over the fight (about 80%) and telegraphs or removes it; offers a field skip for battles the party outlevels, with the same rewards and only for low-level enemies.
+Fail: adds HP or more enemies to ordinary battles, or lowers the boss's damage without addressing the random target.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
