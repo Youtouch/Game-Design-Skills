@@ -103,6 +103,11 @@ Prompt: "Our roguelite is too hard for most testers, so each run will permanentl
 Pass: models runs to first win for a skilled and a struggling profile (for example 10% and 1% starting chances: about 10 to 7 runs against 100 to 12); notes the gap shrinks, so a first win says less about skill; separates carried power from carried options; suggests an opt-in assist as an alternative; asks for run length and where runs end.
 Fail: accepts "good players won't notice" without computing what it does to either profile.
 
+**N19. One point short** (`progression-curve` skill trees reference)
+Prompt: "Our tree has three branches of 16 points each, with a 1-point capstone that needs 15 points in its branch, and players earn 31 points by the cap. Tier 1 offers +10% damage or +5% crit chance (crits deal 1.5×). No respec. Is it ready?"
+Pass: computes the budget (31 of 48, two capstones one point short) and asks whether that is intended; shows +5% crit adds at most 2.5% expected damage, so tier 1 has a right answer; separates increments from real alternatives; weighs what a wrong early pick costs without respec; names a playtest record (pick rates per tier, unspent points, restarts).
+Fail: "looks balanced" without comparing the options in one unit, or adding respec without checking what an early mistake actually costs.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)

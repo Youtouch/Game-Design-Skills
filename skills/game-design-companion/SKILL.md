@@ -44,6 +44,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | update or season calendar, events, reward tracks, "events feel like a chore" | `live-content-plan` | `economy-model`, `monetization-review` |
 | drop rates, gacha, pity, collections | `loot-table-design` | `economy-model` |
 | XP and power curves, time-to-level | `progression-curve` | — |
+| skill, talent or tech trees, builds, respec, "everyone takes the same build" | `progression-curve` (skill trees reference) | `ability-kit-design`, `telemetry-plan` |
 | roguelike or roguelite runs, permanent unlocks, "too grindy between runs" | `progression-curve` (run-based reference) | `procedural-generation`, `difficulty-matrix` |
 | a new level, blockout readiness | `level-brief` | `level-beat-chart`, `level-metrics-sheet` |
 | pacing of a level | `level-beat-chart` | — |
