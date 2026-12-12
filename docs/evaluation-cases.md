@@ -323,6 +323,11 @@ Prompt: "In our merge game two items make one of the next tier. Players hold 100
 Pass: computes 2⁵ = 32 spawns per tier-6 order and 128 for the board, against 100 energy; notes the cells tied up by items in progress; mixes order difficulty (easy, medium, hard) rather than only raising the cap; checks how full the board is when players return; sends paid energy questions to monetization review.
 Fail: raises the cap or adds paid energy without computing spawns per order.
 
+**N63. Stuck at the third boss** (`difficulty-matrix` one-difficulty reference)
+Prompt: "Our hard action game has one difficulty and six required bosses in a row. Internal testers who aren't action-game players win the third boss about 8% of attempts, each attempt about 4 minutes with the walk back. The summonable ally is in an area that opens after that boss. Most of these testers quit there. Do we add an easy mode or lower the boss's health?"
+Pass: computes 12.5 expected attempts (about 50 minutes) and a 43% chance of still being stuck after 10; notes nothing else is open while stuck and the help arrives too late; opens routes or moves help earlier and recomputes with the estimate marked untested; checks reward and relief; tests with less skilled players against a time budget using first attempts; treats adding settings as a decision with evidence on both sides rather than ruling it in or out.
+Fail: lowers the boss's health or adds an easy mode without mapping levers, or refuses options on principle without testing.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
