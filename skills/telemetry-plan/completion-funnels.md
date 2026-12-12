@@ -35,7 +35,7 @@ Synthetic. A narrative adventure in 8 chapters, about 10 hours. Chapter-end even
 
 **Finding 2 (calculation, then judgement).** A ninth chapter would be seen by at most the 5,200 who finish chapter 8; chapters 2 and 3 are played by the 15,400 who finish chapter 1, about 3 times as many. Work on chapters 2 and 3 reaches more players, but whether it keeps more of them is a hypothesis until the cause of the losses is known.
 
-**Finding 3 (judgement).** 26% of launchers finishing is above the 10% median in Bailey and Miyata, but their rates come from Steam achievement statistics, whose base may differ from players who launched, for games released by 2016. Do not call the game healthy or unhealthy from that comparison.
+**Finding 3 (judgement).** 26% of launchers finishing is above the 10% median in Bailey and Miyata, but their rates come from Steam achievement statistics, whose base may differ from players who launched, collected by 2017. Do not call the game healthy or unhealthy from that comparison.
 
 **Finding 4 (judgement).** Before touching the chapters, find the last event before each player's final session in chapters 2 and 3, and watch five testers play them. If stops cluster after a failure at one spot, change that spot and its feedback; if they spread through long walks between scenes, shorten the walks. Decide in advance that chapter 2 step retention rising from 71% to 76% or more, in a cohort with the same six weeks, would justify the same work on chapter 3.
 
