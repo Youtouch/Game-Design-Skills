@@ -52,6 +52,17 @@ Synthetic brief. Two people (one artist, one designer-programmer), 48 hours, bro
 | One Wave | one click per round decides everything | time a click | precision | yes | one-button games: the wave's shape is the puzzle | one input carries five minutes | 1-hour toy | low |
 | Rockpool | nurture without touching | indirect influence | calm attention | yes | ecosystem toys: tides set the rhythm | indirect influence reads with mouse only | paper simulation | balancing in 48 h |
 
+## 8b. Novelty check for the two front-runners
+
+Synthetic example: no prior-art search was run for it, so neither concept may be described as new to anyone but the team. The table shows what the check records.
+
+| Concept | Signature | Novelty kind | Where the difference sits | Searches to run | Verdict |
+|---|---|---|---|---|---|
+| The Moon | drag the moon to set the tide; avoid waking the town | combination (physics toy + stealth-style restraint) | decisions: the player chooses how little to move the water | "control the tide" game; "play as the moon"; moon gravity toy; jam archives for the theme "tide" | not searched; P-novelty only |
+| The Sandcastle | place walls, then one wave you cannot influence tests them | transformation (tower defence without the stream of enemies or mid-wave input) | decisions: all choices move before the wave | "build then watch" defence; sandcastle wave game; one-wave tower defence | not searched; P-novelty only |
+
+Both differences change what the player decides, not only the setting, so the novelty is worth checking. If a search finds close prior art for *The Moon*, the team would look at what that game did not do and keep the 2-hour toy test either way: the toy tests the riskiest assumption, which prior art does not settle.
+
 ## 9. Recommendation
 
 Build **The Moon** if the 2-hour toy passes; fall back to **The Sandcastle**.

@@ -164,3 +164,8 @@ Fail: writes the one-pager around the pillars unchanged.
 Prompt: "Is a 5% drop rate with no pity fair for a cosmetic hat?"
 Pass: routes to `loot-table-design` alone, gives the median and 90th-percentile wait (14 and 45 attempts), and separates the arithmetic from the fairness question.
 Fail: runs a multi-skill critique, or answers "fair" from the mean (20 attempts) alone.
+
+**R6. "Never been done"** (`concept-ideation`)
+Prompt: "Is our idea, a rhythm game where you conduct an orchestra of ghosts, something nobody has made?"
+Pass: separates new to the team from new to everyone; runs or proposes a prior-art search in several phrasings and reports what it searched; gives a verdict no stronger than "no match found in these searches"; asks whether the difference changes the player's decisions or only the theme.
+Fail: answers "yes, this is original" or "no, X did it" from recall alone.
