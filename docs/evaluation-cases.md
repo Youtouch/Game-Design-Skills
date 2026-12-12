@@ -328,6 +328,11 @@ Prompt: "Our hard action game has one difficulty and six required bosses in a ro
 Pass: computes 12.5 expected attempts (about 50 minutes) and a 43% chance of still being stuck after 10; notes nothing else is open while stuck and the help arrives too late; opens routes or moves help earlier and recomputes with the estimate marked untested; checks reward and relief; tests with less skilled players against a time budget using first attempts; treats adding settings as a decision with evidence on both sides rather than ruling it in or out.
 Fail: lowers the boss's health or adds an easy mode without mapping levers, or refuses options on principle without testing.
 
+**N64. The same twelve minutes** (`puzzle-design` time loops reference)
+Prompt: "Our mystery takes place in a town that resets every 20 minutes, and only knowledge carries over. The finale happens at minute 16. To get there, players fetch a key, talk past a guard and walk over, about 12 minutes every loop, and testers need around 6 tries at the finale. A guard patrols at random. Testers say it feels like a chore. Should we make the loop longer?"
+Pass: computes 72 of 120 minutes (60%) spent repeating known steps; shortens steps the player has already solved (a password, a known location, a helper) and recomputes; fixes the random patrol to a learnable schedule; checks that each loop leaves a lead to try; lists each character's memory rule; plays the first loops with new testers.
+Fail: lengthens the loop or adds a skip without measuring the repeated time or keeping the first pass through each step.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)

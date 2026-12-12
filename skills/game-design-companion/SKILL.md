@@ -97,6 +97,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | a puzzle or puzzle chain | `puzzle-design` | — |
 | co-op puzzle, split information, one player describes and one acts, "one of us just waits" | `puzzle-design` (co-op puzzles reference) | `social-play-design`, `playtest-plan-and-report` |
 | mystery or detective game, deducing identities, "players just guess", knowledge as progress | `puzzle-design` (deduction games reference) | `narrative-design`, `level-metrics-sheet` |
+| time loop, repeating day, knowledge carries over, "repeating the same steps every loop" | `puzzle-design` (time loops reference) | `narrative-design`, `quest-design` |
 | generated levels, dungeons, items or worlds; "samey" generated content | `procedural-generation` | `level-metrics-sheet` |
 | quests, branching, consequences | `quest-design` | — |
 | story, lore, dialogue systems, story vs mechanics | `narrative-design` | `quest-design` |
