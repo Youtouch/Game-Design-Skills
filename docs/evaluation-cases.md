@@ -448,6 +448,11 @@ Prompt: "Our open world is 40 km² with 300 shards placed at random, each visibl
 Pass: computes total time (about 12.5 h) and that the last 100 shards give nothing; estimates how rarely a player who is not searching notices one (about every 2 km) and proposes a longer-range cue or learnable placement instead of more shards; checks whether testers know what shards give; ties shards to the fiction; plans to log minutes between finds and ask about guide use.
 Fail: adds shards without checking reward ladder, discoverability or time cost, or claims more shards will make players collect without a test.
 
+**N88. Nobody goes out at night** (`systems-interaction-map` time and weather reference)
+Prompt: "Our scavenging game has 30-minute days and 10-minute nights. Night doubles the crate rate (one per 5 minutes by day), but players die on about 30% of nights and lose what they carry. Anyone can sleep through the night at a safe house, which also stores crates. Almost everyone sleeps. Should we make nights shorter?"
+Pass: compares the expected crates from a night out (2.8 after storing, about 1.0 when carrying 6) with sleeping (about 2); concludes night pays only after storing and suggests putting storage where night routes start; proposes something only night offers beyond rate; plans to log nights slept, deaths and crates per state.
+Fail: shortens nights without comparing expected value, or claims the change will bring players out at night without a test.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
