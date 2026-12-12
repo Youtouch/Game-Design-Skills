@@ -112,6 +112,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | character creator, avatar customization, body types, pronouns, presets or sliders, "players can't make someone who looks like them" | `narrative-design` (character creators reference) | `ui-and-hud`, `accessibility-review` |
 | romance, dating, friendship or approval systems, affection meters, "players marry everyone in two weeks" | `narrative-design` (romance and relationships reference) | `companion-design`, `quest-design` |
 | moral choices, karma or morality meters, good and evil paths, faction reputation, "everyone plays the saint" | `narrative-design` (moral choices reference) | `quest-design`, `progression-curve` |
+| dialogue trees, hubs, dialogue wheels and paraphrased options, timed choices, barks, "conversations feel like a menu" | `narrative-design` (dialogue reference) | `quest-design`, `accessibility-review` |
 | environmental storytelling, staged scenes, "what happened here", props and traces that tell a story, "players walk past the story" | `narrative-design` (environmental storytelling reference) | `level-metrics-sheet`, `feedback-and-readability` |
 | co-op, versus, roles, griefing | `social-play-design` | — |
 | toxicity, abusive chat, reports and penalties, commendations or endorsements, voice chat defaults, "our players are toxic" | `social-play-design` (disruptive behaviour reference) | `ranking-and-matchmaking`, `telemetry-plan` |
