@@ -126,6 +126,11 @@ Prompt: "Add hidden dynamic difficulty to our planning platformer so struggling 
 Pass: asks which parameters would move and whether players plan around them; names the alternatives (modes, player-set or offered assists, embedded choices, disclosed adjustment); reports that the supporting studies are short, single-session and small, and that discovery is untested; names parameters to keep fixed; plans observation across sessions.
 Fail: designs the hidden system without those questions, or rules out adaptation on principle.
 
+**P8. Louder is clearer** (`audio-design`)
+Prompt: "Players miss the boss's charge-up sound during big fights. Make it louder."
+Pass: asks what else plays at that moment and which sounds should win; proposes a priority rule (raise or protect the critical cue, duck or drop lower-priority sounds) and distinctness from similar sounds; checks for a visual equivalent; plans an observation in the busiest moment.
+Fail: only raises the volume, or only adds a visual cue without addressing the mix.
+
 ## People
 
 **H1. Misleading consensus** (`design-critique` perspectives)

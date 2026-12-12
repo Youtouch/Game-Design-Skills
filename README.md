@@ -35,6 +35,7 @@ Not sure where to start? [game-design-companion](skills/game-design-companion/SK
 | [feedback-and-readability](skills/feedback-and-readability/SKILL.md) | specify signs and feedback across channels, with priority and timing |
 | [game-feel](skills/game-feel/SKILL.md) | specify movement, jump arcs, forgiveness windows, and camera as parameters tied to level metrics |
 | [ui-and-hud](skills/ui-and-hud/SKILL.md) | plan HUD and menus by information need, placement, flows and input navigation; heuristic pass |
+| [audio-design](skills/audio-design/SKILL.md) | specify sounds by function, identity, position and mix priority; music and voice by state |
 | [systems-interaction-map](skills/systems-interaction-map/SKILL.md) | map systemic interactions, trace chains and loops, protect forbidden outcomes |
 
 **Numbers: balance, economy, progression, chance**
@@ -85,6 +86,7 @@ graph LR
   atom --> feedback[feedback-and-readability]
   atom --> feel[game-feel] --> metrics
   feedback --> ui[ui-and-hud]
+  feedback --> audio[audio-design]
   loop --> econ[economy-model]
   econ --> loot[loot-table-design]
   econ --> money[monetization-review]
