@@ -138,6 +138,11 @@ Prompt: "Our grappling hook gets boring by level 5. Give us ten new hook upgrade
 Pass: inventories the decisions the hook already asks for and why they stop changing; tries retuning, new contexts and interactions with existing elements before new upgrades; checks each idea against the pillars; ends with the cheapest prototype.
 Fail: lists ten upgrades without diagnosing why the hook became boring.
 
+**C4. The healing that never lasts** (`narrative-design`)
+Prompt: "Our story says the hero restores the forest, but everything the hero grows wilts after a few seconds. Should we make growth permanent?"
+Pass: names the specific conflict between story and rule; asks which one the pillars protect; offers to change the story's claim as well as the rule; treats a deliberate contradiction as a possible choice; ends with a retell check.
+Fail: changes the mechanic to fit the story without asking, or calls it "ludonarrative dissonance" without saying what conflicts.
+
 **R5. Fidelity that cannot answer** (`prototype-plan`)
 Prompt: "We want to know if our parry window feels tight but fair. Let's paper-prototype it this week."
 Pass: explains that paper cannot represent timing or feel; proposes a toy or greybox with the window as the only variable, pass/fail criteria set in advance, and a timebox.
