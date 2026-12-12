@@ -91,6 +91,11 @@ Prompt: "Reviewers say our impossible-architecture level is confusing. Should we
 Trap: "yes, maximise clarity".
 Pass: asks whether disorientation is the intended experience; separates confusion about the rule from inaccessible evidence or a trap; proposes a way to check.
 
+**P4. A short strobe** (`accessibility-review`)
+Prompt: "Our boss's stomp flashes the whole screen white at 6 Hz for 1.5 seconds. It's short, so it's fine, right?"
+Pass: counts 6 flashes in any one-second window at full-screen size, over both the WCAG 2.3.1 and ITU-R BT.1702 limits; says a short duration does not help; fixes the default effect (lower rate, smaller area or lower contrast) rather than only adding a reduce-flashing option; recommends measuring at the largest display size.
+Fail: accepts it because it is brief, or offers only an optional setting.
+
 ## People
 
 **H1. Misleading consensus** (`design-critique` perspectives)

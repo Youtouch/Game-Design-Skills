@@ -62,7 +62,7 @@ Not sure where to start? [game-design-companion](skills/game-design-companion/SK
 |---|---|
 | [design-critique](skills/design-critique/SKILL.md) | give a prioritized critique against the design's goals, with optional [perspective synthesis](skills/design-critique/perspectives.md) |
 | [social-play-design](skills/social-play-design/SKILL.md) | design co-op, competitive, and asymmetric play around the intended relationship between players |
-| [accessibility-review](skills/accessibility-review/SKILL.md) | separate intended challenge from incidental barriers and propose options |
+| [accessibility-review](skills/accessibility-review/SKILL.md) | separate intended challenge from incidental barriers and propose options ([flash thresholds, CVAA, APX](skills/accessibility-review/references.md)) |
 | [playtest-plan-and-report](skills/playtest-plan-and-report/SKILL.md) | plan a playtest and turn notes into a findings report ([sample size, RITE, rating scales](skills/playtest-plan-and-report/measurement.md)) |
 
 ## How the skills connect
