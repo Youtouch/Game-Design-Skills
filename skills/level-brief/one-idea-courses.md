@@ -1,0 +1,50 @@
+# Courses built around one idea
+
+Reference for short courses that each take one idea (an object, a move, a transformation) through a small arc and then drop it, as Nintendo's 3D and 2D *Mario* teams describe. It extends steps 2, 3 and 7 of [level-brief](SKILL.md). The teaching order across a campaign belongs to `mechanic-introduction-plan`, whose exposition, validation and challenge sequence this complements; jump and movement values belong to `game-feel` and `level-metrics-sheet`.
+
+## What the sources support
+
+| Source | What it rests on | Supports | Does not support |
+|---|---|---|---|
+| Whitehead 2012, *Nintendo Life* | News report of a Gamasutra interview with Koichi Hayashida, director of *Super Mario 3D Land* (the interview itself not read) | Hayashida's four steps for one gameplay element in a level: learn it, use it in a slightly harder case, meet a twist that makes the player think about it differently, then show mastery; Hayashida's comparison with the four-panel comic structure called kishōtenketsu | Course lengths or counts; it is two steps from Hayashida |
+| Seppala 2015, *Engadget* | Report of a video analysis by Mark Brown (video not watched) | Introducing the idea where the player can hardly fail, developing it, twisting it, then dropping it once mastered for a new one; Brown's estimate that the cycle takes about five minutes in *Super Mario 3D World* | Hayashida's own words; the estimate is Brown's |
+| Gilbert 2012, *GamesRadar+* | Interview with Hayashida | Stages sized for short handheld sessions, about a few train stops of a commute; challenges for experienced players placed alongside an easy way in; clear times shared between players as a reason to replay; *3D Land* made as an easier entry after some players found *Galaxy* too hard | Measured play times |
+| Iwata Asks, *Super Mario 3D Land*, volumes 1 and 2 (undated) | Satoru Iwata interviewing Hayashida and other developers on the publisher's site | A strict order in the main stages, so new actions and transformations appear only after the player has met them, with ideas that did not fit held for later special stages; special stages that reuse stages with new missions; showing the smallest playable volume first and adding to it; making familiar enemies feel different by rearranging terrain, movement and combinations; pruning weak ideas; a new build played every day | Results; the publisher's own site |
+| Iwata Asks, *Super Mario 3D World* (undated) | Iwata interviewing the same team | Optional green stars that reward advanced players while the main goal stays easy to reach; four characters with different abilities clearing the same course in different ways | Results |
+| Ask the Developer, *Super Mario Bros. Wonder*, parts 1 and 3 (October 18, 2023) | Producer Takashi Tezuka, director Shiro Mouri, game designer Koichi Hayashida, art director Masanobu Sato and sound director Koji Kondo on the publisher's site | Over 2,000 ideas on sticky notes from every discipline, with selected ones prototyped; Mouri pushing an idea to the extreme first and adjusting later; at least one surprise in every course; keeping familiar rules (solid pipes, bouncing shells) trustworthy while breaking others; a course built on a rhythm idea whose move then became an equippable badge usable elsewhere; over 50 badge prototypes for the 20-plus shipped; difficulty shown for each course, players choosing the order, and a way to buy past a course they cannot finish | Measured outcomes |
+
+These are developers' accounts of their own games, on the publisher's site or to the press, and two reports of an analysis. None measures what the structure does for players.
+
+## Procedure
+
+1. **Pick the course's one idea, from many.** Write it as a rule the player can learn. Collect ideas from every discipline, prototype the promising ones, push each to its extreme before taming it, and keep the strongest (*Wonder*'s sticky notes and badge prototypes).
+2. **Check what the course assumes.** List every action and object the course needs. Each must have been met before or be introduced safely here; an idea that needs something the player has not met moves to a later or optional course (Iwata Asks, *3D Land*). Check the order with `mechanic-introduction-plan`.
+3. **Lay out four beats.** *Introduce* where failure costs little; *develop* with a harder use; *twist*, so the player has to think about the idea differently; *conclude* with a chance to show mastery, then drop the idea (Hayashida; Brown). For each beat write the place, the demand, the failure cost and the time it should take, and check each demand against the metrics sheet.
+4. **Size the course to a session.** Add the beats' times and the expected time lost to failures, and compare with the session the game is built for (a few train stops for *3D Land*; about five minutes in Brown's estimate for *3D World*). Place checkpoints so a failure late in a beat does not replay the earlier beats.
+5. **Decide which rules the twist may break.** Write the familiar rules that must still hold (what is solid, what is safe to stand on) and the one the twist changes (Sato on *Wonder*). A twist that breaks a rule players rely on elsewhere needs its own introduction.
+6. **Plan reuse without repeats.** Rearrange familiar elements to make them feel new (Iwata Asks, *3D Land*). When an idea proves itself, decide whether it returns as a combination, an option the player chooses (the rhythm jump as a badge) or not at all; a later course that repeats the same four beats adds nothing.
+7. **Separate finishing from mastery.** Keep the way to the end easy to find, and put mastery in optional goals: collectables, missions on replayed courses, clear times (*3D Land*, *3D World*). Decide what struggling players get: a shown difficulty, a choice of order, or a way past (*Wonder*). Record these in the brief's success criteria.
+8. **Test the beats, not only the course.** Time each beat and count failures per beat. Check that players use the idea differently after the twist, and note whether they miss it once it is dropped (`playtest-plan-and-report`). Do not claim the structure made the course better without that comparison.
+
+## Worked example: *Hollowpine*
+
+Synthetic. A course in a 2D platformer built on platforms that appear and vanish with the music. The music runs at 120 beats a minute (0.5 s a beat); each platform is solid for 2 beats (1.0 s) and gone for 2. The player runs at 6 m/s. Planned beats: introduce, 30 s; develop, 75 s; twist, 60 s; conclude, 45 s. The game is played in sessions of about 5 minutes. All values are assumptions to test.
+
+**1. The develop beat as drawn cannot be run across (calculation).** A 4 m platform takes 4 / 6 ≈ 0.67 s to cross, so a running player must step on within the first 0.33 s of its 1.0 s solid time. The develop beat uses 6 m platforms, which take a full 1.0 s to cross: the window to step on is zero. Shorten those platforms, slow the music, or require a jump onto the middle of each platform and say so in the brief.
+
+**2. The course fits the session only with a checkpoint (calculation, then judgement).** The beats add up to 210 s, 3.5 minutes. If playtests show about 3 failures in the develop beat, each sending the player back 20 s, the course grows to about 4.5 minutes, and a failure in the twist would replay everything. Put a checkpoint between develop and twist.
+
+**3. The twist keeps the safe rule (judgement).** For the twist, a switch moves platforms onto the off-beat. Platforms are still solid when visible and the music still sets the timing, so only the phase changes. Doubling the tempo instead would break the timing players have learned, and would need its own introduction.
+
+**4. Mastery and reuse (judgement).** Put an optional coin line that rewards stepping on at the start of each solid window, and a clear time. If the rhythm idea tests well, offer it later as a chosen option or combine it with another course's idea rather than building a second course on the same four beats.
+
+## Sources (paraphrased, not quoted)
+
+- Thomas Whitehead, "Super Mario 3D Land Director Shares Level Design Inspirations", *Nintendo Life*, April 13, 2012 ([article](https://www.nintendolife.com/news/2012/04/super_mario_3d_land_director_shares_level_design_inspirations)): Hayashida's four steps, relayed from a Gamasutra interview that was not read.
+- Timothy J. Seppala, "This is why 'Mario' levels are brilliant", *Engadget*, March 17, 2015 ([article](https://www.engadget.com/2015/03/17/super-mario-3d-world-design/)): Mark Brown's analysis and five-minute estimate, relayed; video not watched.
+- Henry Gilbert, "Super Mario 3D Land interview - We talk with the director about secrets, Tanookis, and Mario's future", *GamesRadar+*, March 10, 2012 ([interview](https://www.gamesradar.com/super-mario-3d-land-interview-we-talk-director-about-secrets-tanookis-and-marios-future)): pages 1 and 3 read; stage length, advanced challenges and an easier entry.
+- Iwata Asks, *Super Mario 3D Land*, volume 1, "Captivated by Super Mario in 3D" ([page](https://iwataasks.nintendo.com/interviews/3ds/super-mario-3d-land/0/2)) and volume 2, "Rivals" ([page](https://iwataasks.nintendo.com/interviews/3ds/super-mario-3d-land/1/2)), undated: stage order, held-back ideas, special stages, rearranged elements, pruning and daily builds. Publisher's interview.
+- Iwata Asks, *Super Mario 3D World*, "An Instinctively Good Feeling", undated ([page](https://iwataasks.nintendo.com/interviews/wiiu/super-mario-3d-world/0/2)): optional green stars and characters that clear courses differently. Publisher's interview.
+- Ask the Developer, *Super Mario Bros. Wonder*, parts 1 and 3, October 18, 2023 ([part 1](https://www.nintendo.com/sg/interview/aqmx/), [part 3](https://www.nintendo.com/sg/interview/aqmx/03.html)): idea gathering, surprises, trustworthy rules, the rhythm course and badge, shown difficulty and a way past. Publisher's interview, translated.
+
+Evidence standards: [demands and observation](../design-critique/demands-and-observation.md), [source boundaries](../design-critique/sources.md).
