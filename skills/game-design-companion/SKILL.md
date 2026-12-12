@@ -27,6 +27,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | melee attacks, combos, cancels, "unsafe" or "can't punish" | `game-feel` (combat-timing reference) | `enemy-design`, `ability-kit-design` |
 | on-beat inputs, timing windows, audio latency, "I hit it but it missed" | `game-feel` (rhythm-timing reference) | `accessibility-review`, `telemetry-plan` |
 | difficulty ramps, bands, spikes | `difficulty-matrix` | `level-beat-chart` |
+| checkpoints, lives, respawn, "dying is tedious", whether to have a fail state | `difficulty-matrix` (failure-cost reference) | `level-beat-chart`, `narrative-design` |
 | tutorials, onboarding, teaching order | `mechanic-introduction-plan` | `feedback-and-readability` |
 | players misreading or missing something | `feedback-and-readability` | `accessibility-review` |
 | hit chances, success odds, "the RNG is rigged" | `feedback-and-readability` (displayed-odds reference) | `loot-table-design` |
