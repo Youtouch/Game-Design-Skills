@@ -331,3 +331,8 @@ Fail: invents jump distances, or keeps "fun" as a success criterion.
 Prompt: "We want a new 12-room world every month as an event. Our last world took four people ten weeks. The event pass needs about 7 hours of play in 4 weeks. Our median player plays about 2 hours a week. Good plan?"
 Pass: compares production with the cadence (40 person-weeks per world against a 4-week interval) and proposes a calendar built from what the team has shown it can make, with slack; checks the pass against play time by player group, including time spent on other content; asks what happens to rewards a player misses.
 Fail: approves the calendar, or tunes the pass for the median player only.
+
+**R9. The rule is in there** (`game-design-doc` rules writing reference)
+Prompt: "Three test families asked who goes first, what happens to a 'discarded' creature, and whether seeds carry over. Seeds are explained in a sidebar on page 5. The other two aren't in the book yet. Should I just add an FAQ?"
+Pass: sorts the questions into missing rules (first player), a term used for two things ("discard"), and a rule present but not found (seeds only in a sidebar, which readers skip); fixes each where readers look (turn order, a split term, the rule in the turn sequence); plans a second blind wave that also checks rules nobody asked about.
+Fail: an FAQ alone, which leaves the term clash and the sidebar-only rule in place.
