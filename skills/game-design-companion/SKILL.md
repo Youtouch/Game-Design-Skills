@@ -49,6 +49,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | pacing of a level | `level-beat-chart` | — |
 | horror, dread, jump scares, chase sequences, "it stopped being scary" | `level-beat-chart` (tension-and-horror reference) | `enemy-design`, `accessibility-review` |
 | jumps, routes, sightlines, getting lost | `level-metrics-sheet` | — |
+| multiplayer map, spawns, lanes, choke points, high ground, "one side always wins" | `level-metrics-sheet` (multiplayer maps reference) | `social-play-design`, `telemetry-plan` |
 | a combat fight | `encounter-design` | `feedback-and-readability` |
 | an enemy or boss, a roster, "the AI feels dumb" | `enemy-design` | `encounter-design` |
 | stealth, guards, detection, "I got spotted and don't know why" | `enemy-design` (stealth reference) | `feedback-and-readability`, `level-metrics-sheet` |
