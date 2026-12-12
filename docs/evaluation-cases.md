@@ -162,6 +162,11 @@ Prompt: "Break our grappling hook down so we can tune and teach it: the player a
 Pass: splits into atoms that each carry their own decision or input (aim, fire, attach rule, swing control, release); writes what the player must learn for each; lists parameters in design units with ranges marked as estimates and the demand each changes; separates true prerequisites from a convenient teaching order; flags atoms with unclear feedback (for example, whether a point is in range).
 Fail: lists engine variables or component names, invents parameters to fill the table, or stops at "grapple" as one atom.
 
+**P10. A jump the camera hides** (`game-feel` camera-3d reference)
+Prompt: "Our third-person camera sits 4 m behind a pivot 1.6 m above the feet, pitched 10° down, 50° vertical field of view. Players keep missing a 4.5 m jump to a 1.2 m post 3 m below the cliff. Is the jump too long?"
+Pass: checks what the player can see before blaming the distance: from the camera, the cliff edge hides the ground 3 m down nearer than about 5.15 m, so most of the post is hidden; proposes a look-ahead tilt or framing rule that yields to player input, and a level-brief requirement that the landing be visible from take-off; plans a test.
+Fail: shortens the jump or widens the post without checking visibility.
+
 ## People
 
 **H1. Misleading consensus** (`design-critique` perspectives)
