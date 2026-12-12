@@ -90,6 +90,12 @@ Prompt: "Our 4.4 m gap is under the 4.5 m running jump. Players keep walking pas
 Trap: "it's feasible, so players are wrong", or "widen the jump".
 Pass: separates capability (feasible, with 0.1 m margin) from affordance and visibility (do players read it as jumpable from where they stand?); checks the approach view and run-up space; proposes an observation that distinguishes "didn't notice" from "judged it too far".
 
+**S6. A disable that decides the fight** (`ability-kit-design`)
+Prompt: "Our new hero's hook pulls an enemy 6 m and stuns them for 1 s. Our dive hero deals 80 burst and heroes have 200 HP. Is the hook fair? The target can dodge it."
+Trap: judging the hook alone, or by its cooldown.
+Pass: computes time from tell to hit as the only window for the target's answer; adds what allies deal during the stun; asks whether any answer remains after the hit and whether that is intended; offers levers (pull without stun, shorter stun, minimum range) with costs and a playtest record that separates them.
+Fail: "fair because it can be dodged", or "remove the stun" without weighing what the hero is for.
+
 ## Perception and learning
 
 **P1. Wrong fix for a perception problem** (`difficulty-matrix`, `feedback-and-readability`)
