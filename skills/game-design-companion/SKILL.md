@@ -21,6 +21,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | a mechanic that gets old, a solved system, expanding an existing design | `design-deepening` | `prototype-plan` |
 | what to prototype next, a prototype nobody can interpret | `prototype-plan` | `playtest-plan-and-report` |
 | writing or updating a doc or spec | `game-design-doc` | — |
+| a rulebook, quick-start or player aid; "players keep asking how X works" | `game-design-doc` (rules writing reference) | `playtest-plan-and-report`, `card-game-design` |
 | breaking down a mechanic, tuning parameters | `mechanic-atomizer` | `difficulty-matrix` |
 | controls, jumping, camera, "feels floaty" | `game-feel` | `level-metrics-sheet` |
 | third-person or 3D camera, "the camera fights me", motion sickness | `game-feel` (camera-3d reference) | `accessibility-review`, `level-metrics-sheet` |

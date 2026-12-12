@@ -23,7 +23,7 @@ Not sure where to start? [game-design-companion](skills/game-design-companion/SK
 | [design-teardown](skills/design-teardown/SKILL.md) | analyse a reference game and extract principles with their supporting conditions |
 | [design-deepening](skills/design-deepening/SKILL.md) | deepen an existing mechanic or system with the smallest change: decision inventory, skill ladder, shallowness diagnosis |
 | [prototype-plan](skills/prototype-plan/SKILL.md) | pick the riskiest question, the cheapest fidelity that can answer it, and pass/fail criteria before building |
-| [game-design-doc](skills/game-design-doc/SKILL.md) | write one-pagers, feature specs, and system specs anchored on pillars |
+| [game-design-doc](skills/game-design-doc/SKILL.md) | write one-pagers, feature specs, and system specs anchored on pillars ([player-facing rules](skills/game-design-doc/rules-writing.md)) |
 
 **Mechanics and Rational Game Design** (one example mechanic, the sprout seed, runs through these)
 
