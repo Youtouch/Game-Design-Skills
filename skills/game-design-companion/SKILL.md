@@ -87,6 +87,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | quests, branching, consequences | `quest-design` | — |
 | story, lore, dialogue systems, story vs mechanics | `narrative-design` | `quest-design` |
 | co-op, versus, roles, griefing | `social-play-design` | — |
+| party game, couch co-op, phones as controllers, mixed groups, "too hard with two, too easy with four" | `social-play-design` (party games reference) | `playtest-plan-and-report`, `mechanic-introduction-plan` |
 | spectators, streaming, esports broadcast, audience voting, "viewers can't follow it" | `social-play-design` (spectators reference) | `feedback-and-readability`, `ui-and-hud` |
 | snowballing, "games are decided early", catch-up or comeback rules | `social-play-design` (leads-and-comebacks reference) | `systems-interaction-map` |
 | one versus many, killer and survivors, monster and hunters, "nobody wants to play the killer" | `social-play-design` (one versus many reference) | `ranking-and-matchmaking`, `telemetry-plan` |
