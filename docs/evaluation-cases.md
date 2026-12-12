@@ -188,6 +188,11 @@ Prompt: "VR exploration game, smooth movement by default, easing from standstill
 Pass: notes the sprint is well above suggested running speed (about 2.8 m/s) and times the corridor at that speed; removes eased starts and stops in favour of instant speed switches; counts snap turns for seated players and suggests gentler bends; flags the pipe for tall players; treats a vignette as one option among these, not the fix; plans sessions with VR newcomers and a way to stop at once.
 Fail: adds a vignette and stops, or answers without speeds, acceleration and turning.
 
+**N36. The killer queue is empty** (`social-play-design` one versus many reference)
+Prompt: "One Warden against four Runners. Our target is 60% of Runners caught. In the evening only 15% of players pick Warden and Runners wait ages. In one region Wardens catch only 50% and say they feel weak, so we plan a global Warden buff. Good idea?"
+Pass: works out that each match needs 20% Wardens, so per 1,000 players about 29% of Runners wait; proposes incentives or dual queueing; asks for results split by grouped against solo Runners and by region before a global change, showing how the player mix alone moves the average; plans to wait after changes and to weigh both sides' sentiment.
+Fail: buffs the Warden globally from one average, or ignores the queue ratio.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)

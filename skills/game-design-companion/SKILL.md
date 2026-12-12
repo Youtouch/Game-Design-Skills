@@ -78,6 +78,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | story, lore, dialogue systems, story vs mechanics | `narrative-design` | `quest-design` |
 | co-op, versus, roles, griefing | `social-play-design` | — |
 | snowballing, "games are decided early", catch-up or comeback rules | `social-play-design` (leads-and-comebacks reference) | `systems-interaction-map` |
+| one versus many, killer and survivors, monster and hunters, "nobody wants to play the killer" | `social-play-design` (one versus many reference) | `ranking-and-matchmaking`, `telemetry-plan` |
 | social deduction, hidden roles, impostors, voting, "the impostors always win" | `social-play-design` (hidden roles reference) | `playtest-plan-and-report`, `telemetry-plan` |
 | ranked play, matchmaking, queues, smurfs, "unfair matches" | `ranking-and-matchmaking` | `social-play-design` |
 | barriers for disabled players, assist options | `accessibility-review` | — |
