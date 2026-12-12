@@ -123,6 +123,11 @@ Prompt: "Our 2 km by 2 km island has 40 activities, 10 per square kilometre, 36 
 Pass: works by region, not island-wide (about 20 s to the nearest activity on the coast against about a minute inland, if placement were random, and says the formula is rough); asks for the main routes and times the gaps along them; asks whether the inland quiet is intended; checks what is visible from the routes and what is marked on the map.
 Fail: answers from the island-wide average alone.
 
+**N23. A cube root for prestige** (`progression-curve` incremental reference)
+Prompt: "Our idle game gives prestige points = 10 × cube root of lifetime coins in trillions, each point +10% production. A first run earns about a trillion. Our generators cost 10 × 1.15^owned and double output at 25 and 50 owned. Any problems?"
+Pass: computes the wait to the next generator across owned counts (about a minute at 50, about 17 minutes at 74 from that generator alone) and asks what takes over; shows doubling prestige needs 8× lifetime earnings (7 × 10¹² new at double production for run 2, 56 × 10¹² at triple for run 3) against 4× for a square root; says any run-length estimate is rough and proposes a simulation and logging reset points.
+Fail: judges the formulas by their shapes without computing a wait or a run.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
