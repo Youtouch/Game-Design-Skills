@@ -498,6 +498,11 @@ Prompt: "Our 5v5 online shooter targets 60 ms ping. The server runs 30 updates a
 Pass: adds up about 177 ms before the holder sees the peeker (about 141 ms at 64 updates); works out that a 180 ms player can hit a target about 0.97 m past cover and that a 120 ms cap limits it to about 0.65 m; shows only about 3.5 frames of the lunge's startup are visible after about 141 ms of delay, under the 6-frame window, so the wind-up must grow or the lunge be a read rather than a reaction; names design levers that favour the holder; plans tests at added delay by side.
 Fail: only raises the server rate, or treats the parry window as the problem without subtracting the delay.
 
+**N98. The chase never ends** (`game-feel` flight reference)
+Prompt: "In our 3v3 starfighter game the interceptor flies at 180 m/s and turns at 90°/s; the gunship flies at 150 m/s and turns at 70°/s. Lasers travel at 900 m/s with a 600 m range. Full engine power gives a 2-second boost at 280 m/s. Players say interceptor duels turn into endless tail chases and crossing shots feel impossible without a lead marker. What do we change?"
+Pass: works out turn radii of about 115 m and 123 m and full turns of 4 s and about 5.1 s, so mirror-match chases cannot gain angle; shows the lead angle is about 11.3° at any range and about 5.7° with lasers twice as fast; shows a 2-second boost from 250 m behind ends at 450 m, still in range, so escape needs about 3.5 s of boost or a drift into a head-on pass; plans chase tests per device and with assistance on and off.
+Fail: only adds a lead marker or raises turn rates without checking the chase or the escape against weapon range.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)

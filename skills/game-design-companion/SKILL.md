@@ -37,6 +37,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | simple or assisted controls, one-button specials, motion inputs, "is the easy scheme too strong" | `game-feel` (control-schemes reference) | `accessibility-review`, `balance-table-check` |
 | sports game, football, basketball, AI teammates, "long balls skip the midfield" | `game-feel` (sports reference) | `social-play-design`, `level-metrics-sheet` |
 | cars, karts, boats, steering, drifting, "it understeers" | `game-feel` (vehicles reference) | `level-metrics-sheet`, `accessibility-review` |
+| planes, starfighters, spaceships, dogfights, flight assist, HOTAS, "the chase never ends" | `game-feel` (flight reference) | `accessibility-review`, `balance-table-check` |
 | grappling hooks, web-swinging, wall-running, climbing with stamina, gliding, "traversal feels slow" | `game-feel` (traversal reference) | `level-metrics-sheet`, `accessibility-review` |
 | on-beat inputs, timing windows, audio latency, note charts per difficulty, "I hit it but it missed" | `game-feel` (rhythm-timing reference) | `accessibility-review`, `telemetry-plan` |
 | difficulty ramps, bands, spikes | `difficulty-matrix` | `level-beat-chart` |
