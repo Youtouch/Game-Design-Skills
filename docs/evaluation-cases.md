@@ -382,6 +382,11 @@ Prompt: "Our arcade car has 1.2 g of grip, a 2.5 m wheelbase and steering that f
 Pass: computes both limits (grip allows about 17.2 m/s; the steering curve allows the needed 5.7° only below about 16.1 m/s), so raising grip does not help; proposes changing the steering curve and checks what that does at top speed; asks about input filtering and whether drift is wanted.
 Fail: raises grip without checking which limit decides the corner.
 
+**P14. Quizzes between forging rounds** (`educational-game-design`)
+Prompt: "Our fractions game has a blacksmith rhythm game with a quiz question between rounds. Bars are colour-coded by size, 28 of 40 orders use like denominators, and the school will run one 45-minute session. Kids love it. How do we make it teach better?"
+Pass: notes the content is outside the winning action and moves it into the forge (bar lengths as fractions); removes the colour cue that lets players match without reading fractions; shifts the mix toward unlike denominators; plans scaffolding and several spaced sessions while naming the extra-time confound; plans a paper test before, after and delayed with a fair comparison group; treats enjoyment and in-game scores as not showing learning; cites the evidence with its limits.
+Fail: adds more quiz questions or rewards, or reports enjoyment as success, or claims a specific learning gain.
+
 ## People
 
 **H1. Misleading consensus** (`design-critique` perspectives)

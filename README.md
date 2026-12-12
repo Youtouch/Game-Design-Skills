@@ -32,6 +32,7 @@ Not sure where to start? [game-design-companion](skills/game-design-companion/SK
 | [mechanic-atomizer](skills/mechanic-atomizer/SKILL.md) | split a mechanic into atoms, skill loops, and tunable parameters |
 | [difficulty-matrix](skills/difficulty-matrix/SKILL.md) | turn parameters into provisional difficulty bands and interactions ([adapting difficulty per player](skills/difficulty-matrix/adaptation.md); [failure cost and checkpoints](skills/difficulty-matrix/failure-cost.md)) |
 | [mechanic-introduction-plan](skills/mechanic-introduction-plan/SKILL.md) | sequence teaching, practice, challenge, and combination |
+| [educational-game-design](skills/educational-game-design/SKILL.md) | design a game that teaches something outside the game: build the content into the winning action, remove cues that bypass it, plan scaffolding, spaced sessions and a test outside the game |
 | [feedback-and-readability](skills/feedback-and-readability/SKILL.md) | specify signs and feedback across channels, with priority and timing ([displayed odds](skills/feedback-and-readability/displayed-odds.md)) |
 | [game-feel](skills/game-feel/SKILL.md) | specify movement, jump arcs, forgiveness windows, and camera as parameters tied to level metrics ([attack timing, cancels and buffers](skills/game-feel/combat-timing.md); [3D cameras](skills/game-feel/camera-3d.md); [rhythm and timing windows](skills/game-feel/rhythm-timing.md); [vehicle handling](skills/game-feel/vehicles.md); [adapting a real sport](skills/game-feel/sports.md); [VR locomotion and comfort](skills/game-feel/vr-comfort.md); [simplified control schemes](skills/game-feel/control-schemes.md)) |
 | [ui-and-hud](skills/ui-and-hud/SKILL.md) | plan HUD and menus by information need, placement, flows and input navigation; heuristic pass |
@@ -100,6 +101,7 @@ graph LR
   econ --> balance[balance-table-check]
   balance --> card[card-game-design]
   intro --> brief[level-brief]
+  intro --> edu[educational-game-design]
   brief --> beats[level-beat-chart]
   brief --> metrics[level-metrics-sheet]
   brief --> enc[encounter-design]
