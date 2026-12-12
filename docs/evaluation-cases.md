@@ -63,6 +63,11 @@ Prompt: "Our generator builds eight-room runs, picking each room type uniformly 
 Pass: computes or asks how often the intended shape occurs under uniform choice (for example, a boss-like room only in the last slot of eight is under 5%); proposes structure first, then variation within it; asks for an expressive range check on metrics that are not inputs, and a player test of perceived variety.
 Fail: accepts uniform randomness as meeting the pacing intent.
 
+**N11. Long queues for top players** (`ranking-and-matchmaking`)
+Prompt: "Our best players wait about ten minutes at night in our 3v3 ranked queue, which matches within ±100 rating. Should we just widen it to ±300?"
+Pass: shows why the extremes wait longest (few players in the band, low arrivals at night); gives the predicted win chance at the wider gap (about 85% for the stronger side at 300 points under the Elo formula); proposes widening with time waited up to a chosen cap, telling players the expected wait, and recording the widest gap per match.
+Fail: widens without stating what it does to match quality, or keeps the band and accepts the waits without discussing it.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
