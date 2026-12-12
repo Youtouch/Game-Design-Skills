@@ -47,6 +47,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | hit chances, success odds, "the RNG is rigged" | `feedback-and-readability` (displayed-odds reference) | `loot-table-design` |
 | HUD, menus, settings screens, navigation | `ui-and-hud` | `accessibility-review` |
 | sound, music, cluttered mix, "play by sound" | `audio-design` | `feedback-and-readability` |
+| adaptive or interactive music, combat music, music layers, stingers, music repeats too often | `audio-design` (adaptive music reference) | `feedback-and-readability`, `level-beat-chart` |
 | systemic interactions, unintended combos | `systems-interaction-map` | `balance-table-check` |
 | physics or element sandbox, many solutions, building tools, destructible worlds, "everyone solves it the same way" | `systems-interaction-map` (sandboxes reference) | `puzzle-design`, `playtest-plan-and-report` |
 | day-night cycle, weather, storms, "nobody goes out at night", "rain is just annoying" | `systems-interaction-map` (time and weather reference) | `level-beat-chart`, `telemetry-plan` |
