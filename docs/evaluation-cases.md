@@ -248,6 +248,11 @@ Prompt: "Our platformer's editor launched well: about 2,700 levels are published
 Pass: computes that a level stays on the first New page for about 11 minutes; notes that forced ratings tend to be skipped (the LittleBigPlanet account) and that likes from finishers push hard levels down; proposes a minimum number of plays for new levels, ranking per finish or per play, rotated human picks sized to the team, and shareable pages; plans to measure plays per new level in its first day.
 Fail: adds forced ratings without discussing how they are gamed or skipped, or answers without the time-on-page arithmetic.
 
+**N48. Viewers can't follow it** (`social-play-design` spectators reference)
+Prompt: "3v3 arena game, two objectives that can be fought at once. Two fights run at the same time for 40% of play. Streamers say chat keeps asking 'what happened?' and the 20-second audience vote closes before viewers see it (stream delay is about 8 s). Teams are blue and teal. Fix?"
+Pass: computes about 20% of kills off camera (if spread evenly) and that viewers get 12 of 20 seconds to vote; proposes longer votes, replays or a second view of off-camera fights, and team colours that differ in brightness; plans a test where non-players say why a round was won.
+Fail: answers only with more on-screen text, or assumes viewers see what players see without accounting for delay or off-camera action.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
