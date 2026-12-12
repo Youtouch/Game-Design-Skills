@@ -56,7 +56,7 @@ Not sure where to start? [game-design-companion](skills/game-design-companion/SK
 
 | Skill | Use it to |
 |---|---|
-| [level-brief](skills/level-brief/SKILL.md) | set a level's goals, mechanics, constraints, and success criteria |
+| [level-brief](skills/level-brief/SKILL.md) | set a level's goals, mechanics, constraints, and success criteria ([levels for speedrunning and score chasing](skills/level-brief/speed-and-score.md)) |
 | [level-beat-chart](skills/level-beat-chart/SKILL.md) | chart pacing and demands for linear and nonlinear routes ([tension and horror](skills/level-beat-chart/tension-and-horror.md), [open worlds](skills/level-beat-chart/open-worlds.md)) |
 | [level-metrics-sheet](skills/level-metrics-sheet/SKILL.md) | model routes, traversal, and sightlines; audit a layout ([spatial lessons](skills/level-metrics-sheet/spatial-reasoning.md), [multiplayer maps](skills/level-metrics-sheet/multiplayer-maps.md), [racing tracks](skills/level-metrics-sheet/racing-tracks.md), [ability-gated worlds](skills/level-metrics-sheet/ability-gated-worlds.md), [battle royale](skills/level-metrics-sheet/battle-royale.md)) |
 | [encounter-design](skills/encounter-design/SKILL.md) | design combat encounters with roles, arenas, waves, and a pressure check ([co-op scaling and adaptive pacing](skills/encounter-design/coop-and-pacing.md), [tower defense](skills/encounter-design/tower-defense.md), [raids](skills/encounter-design/raids.md), [turn-based tactics maps](skills/encounter-design/tactics-maps.md)) |

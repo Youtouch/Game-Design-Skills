@@ -67,6 +67,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | skill, talent or tech trees, builds, respec, "everyone takes the same build" | `progression-curve` (skill trees reference) | `ability-kit-design`, `telemetry-plan` |
 | roguelike or roguelite runs, permanent unlocks, "too grindy between runs" | `progression-curve` (run-based reference) | `procedural-generation`, `difficulty-matrix` |
 | a new level, blockout readiness | `level-brief` | `level-beat-chart`, `level-metrics-sheet` |
+| speedrun or time-trial mode, target times, medals, shortcuts, skips, score attack, "the gold times feel impossible" | `level-brief` (speed and score reference) | `difficulty-matrix`, `ranking-and-matchmaking` |
 | pacing of a level | `level-beat-chart` | — |
 | open world, map density, "empty world", too many map icons | `level-beat-chart` (open worlds reference) | `level-metrics-sheet`, `quest-design` |
 | side quests as a whole, fetch quests, "side content feels like chores", generated jobs | `quest-design` (side quests reference) | `narrative-design`, `level-beat-chart` |
