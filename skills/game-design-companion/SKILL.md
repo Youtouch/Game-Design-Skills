@@ -48,6 +48,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | crafting, recipes, stations, dismantling, "crafting feels pointless" | `economy-model` (crafting reference) | `core-loop-analysis`, `progression-curve` |
 | hunger, thirst, survival meters, "I spend the whole game eating" | `economy-model` (survival needs reference) | `systems-interaction-map`, `difficulty-matrix` |
 | colony or city builder, production chains, haulers, "my colonists are always idle or starving" | `economy-model` (colony builders reference) | `systems-interaction-map`, `encounter-design` |
+| factory or automation game, machine ratios, belts, byproducts, "my production keeps stopping" | `economy-model` (factory games reference) | `systems-interaction-map`, `mechanic-introduction-plan` |
 | player trading, auction house, market, "nobody farms, they just buy" | `economy-model` (player trading reference) | `loot-table-design`, `telemetry-plan` |
 | shop, premium currency, loot boxes, live-ops offers | `monetization-review` | `economy-model` |
 | update or season calendar, events, reward tracks, "events feel like a chore" | `live-content-plan` | `economy-model`, `monetization-review` |

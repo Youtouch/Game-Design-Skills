@@ -223,6 +223,11 @@ Prompt: "Roguelike deckbuilder: 10 starting cards including one signature card, 
 Pass: computes the opening-hand chance at 10, 25 and 22 cards (50%, 20%, about 23%) and shows removals barely help; asks what deck size the design wants and offers ways to make skipping or the card's return attractive; treats the 61% as confounded by who picks the card and when, and proposes comparing offered-and-taken with offered-and-passed runs split by experience before nerfing.
 Fail: nerfs the card from the win rate alone, or adds removals without computing the draw odds.
 
+**N43. The base goes dark after an hour** (`economy-model` factory games reference)
+Prompt: "Factory game. Four refineries each make 3 fuel gas and 1 tar every 5 seconds; fuel gas powers the base, tar is only used two tiers later, and the tar tank holds 2,000. Testers say the base randomly loses power about 40 minutes after building refineries. Is it a power bug?"
+Pass: computes 0.8 tar per second filling the tank in about 2,500 s (about 42 minutes), after which refineries stop and so does the fuel gas; proposes an early use or disposal for tar, or a first recipe that makes fuel gas only; suggests making the stopped machine's cause visible.
+Fail: treats it as a power bug without tracing the byproduct, or answers without the fill time.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
