@@ -463,6 +463,11 @@ Prompt: "Our combat music is 140 BPM in 4/4 and only changes at the start of a f
 Pass: works out the worst delay (one bar about 1.7 s, a four-bar phrase about 6.9 s, over a quarter of a fight) and proposes exiting at the next bar with a short ending tag; counts repeats (about five plays of each track per area) and offers shuffled segments or random layers as well as more music; notes the music change is itself a signal; plans logging fight end against music end and asking players after a long session.
 Fail: answers only "compose more" without the timing arithmetic, or treats the late exit as a mixing problem.
 
+**N91. The lantern lies** (`ui-and-hud` status display reference)
+Prompt: "In our horror shooter the player's health (100) is a lantern with three brightness steps: above 66, 34 to 66, and 33 or less. Monsters hit for 35. There are no health bars or damage numbers; a monster with 240 health cracks at half. The shotgun does 60 close up and 6 at long range. Testers die while the lantern looks fine and say the shotgun does nothing at range. Should we just add a health bar?"
+Pass: shows the middle step covers both one and two hits from death and proposes steps that match the hit size; works out that a long-range monster takes 20 hits before cracking (2 close up) and proposes a cue separating weak hits from misses; weighs a health bar as a setting against the horror tone rather than as the only fix; plans asking players mid-fight what they think their health is and comparing with the truth.
+Fail: adds a health bar without the step arithmetic, or keeps the lantern and blames players.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)

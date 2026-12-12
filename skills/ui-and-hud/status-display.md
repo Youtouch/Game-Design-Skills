@@ -1,0 +1,48 @@
+# Showing health, damage and status
+
+For deciding how players learn the state of things in play: their own health and ammunition, an enemy's health, whether a hit landed and how hard. Each item can be shown as a number, a bar or icon on screen, a change in the world (on a suit, a weapon, the enemy's body), a sound, or not at all. This reference expands [ui-and-hud](SKILL.md) steps 1 to 3; the fiction and space questions of step 2 still apply. Single-event cues are in `feedback-and-readability`; finding the way (markers, minimaps) is in `level-metrics-sheet` ([wayfinding](../level-metrics-sheet/wayfinding.md)).
+
+## What the sources support
+
+| Source | What it rests on | Supports | Does not support |
+|---|---|---|---|
+| Jørgensen 2011 (Game Developer; read) | qualitative study: players observed in four PC games, then interviewed about their play; a further group of five discussed screenshots | most players accepted interface elements as a convention of games; some wanted elements explained by the fiction, others put the game system first; players of *Crysis* and *The Sims 2* leaned to fiction-explained interfaces, players of *Diablo II* and *Command & Conquer 3* to the system; the author calls the three-type grouping a simplification | proportions of each type; console or mobile players |
+| Neonakis 2014 (Kotaku guest editorial; read) | Alexandria Neonakis, UI designer at Naughty Dog, on *The Last of Us* | weapon swapping first lived in a menu, but testers swapped mostly mid-fight, so it moved to the d-pad; an alert icon for upgrades in the menu was often missed and testers bought the cheapest upgrades, so upgrades moved to workbenches in the world, after which players upgraded the guns they used; the HUD stayed simple, partly because of technical limits | a general case for or against menus |
+| Warren 2013 (Kill Screen; read) | interview with Dino Ignacio, UI design lead on *Dead Space 3* | health shown by a glowing section of the suit, ammunition on the weapon, the route projected on the floor; information placed behind the character in third person; the aim was to keep players in the horror by showing only what is needed now; the workbench was built through much playtesting | test results |
+| Brown 2025 (GamesRadar+; read) | Stefan Strandberg, founder and chief creative officer of Embark Studios, on *Arc Raiders* | no enemy health bars or damage numbers, though an earlier version had them; damaged machines smoke, show fire through cracked armour and break apart, and the damage stays for later players to see; sound and effects carry hits | player outcomes |
+| Chmielarz 2020 (The Astronauts' blog; read) | Adrian Chmielarz for the *Witchfire* team | damage numbers and health bars kept on by default in a customisable HUD; hit sounds, particles and crosshair changes are easily lost in a busy fight; coloured numbers separate critical hits; numbers show that a shot landed but was out of effective range; bars support split-second choices such as finishing a weakened enemy; the default was still open | measured results (the team's experience only) |
+| Scullion 2023 (VGC; read) | Naoki Yoshida, producer of *Final Fantasy XVI*, interviewed by Final Fantasy Union | damage numbers were restyled to fit the game after fans called the first look out of place; the restyled numbers blended into the action and were hard to read, so the team went back to the first design, since in fast action the numbers must stand out | anything beyond that game |
+
+## Procedure
+
+1. **List each status item with its decision and its time to read.** Whose state is it (the player, an ally, an enemy, a hit), what decision it serves, and how fast it must be read: at leisure, between fights, or mid-fight in a fraction of a second. The faster the read, the more the carrier must survive the busiest moment.
+2. **Ask what the world already shows**, and whether that survives the worst moment. Damage on a body (*Arc Raiders*) or a gauge on the character (*Dead Space*) can carry state without an overlay, but small particles and short sounds get lost in a crowded fight (*Witchfire*). Check each world cue in the busiest scene, not in a quiet test room.
+3. **Match precision to the decision.** Steps (a suit glow, cracks at thresholds) are enough when the choice is coarse; numbers or fine bars earn their place when exact values change the choice: critical hits, damage falloff, charge levels, whether one more hit kills. Work out how many actions fall inside each step: if one step can mean "two hits from death" or "one hit from death", it cannot support the choice it is meant to serve.
+4. **Fit the style without losing the read.** Restyle to suit the game, then check readability against real backgrounds and effects at speed. *Final Fantasy XVI* went back to the first design when the restyled numbers blended in.
+5. **Place in-world status where the eye already is**: on the weapon being aimed, on the back of a third-person character, on the enemy being fought (*Dead Space 3*). An in-world gauge off to the side is as easy to miss as an overlay.
+6. **Keep mid-fight actions out of menus, and important prompts out of menus nobody opens.** If testers do something mostly during combat, give it a direct input (*The Last of Us* weapon swap). A notice buried in a menu can be missed; tying the task to a place in the world is one fix.
+7. **Decide defaults and toggles.** Players differ in whether they want the fiction or the system first (Jørgensen), so a setting to show or hide bars and numbers lets both play. Pick the default from the game's dominant mode, and keep any information needed for a fair decision available in some form (`accessibility-review`).
+8. **Test the reads.** Ask players in play what they believe ("can you take another hit?", "is that enemy nearly dead?", "did that shot land?") and compare with the true state; log deaths with the health shown just before, and attacks on enemies that were already dead or out of range (`playtest-plan-and-report`, `telemetry-plan`).
+
+## Worked example: *Rustfen*
+
+Synthetic. *Rustfen* is a first-person horror action game with no numbers on screen. The player's health (100) is shown by a lantern in the left hand at three brightness steps: bright above 66, middle from 34 to 66, dim at 33 and under. A Husk's swipe does 35. A Husk has 240 health and shows a crack at half and breaks open at a quarter. The shotgun does 60 per hit within 6 m, falling to 6 beyond 18 m. Healing is done from the pause menu. In a test of 12, seven said the shotgun "does nothing" at range, and four died while the lantern showed the middle step.
+
+**Finding 1 (calculation).** At close range a Husk cracks after 2 hits (120 ÷ 60); beyond 18 m it takes 20 hits (120 ÷ 6) before anything visible changes. A player at range sees no change for 20 shots, which fits what testers said. Add a cue that separates a weak hit from a miss, such as a dull ricochet sound and spark at range, or more damage states (step 3).
+
+**Finding 2 (calculation).** The middle step spans 34 to 66. At 66 a player survives one swipe (66 − 35 = 31) and dies to the second; at 34 the first swipe kills (34 − 35 < 0). The same light means "two hits left" or "one hit left", which fits the four deaths. Make the steps match the swipe: bright above 70, middle 36 to 70, dim at 35 and under. Then bright always survives two swipes, middle exactly one, and dim none, so each step answers "can I take another hit?" (step 3).
+
+**Finding 3 (judgement).** Healing in the pause menu stops the fight, which removes the tension the lantern is meant to keep, and the decision to heal is made mid-fight. Give healing a direct input, as *The Last of Us* did for weapon swapping (step 6).
+
+**Finding 4 (judgement).** Keep the lantern as the default to suit the horror, and offer a setting that shows health as a bar and enemy damage as numbers for players who want the system first. Retest by asking "can you take another hit?" during fights and comparing answers with true health (steps 7 and 8).
+
+## Sources (paraphrased, not quoted)
+
+- Kristine Jørgensen, "The User Interface Continuum: A Study Of Player Preference", Game Developer, April 12, 2011 ([article](https://www.gamedeveloper.com/design/the-user-interface-continuum-a-study-of-player-preference)). Read.
+- Alexandria Neonakis, "How We Made *The Last of Us*'s Interface Work So Well", Kotaku, May 5, 2014 ([article](https://kotaku.com/how-we-made-the-last-of-uss-interface-work-so-well-1571841317)). Read.
+- Jamin Warren, "How Dead Space 3 pulled from Dieter Rams and Instagram", Kill Screen, February 6, 2013 ([article](https://www.killscreen.com/how-dead-space-3-pulled-dieter-rams-and-instagram/)). Read.
+- Andrew Brown, article on *Arc Raiders* and enemy health bars, GamesRadar+, November 2, 2025 ([article](https://www.gamesradar.com/games/battle-royale/arc-raiders-studio-founder-is-an-enemy-health-bar-hater-saying-they-turn-games-into-an-excel-sheet-and-immersion-is-better-than-answers-served-on-a-silver-platter)). Read.
+- Adrian Chmielarz, "Damage Numbers and Health Bars ….Why?!", The Astronauts, February 26, 2020 ([post](https://www.theastronauts.com/2020/02/damage-numbers-and-health-bars-why/)). Read.
+- Chris Scullion, "Square Enix changed Final Fantasy 16's UI following fan feedback, then changed it back", Video Games Chronicle, May 29, 2023 ([article](https://videogameschronicle.com/news/square-enix-changed-final-fantasy-16s-ui-following-fan-feedback-then-changed-it-back)). Read.
+
+Evidence standards: [demands and observation](../design-critique/demands-and-observation.md), [source boundaries](../design-critique/sources.md).
