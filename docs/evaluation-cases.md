@@ -203,6 +203,11 @@ Prompt: "Mobile builder: two builders, each runs one 4-hour job, no queue. Our p
 Pass: works out that three check-ins keep a builder busy only about half the day and that checking more often pays more; shows shorter timers widen that gap; proposes a queue or longer jobs sized to the longest gap between check-ins (overnight) so three check-ins give full output; checks new players' first waits separately; plans to measure sessions per day and unopened finished timers.
 Fail: shortens timers without counting check-ins, or answers without the overnight gap.
 
+**N39. They guess the last names** (`puzzle-design` deduction games reference)
+Prompt: "Detective game: the player names 24 suspects, each from the same list of 24 names, and we confirm each name the moment it's right. Testers stop reading clues and just guess near the end. Should we add a penalty for wrong guesses?"
+Pass: counts the cost of a blind guess under instant checking (about 12 tries on average for one name, falling as names are used up); compares checking in batches and shows batches stop blind guessing but not guessing among two or three candidates; checks whether the last names fall to elimination alone; asks for fresh testers who report which clue proved each name; treats a penalty as one option, weighed against frustrating honest solvers.
+Fail: adds a penalty without counting guess cost, or ignores elimination.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
