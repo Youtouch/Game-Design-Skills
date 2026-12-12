@@ -70,6 +70,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | update or season calendar, events, reward tracks, "events feel like a chore" | `live-content-plan` | `economy-model`, `monetization-review` |
 | level editor, player-made levels, sharing, ratings, curation, "nobody plays new levels" | `live-content-plan` (player-made content reference) | `telemetry-plan`, `level-brief` |
 | drop rates, gacha, pity, collections | `loot-table-design` | `economy-model` |
+| item affixes, rarity tiers, item power, legendary effects, "every drop is junk", "too much time in the inventory" | `loot-table-design` (itemization reference) | `economy-model`, `progression-curve` |
 | XP and power curves, time-to-level | `progression-curve` | — |
 | achievements, trophies, secret achievements, "nobody earns our achievements", "the trophy list is a grind" | `progression-curve` (achievements reference) | `core-loop-analysis`, `telemetry-plan` |
 | idle or incremental game, generators, prestige resets, "the wall" | `progression-curve` (incremental reference) | `economy-model`, `telemetry-plan` |
