@@ -398,6 +398,11 @@ Prompt: "In our action RPG, rares roll 6 affixes from a pool of 40, and a build 
 Pass: computes the chance a rare is useful with the hypergeometric distribution and turns it into useful items per hour; estimates time spent comparing; replaces or explains conditional affixes; weighs fewer, stronger affixes, a smaller pool or class-weighted drops; gives legendaries effects that change play and plans for escalation; checks where the best items come from; plans logs of pickups, equips and inventory time.
 Fail: raises drop rates or adds more affixes, or calls any change an improvement without measurement.
 
+**N78. Nobody wants to tank** (`social-play-design` team roles reference)
+Prompt: "Our dungeon finder makes groups of 1 tank, 1 healer and 3 damage. At peak, 12% of players queue as tank, 18% as healer and 70% as damage, and damage players wait over 20 minutes. Tanks say damage players pull enemies off them at the start of fights. Should we give tanks a bonus?"
+Pass: computes groups per hour from the scarcest role and the share of each role that gets a group; works out how many players would have to switch; asks why tanks are short and checks threat against damage players' opening output before paying a bonus; weighs bonuses, slot changes, flexible slots and multi-role queuing with their costs; plans to measure waits and role shares by hour.
+Fail: adds a tank bonus without finding the cause, or claims any change will fix the queue without measurement.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
