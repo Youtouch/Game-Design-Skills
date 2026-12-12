@@ -263,6 +263,11 @@ Prompt: "Our monster game has 8 types. Storm is on 45% of tournament teams; no o
 Pass: counts weaknesses per type from the chart and ties the dominance to usage; names both levers (a new type redoes the whole chart and may retype creatures; making the existing counter available earlier changes no cells) and suggests trying the cheaper one and re-measuring; notes the developer reports behind adding a counter type are opinions, not measured results.
 Fail: recommends a new type as proven, or nerfs Storm from the chart alone without usage data.
 
+**N51. Matches take weeks** (`social-play-design` asynchronous play reference)
+Prompt: "Four-player asynchronous tactics game, fixed turn order, 30 rounds. Players reply in about 3 hours. Players also capture each other's outposts while the owner is offline. Testers drop out mid-match. What should we change?"
+Pass: computes 9 hours between a player's turns and about 15 days per match; offers free order within a round or simultaneous orders with a timer and names the conflict rule either needs; flags capture of offline players and offers resolution without the defender or parallel competition; plans to measure drop-outs rather than assume the cause.
+Fail: shortens the match without computing the wait, or keeps raids on offline players without noting the cost to them.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
