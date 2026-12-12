@@ -98,6 +98,11 @@ Prompt: "Testers hate the last jump of our 90-second tower climb: it's missed 40
 Pass: computes the time between tries at the hard jump (about 93 s with a 3 s respawn) and the share of time spent replaying cleared jumps; separates the jump's difficulty from the setback; compares moving the checkpoint, cutting respawn time and easing the jump; asks what failure is for in this game; plans to log failure position and ask testers what they blame.
 Fail: eases the jump without looking at what each miss costs.
 
+**N18. Permanent upgrades for everyone** (`progression-curve` run-based reference)
+Prompt: "Our roguelite is too hard for most testers, so each run will permanently add 1% to win chance, up to 25%. Good players won't notice. Right?"
+Pass: models runs to first win for a skilled and a struggling profile (for example 10% and 1% starting chances: about 10 to 7 runs against 100 to 12); notes the gap shrinks, so a first win says less about skill; separates carried power from carried options; suggests an opt-in assist as an alternative; asks for run length and where runs end.
+Fail: accepts "good players won't notice" without computing what it does to either profile.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
