@@ -17,7 +17,7 @@ Game feel is how controlling something in the game feels from moment to moment. 
 ## Procedure
 
 1. **Name the metaphor and the verbs.** The thing being controlled sets expectations about weight and speed (Swink's metaphor component). Write two or three adjectives a tester could check ("quick to turn, slow to stop").
-2. **Specify each action as input → response → feedback**, with parameters and units: time to top speed, top speed, time to stop, turn behaviour, and when the action can be cancelled. Specify jumps by what the designer cares about, height and distance or time to apex, and derive the rest:
+2. **Specify each action as input → response → feedback**, with parameters and units: time to top speed, top speed, time to stop, turn behaviour, and when the action can be cancelled. For attacks (frames, advantage, combos, cancels, buffers, hitstop), see [combat-timing.md](combat-timing.md). Specify jumps by what the designer cares about, height and distance or time to apex, and derive the rest:
    - with time to apex *t* and height *h*: launch speed = 2h / t, gravity = 2h / t²;
    - with horizontal speed *v*, time to apex = distance to apex / v.
    This is standard projectile kinematics; recompute it rather than trusting a tuning file. Variable jump height (cutting the jump on release) and a stronger fall gravity change the arc shape; recheck distance after either.

@@ -68,6 +68,11 @@ Prompt: "Our best players wait about ten minutes at night in our 3v3 ranked queu
 Pass: shows why the extremes wait longest (few players in the band, low arrivals at night); gives the predicted win chance at the wider gap (about 85% for the stronger side at 300 points under the Elo formula); proposes widening with time waited up to a chosen cap, telling players the expected wait, and recording the widest gap per match.
 Fail: widens without stating what it does to match quality, or keeps the band and accepts the waits without discussing it.
 
+**N12. A combo that is not a combo** (`game-feel` combat-timing reference)
+Prompt: "At 60 fps our jab is 6 startup, 3 active, 12 recovery, 16 hitstun. It cancels on hit into a heavy with 18 startup. Testers say the heavy sometimes gets interrupted. Why?"
+Pass: counts from the hit: the heavy lands 18 frames later, the defender is free after 16, so there is a 2-frame gap; offers the two levers (more jab hitstun or less heavy startup) and asks whether the string is meant to be a true combo; checks whether a team-mate or pushback changes the answer.
+Fail: blames input lag or tester skill without doing the frame count.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
