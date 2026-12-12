@@ -313,6 +313,11 @@ Prompt: "Our strategy game has Spears (60 cost, 100 HP, 10 DPS, ×3 against Ride
 Pass: prices each counter at equal spend and finds the Archer edge close to even (about 1.1) while the others are hard (above 2); softens or strengthens counters by phase with the model's limits stated; lays out scout, attack and defense times and adds a starting defense or similar so the rush becomes a trade; splits the Rider win rate by who was ahead when Riders unlocked before calling them too strong; mentions readability and how players learn counters.
 Fail: nerfs Spears or Riders straight from tester comments or the 68%, or adds units without checking the matrix.
 
+**N61. Three walls in a row** (`level-brief` match-3 levels reference)
+Prompt: "Our match-3 game's levels 43, 44 and 45 test at 93%, 94% and 92% losses per attempt with bots; level 44 uses six elements and adds a new jar blocker that looks like an older one; level 43 has 35 moves. Players quit around level 44. Should we add more moves everywhere?"
+Pass: turns difficulty into expected attempts per win (about 14, 17 and 13) and sums the run; spaces hard levels with easier ones rather than easing all; cuts elements to three or four and gives the new blocker its own look and an easier introduction; shortens the hard level by cutting goal and moves together; calibrates bot figures against human testers; proposes a live test of easier versions watching dropout and spending, without claiming which wins.
+Fail: adds moves to every level, or keeps the run because hard levels earn more, without computing attempts or naming the trade-off.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
