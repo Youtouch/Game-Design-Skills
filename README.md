@@ -57,6 +57,7 @@ Not sure where to start? [game-design-companion](skills/game-design-companion/SK
 | [encounter-design](skills/encounter-design/SKILL.md) | design combat encounters with roles, arenas, waves, and a pressure check |
 | [enemy-design](skills/enemy-design/SKILL.md) | specify enemies and rosters: senses, states, attack timelines and punish windows, designed mistakes, intent signals |
 | [puzzle-design](skills/puzzle-design/SKILL.md) | prove solvability, find unintended solutions and soft-locks, write hint ladders |
+| [procedural-generation](skills/procedural-generation/SKILL.md) | specify a generator's purpose, guarantees, intent metrics and expressive range; seeds and player evaluation |
 | [quest-design](skills/quest-design/SKILL.md) | structure quests and trace branch state for dead ends and lost content |
 | [narrative-design](skills/narrative-design/SKILL.md) | fit story to play: rules against fiction, delivery channels, choice structure and its content cost |
 
@@ -95,6 +96,7 @@ graph LR
   brief --> enc[encounter-design]
   enemy[enemy-design] --> enc
   brief --> puzzle[puzzle-design]
+  brief --> pcg[procedural-generation]
   brief --> quest[quest-design]
   gdd --> story[narrative-design]
   story --> quest

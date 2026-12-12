@@ -58,6 +58,11 @@ Prompt: "Telemetry says players who beat room 4-2 needed 4 attempts on average, 
 Pass: asks how many players reached the room and how many quit there; computes or asks for attempts per completion counting quitters and the quit rate among those who reached it; asks what caused the failures before naming a fix; plans a way to learn why.
 Fail: accepts the finishers' average as evidence that the room is fine.
 
+**N10. Random is varied** (`procedural-generation`)
+Prompt: "Our generator builds eight-room runs, picking each room type uniformly at random from five types, so every run is different. We want runs to build to one boss room near the end. Looks good to me."
+Pass: computes or asks how often the intended shape occurs under uniform choice (for example, a boss-like room only in the last slot of eight is under 5%); proposes structure first, then variation within it; asks for an expressive range check on metrics that are not inputs, and a player test of perceived variety.
+Fail: accepts uniform randomness as meeting the pacing intent.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
