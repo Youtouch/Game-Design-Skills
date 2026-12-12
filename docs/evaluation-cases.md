@@ -363,6 +363,11 @@ Prompt: "Our action RPG has 40-minute dungeon runs and a 24-slot bag; keys and p
 Pass: computes fill time and the share of the run spent on trips; separates loot kept for value from tools and keys; turns junk into currency or moves keys out before adding slots; places the remaining full-bag choice away from danger or makes the limit soft; checks the technical cost before growing a stash; plans to log full-bag events and trips.
 Fail: doubles the bag without counting, which only moves the full-bag moment later.
 
+**N71. Shot from the dark** (`encounter-design` hidden information reference)
+Prompt: "Our turn-based mech tactics game has fog of war. Heavy mechs see 4 tiles, scouts see 6, and enemy artillery moves 3 and fires 6. Players say they keep losing mechs to enemies they never saw, and almost nobody brings a scout. Should we just remove fog of war?"
+Pass: decides what the game wants players to know before choosing; compares threat range (9) with sight; counts losses to unseen attackers; gives scouts a job heavy mechs cannot do; adds a warning or reveal for long-range attackers; weighs shown intent against reading load; tests with newcomers.
+Fail: removes fog or raises sight ranges without checking what hidden information was for, or shows every enemy's intent without counting markers.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
