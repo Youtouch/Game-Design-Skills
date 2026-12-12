@@ -42,6 +42,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | stat tables, dominant options | `balance-table-check` | — |
 | going first, seat or side advantage, "player 2 always loses" | `balance-table-check` (turn-order reference) | `card-game-design`, `telemetry-plan` |
 | a card game, deck-builder or set; "my deck never works", "games are decided by the draw" | `card-game-design` | `balance-table-check`, `loot-table-design` |
+| roguelike deckbuilder, card offers after fights, card removal, "I never draw my best card" | `card-game-design` (deckbuilders reference) | `progression-curve`, `telemetry-plan` |
 | a hero, class or loadout kit; "this character is unfair, useless or samey" | `ability-kit-design` | `balance-table-check`, `enemy-design` |
 | currencies, sinks, grind | `economy-model` | `loot-table-design` |
 | crafting, recipes, stations, dismantling, "crafting feels pointless" | `economy-model` (crafting reference) | `core-loop-analysis`, `progression-curve` |

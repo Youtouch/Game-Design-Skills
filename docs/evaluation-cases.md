@@ -218,6 +218,11 @@ Prompt: "Many players quit our mobile game in the first session. We think they d
 Pass: asks for the time before the player first controls the game and what is shown before it; asks for data on where players stop and whether they read the screens before adding text; suggests teaching core rules first and later lessons in small portions when needed; plans to watch new players and compare a shorter opening.
 Fail: adds the screens without measuring, or assumes comprehension is the problem.
 
+**N42. The signature card vanishes** (`card-game-design` deckbuilders reference)
+Prompt: "Roguelike deckbuilder: 10 starting cards including one signature card, draw 5 a turn, a 3-card offer after each of 15 fights, about 3 removals a run. Players love the signature card but never see it late. Also, decks with one card win 61% against 48% overall, so we'll nerf it. Thoughts?"
+Pass: computes the opening-hand chance at 10, 25 and 22 cards (50%, 20%, about 23%) and shows removals barely help; asks what deck size the design wants and offers ways to make skipping or the card's return attractive; treats the 61% as confounded by who picks the card and when, and proposes comparing offered-and-taken with offered-and-passed runs split by experience before nerfing.
+Fail: nerfs the card from the win rate alone, or adds removals without computing the draw odds.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
