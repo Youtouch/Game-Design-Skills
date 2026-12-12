@@ -353,6 +353,11 @@ Prompt: "Our farming sim has 8 romanceable villagers with a 0 to 100 affection m
 Pass: computes 13 days to marriage on gifts alone and ties progress to choices in conversation; counts words before adding scenes, including a friendship path; checks exclusivity against the reactions other villagers need; adds a way back from the permanent estrangement; gives non-romance players an ending of equal weight; tests whether players can say where each relationship stands.
 Fail: adds scenes without changing what gates them, or keeps romance as the route to the best ending.
 
+**N69. Question marks on the dead** (`social-play-design` pings reference)
+Prompt: "Our four-player co-op shooter has a ping button and an 8-slot wheel. Enemy pings track the enemy for 6 seconds, even behind walls. Playtesters with voice off say pinging guards on balconies misses, and players spam the question-mark ping on whoever just went down. Should we add more wheel options?"
+Pass: lists the messages the team needs before adding slots; makes contextual pings carry game-specific messages; switches enemy pings to the last known position when sight breaks; tests upward aiming; removes the blame use of the question mark while keeping an honest "where are you"; adds replies; tests with voice off and logs repeats, mutes and reports.
+Fail: only adds wheel options, or bans the question mark without checking what honest use it served.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
