@@ -408,6 +408,11 @@ Prompt: "Our horror game only saves at stations, about 14 minutes of play apart.
 Pass: computes the average replay per death and the progress lost when stopping between saves; separates a save on quitting from recovery saves; works out the reload cost per lock and that the failure outcome is rarely played, then fixes results per save or makes failure worth playing; addresses the stalker's position on reload both ways; offers a no-reload mode as an option; plans logs of time since last save at quits and failures and reloads per outcome.
 Fail: adds autosave everywhere or removes reloading without asking what saving is for, or claims a change will improve retention without measurement.
 
+**N80. Players walk past the story** (`narrative-design` environmental storytelling reference)
+Prompt: "A cottage in our exploration game should show that a family fled a flood and the child went back for the dog. It uses three clues: a set table, a high water line, and a boot by an empty kennel up the hill. In a test of 20, the clues entered view for 70%, 60% and 40% of players, only 4 retold the story, and 6 tried to open a cupboard with handles. How do we fix it?"
+Pass: writes the intended reading and the chain of clues; estimates the share who see the full chain (about 17% if independent) and how redundant clues raise it, stating the assumption; places added clues where players look instead of adding clutter; treats the cupboard as a prop that suggests an action; checks whether the content is required and gives required content another channel; retests with an unprompted retelling.
+Fail: adds notes or text explaining the story, or calls the scene fixed without retesting.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
