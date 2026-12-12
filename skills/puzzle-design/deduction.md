@@ -23,7 +23,7 @@ Developer interviews and talks. None reports measured player outcomes beyond wha
 4. **Order the facts** so that easy ones come first and narrow the hard ones. Decide whether the player can go on with facts unsolved.
 5. **Check every clue can be perceived and recognised**: drawings, faces, sounds and words. Watch for clues that are few and easy to miss.
 6. **Hunt for shortcuts**: a single clue that proves a fact without the intended steps. Decide whether it is welcome or a bypass.
-7. **For games where knowledge is the progress**, list each thing the player must learn, every place it can be learned, and what points the player to the next question. Prefer several routes to each piece of knowledge over prompts that tell the player where to go.
+7. **For games where knowledge is the progress**, list each thing the player must learn, every place it can be learned, and what points the player to the next question. Prefer several routes to each piece of knowledge over prompts that tell the player where to go. When the world resets and only knowledge carries over, see [time loops](time-loops.md).
 8. **Playtest with fresh players every round** (`playtest-plan-and-report`): designers cannot unknow the answer. Note where testers stall, where they guess, and which clue they used for each fact.
 
 ## Worked example: *The Lamplighter's Ledger*
