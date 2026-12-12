@@ -15,7 +15,7 @@ A loop is a repeated cycle: the player forms a goal, acts, the game responds, an
 
 ## Procedure
 
-1. **List loops by timescale.** Moment-to-moment (seconds), session (minutes), long-term (days or the whole game). Do not force three tiers: a puzzle game may have no long-term loop, and that can be right. To fit the session loop to the time players have, or to check real-time timers, see [sessions and timers](sessions-and-timers.md).
+1. **List loops by timescale.** Moment-to-moment (seconds), session (minutes), long-term (days or the whole game). Do not force three tiers: a puzzle game may have no long-term loop, and that can be right. To fit the session loop to the time players have, or to check real-time timers, see [sessions and timers](sessions-and-timers.md). For games built on days (farming, village or island life, a real-time clock), see [farming and daily-life sims](daily-life-sims.md).
 2. **Write each loop as a cycle:** goal → action → system response → feedback → reward or progress → new goal. Name the resource, information, or state that carries each step into the next. A step with nothing carried is a break.
 3. **Connect the tiers.** For each loop, what does it consume from and produce for the loop above or below? A moment loop that never changes session goals is a disconnected toy; that can be valid (pure play), but say so.
 4. **List arcs** (story beats, one-off reveals, unlocks that happen once). Mark where arcs refresh a loop by changing its context, and where an arc stands alone. Arcs are consumed; loops are repeated. Content plans that rely on arcs need a content budget.
