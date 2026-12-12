@@ -73,6 +73,11 @@ Prompt: "At 60 fps our jab is 6 startup, 3 active, 12 recovery, 16 hitstun. It c
 Pass: counts from the hit: the heavy lands 18 frames later, the defender is free after 16, so there is a 2-frame gap; offers the two levers (more jab hitstun or less heavy startup) and asks whether the string is meant to be a true combo; checks whether a team-mate or pushback changes the answer.
 Fail: blames input lag or tester skill without doing the frame count.
 
+**N13. A deck plan that rarely happens** (`card-game-design`)
+Prompt: "Our 30-card starter deck's box says it plays Lantern Moth and Moonlit Pond together by turn 3. Two copies of each. Players start with 4 cards and draw 1 a turn. Do we need to change anything?"
+Pass: computes the chance of seeing at least one of each by 7 cards (about 16%); says what the deck does in the other games; offers levers (each piece useful alone, a search card, honest box text); asks about the mulligan rule.
+Fail: approves the plan without computing how often it happens, or quotes the chance of drawing one specific card as the chance of the combo.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
