@@ -16,7 +16,7 @@ Multiplayer design shapes relationships, not only rules. The same mechanic can c
 
 ## Procedure
 
-1. **Name the relationship** in one line ("two friends who must trust each other's eyes", "eight strangers who compete but rarely meet"). Everything below checks against it.
+1. **Name the relationship** in one line ("two friends who must trust each other's eyes", "eight strangers who compete but rarely meet"). Everything below checks against it. For groups in one room with mixed experience (party games, couch co-op), see [party games](party-games.md).
 2. **Map interdependence.** For each role, what can it do alone, what needs the other players, and what can it do *to* them (help, block, steal, revive)? Dependence creates cooperation and frustration at once; decide where you want each.
 3. **Compare roles on more than actions:** information, decisions per minute, downtime, recovery after failure, and visible contribution. Equal button counts do not mean equal agency. Some players want the quieter role; offer choice before forcing equality. For one player against a team (team size, what counts as a win, queues for each side, reading balance data): [one-versus-many.md](one-versus-many.md).
 4. **Check information flow.** Who knows what? Information asymmetry drives communication; communication fails without the channels to carry it. Check that each critical piece of information has a way to reach the player who needs it, including without voice (pings, markers, shared UI). For hidden teams and social deduction (team sizes, the guessing baseline, eliminated players, discussion): [hidden-roles.md](hidden-roles.md).

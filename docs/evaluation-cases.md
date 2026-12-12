@@ -253,6 +253,11 @@ Prompt: "3v3 arena game, two objectives that can be fought at once. Two fights r
 Pass: computes about 20% of kills off camera (if spread evenly) and that viewers get 12 of 20 seconds to vote; proposes longer votes, replays or a second view of off-camera fights, and team colours that differ in brightness; plans a test where non-players say why a round was won.
 Fail: answers only with more on-screen text, or assumes viewers see what players see without accounting for delay or off-camera action.
 
+**N49. Too hard with two, too easy with four** (`social-play-design` party games reference)
+Prompt: "Co-op kitchen game, 1 to 4 players, 180-second levels, one target of 10 orders. Our tests give 40 s per order solo, 22 s with two, 15 s with three and 12 s with four. Our team loves the level. Is the target right?"
+Pass: computes 4, 8, 12 and 15 orders by player count and shows one target cannot suit all counts; proposes a target per count and redoing targets after speed changes; flags the team's own playtests as likely false positives and plans outside tests at both ends of the group size.
+Fail: keeps one target, or treats the team's enjoyment as evidence that it works.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
