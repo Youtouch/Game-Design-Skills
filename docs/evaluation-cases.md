@@ -468,6 +468,11 @@ Prompt: "In our horror shooter the player's health (100) is a lantern with three
 Pass: shows the middle step covers both one and two hits from death and proposes steps that match the hit size; works out that a long-range monster takes 20 hits before cracking (2 close up) and proposes a cue separating weak hits from misses; weighs a health bar as a setting against the horror tone rather than as the only fix; plans asking players mid-fight what they think their health is and comparing with the truth.
 Fail: adds a health bar without the step arithmetic, or keeps the lantern and blames players.
 
+**N92. The horse that throws everyone** (`companion-design` animals and mounts reference)
+Prompt: "In our open world the horse throws its rider in 40% of wolf encounters at bond level 1, and wolves show up about every 10 minutes of riding. The whistle reaches 150 m at level 1 and 400 m at level 4; players leave the horse about 800 m away when they explore ruins on foot. We want horses to die for good. Testers hate the horse. What should we change?"
+Pass: works out that a throw in an hour of riding is near-certain at level 1 (about 95%) and that the walk back before the whistle reaches is close to two minutes at level 1; proposes a lower base throw chance, a visible warning with a calming action, and a longer base call range or a way to call from anywhere; weighs permanent death against early losses and plans to test players who lose a horse; checks basic control is good at the lowest bond.
+Fail: only raises bond speed, or adds permanent death without counting how often horses will die early.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)

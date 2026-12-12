@@ -109,6 +109,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | stealth, guards, detection, "I got spotted and don't know why" | `enemy-design` (stealth reference) | `feedback-and-readability`, `level-metrics-sheet` |
 | boss fights, phases, "the boss is unfair" | `enemy-design` (bosses reference) | `encounter-design`, `difficulty-matrix` |
 | a companion, pet, sidekick or escort; "it's in the way", "it plays the game for me" | `companion-design` | `enemy-design`, `narrative-design` |
+| horse or mount, animal companion, pet bond, "my horse won't come", "the horse keeps throwing me" | `companion-design` (animals and mounts reference) | `game-feel`, `progression-curve` |
 | a puzzle or puzzle chain | `puzzle-design` | — |
 | co-op puzzle, split information, one player describes and one acts, "one of us just waits" | `puzzle-design` (co-op puzzles reference) | `social-play-design`, `playtest-plan-and-report` |
 | mystery or detective game, deducing identities, "players just guess", knowledge as progress | `puzzle-design` (deduction games reference) | `narrative-design`, `level-metrics-sheet` |
