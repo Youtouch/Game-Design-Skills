@@ -508,6 +508,11 @@ Prompt: "In a typical 60-second fight in our shooter, players fire 40 rifle shot
 Pass: works out about 4.2 s of event effects a minute (7%) with rain filling the rest; shows the ready pulse is weaker than a hit and needs its own pattern, rain dropped while it plays, and screen and sound cues kept; warns that a charged shot fired every 3 s would play 20 times a minute and stop standing out; counts up to 1,200 heavy pulls in 30 minutes and moves heavy resistance to slow weapons; adds an off switch, a strength slider and separate controls per kind of effect; plans an eyes-off recognition test and a comfort question.
 Fail: only turns every effect down, or treats haptics as the only cue for alternate fire.
 
+**N100. The level runs out of ideas** (`level-brief` one-idea courses reference)
+Prompt: "Our 2D platformer course is built on platforms that appear and vanish with the music: 120 beats a minute, each platform solid for 2 beats and gone for 2. The player runs at 6 m/s. The intro uses 4 m platforms, the develop section 6 m platforms, then a twist and a finale. Planned times are 30, 75, 60 and 45 seconds, and sessions are about 5 minutes. Testers fail a lot in the middle and say the course drags. What do we change?"
+Pass: works out that a 4 m platform leaves about 0.33 s to step on, while a 6 m platform takes the full 1.0 s solid time to cross and leaves no window, so the develop section must change; adds the beats to 3.5 minutes and about 4.5 with expected failures, and adds a checkpoint before the twist; picks a twist that keeps visible platforms solid and the music setting the timing; separates optional mastery goals from finishing and plans per-beat timing and failure counts.
+Fail: only shortens the course, or adds more ideas to it without checking the develop section's timing.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)

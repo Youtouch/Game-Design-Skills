@@ -93,6 +93,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | roguelike or roguelite runs, permanent unlocks, "too grindy between runs" | `progression-curve` (run-based reference) | `procedural-generation`, `difficulty-matrix` |
 | a new level, blockout readiness | `level-brief` | `level-beat-chart`, `level-metrics-sheet` |
 | match-3 or tile puzzle levels, move limits, blockers, pass rates, "players quit at level 44" | `level-brief` (match-3 levels reference) | `telemetry-plan`, `monetization-review` |
+| one gimmick per level, kishōtenketsu, introduce-develop-twist-conclude, platformer course ideas, "the level runs out of ideas" | `level-brief` (one-idea courses reference) | `mechanic-introduction-plan`, `level-metrics-sheet` |
 | speedrun or time-trial mode, target times, medals, shortcuts, skips, score attack, "the gold times feel impossible" | `level-brief` (speed and score reference) | `difficulty-matrix`, `ranking-and-matchmaking` |
 | pacing of a level | `level-beat-chart` | — |
 | open world, map density, "empty world", too many map icons | `level-beat-chart` (open worlds reference) | `level-metrics-sheet`, `quest-design` |
