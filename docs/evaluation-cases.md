@@ -358,6 +358,11 @@ Prompt: "Our four-player co-op shooter has a ping button and an 8-slot wheel. En
 Pass: lists the messages the team needs before adding slots; makes contextual pings carry game-specific messages; switches enemy pings to the last known position when sight breaks; tests upward aiming; removes the blame use of the question mark while keeping an honest "where are you"; adds replies; tests with voice off and logs repeats, mutes and reports.
 Fail: only adds wheel options, or bans the question mark without checking what honest use it served.
 
+**N70. Back to town again** (`economy-model` inventory reference)
+Prompt: "Our action RPG has 40-minute dungeon runs and a 24-slot bag; keys and potions take 8 slots. Enemies drop 3 items a minute, mostly junk to sell. Players say they keep running back to town. Should we double the bag?"
+Pass: computes fill time and the share of the run spent on trips; separates loot kept for value from tools and keys; turns junk into currency or moves keys out before adding slots; places the remaining full-bag choice away from danger or makes the limit soft; checks the technical cost before growing a stash; plans to log full-bag events and trips.
+Fail: doubles the bag without counting, which only moves the full-bag moment later.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)

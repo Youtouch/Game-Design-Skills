@@ -63,6 +63,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | colony or city builder, production chains, haulers, "my colonists are always idle or starving" | `economy-model` (colony builders reference) | `systems-interaction-map`, `encounter-design` |
 | management or tycoon sim, hospital, theme park, zoo or museum, customers, prices, "guests leave unhappy" | `economy-model` (management sims reference) | `mechanic-introduction-plan`, `telemetry-plan` |
 | factory or automation game, machine ratios, belts, byproducts, "my production keeps stopping" | `economy-model` (factory games reference) | `systems-interaction-map`, `mechanic-introduction-plan` |
+| inventory, bag space, carry weight, grid inventory, stash, "my bag is always full" | `economy-model` (inventory reference) | `loot-table-design`, `ui-and-hud` |
 | player trading, auction house, market, "nobody farms, they just buy" | `economy-model` (player trading reference) | `loot-table-design`, `telemetry-plan` |
 | shop, premium currency, loot boxes, live-ops offers | `monetization-review` | `economy-model` |
 | update or season calendar, events, reward tracks, "events feel like a chore" | `live-content-plan` | `economy-model`, `monetization-review` |
