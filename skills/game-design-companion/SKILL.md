@@ -31,6 +31,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | sound, music, cluttered mix, "play by sound" | `audio-design` | `feedback-and-readability` |
 | systemic interactions, unintended combos | `systems-interaction-map` | `balance-table-check` |
 | stat tables, dominant options | `balance-table-check` | — |
+| a card game, deck-builder or set; "my deck never works", "games are decided by the draw" | `card-game-design` | `balance-table-check`, `loot-table-design` |
 | a hero, class or loadout kit; "this character is unfair, useless or samey" | `ability-kit-design` | `balance-table-check`, `enemy-design` |
 | currencies, sinks, grind | `economy-model` | `loot-table-design` |
 | shop, premium currency, loot boxes, live-ops offers | `monetization-review` | `economy-model` |
