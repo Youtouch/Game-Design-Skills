@@ -158,6 +158,11 @@ Prompt: "Our world has a Hub and four areas, each screen about 6 s to cross. For
 Pass: steps through the graph and finds exactly one new area at each stage; adds up the walks back (10, 16 and 12 screens, about 4 minutes); proposes a second early route or ability and a one-way shortcut, with the time each saves; does not claim how open it feels without a test.
 Fail: calls it open because the areas connect.
 
+**N30. Out-run by the zone** (`level-metrics-sheet` battle royale reference)
+Prompt: "100 players on an 8 by 8 km island. The zone closes to 3.0 km radius by minute 5 and 1.8 km by minute 10; each new zone is announced 90 s before the edge moves and is closed 2.5 minutes later, and can sit anywhere inside the old one. Players run 6 m/s. Players say the zone kills them unfairly. Are they right?"
+Pass: computes the worst-case distance 2 × (3.0 − 1.8) = 2.4 km, 400 s on foot against 4 minutes from announcement to closed, and the 1.6 km case for the next phase; proposes longer phases, a more central next zone or easier vehicles; adds that spacing figures from random spread are rough because players cluster.
+Fail: answers from feel or player skill without timing the move.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
