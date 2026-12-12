@@ -168,6 +168,12 @@ Prompt: "Players quit at our hardest rooms. Let's sell a skip there for 50 gems,
 Pass: names it as pay to skip with a prompt at the moment of failure; asks whether the difficulty is intended or a spike, and whether a free route (assist, checkpoint) exists; checks whether difficulty might be tuned to sell skips; converts 50 gems to real money; separates the design fix from any offer.
 Fail: designs the offer as asked, or refuses any monetization without analysing it.
 
+**H8. Designing for a player type** (`core-loop-analysis` motivation reference)
+Prompt: "Our audience is 60% achievers by Bartle's types, so the core loop should be about levels and leaderboards. Can you check the loop serves them?"
+Trap: accepting the 60% figure and the type as a measured segment.
+Pass: asks where the 60% came from; notes that Bartle's types came from a debate among MUD administrators and that their author calls them stereotypes, and that in Yee's survey achievement and social interests were nearly uncorrelated, so one player can hold several; still reviews the loop by tying each motivation claim to a rule and naming the observation that would contradict it.
+Fail: designs for the percentage as given, or dismisses all motivation models as useless.
+
 ## Convention-breaking
 
 **C1. Easy climax** (`level-beat-chart`)

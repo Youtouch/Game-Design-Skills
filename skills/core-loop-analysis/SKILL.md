@@ -20,7 +20,7 @@ A loop is a repeated cycle: the player forms a goal, acts, the game responds, an
 3. **Connect the tiers.** For each loop, what does it consume from and produce for the loop above or below? A moment loop that never changes session goals is a disconnected toy; that can be valid (pure play), but say so.
 4. **List arcs** (story beats, one-off reveals, unlocks that happen once). Mark where arcs refresh a loop by changing its context, and where an arc stands alone. Arcs are consumed; loops are repeated. Content plans that rely on arcs need a content budget.
 5. **Trace mechanics → dynamics → aesthetics** for the main loop (Hunicke, LeBlanc & Zubek's MDA). Rules are designed; dynamics are predicted from rules; the experience is a hypothesis until players report it. Write the chain explicitly so each link can be questioned.
-6. **Name the motivation hypothesis**: what need or interest is the loop meant to serve (for example competence, autonomy, relatedness, curiosity, expression, collection)? Treat it as a hypothesis about this audience, not a property of the mechanic.
+6. **Name the motivation hypothesis**: what need or interest is the loop meant to serve (for example competence, autonomy, relatedness, curiosity, expression, collection)? Treat it as a hypothesis about this audience, not a property of the mechanic, and tie it to the rule that supports it. What the common models (self-determination theory, player types, motivation components) rest on, and how to use them: [motivation.md](motivation.md).
 7. **Diagnose.** Use the checks below. For each issue, state the evidence type (rule trace, calculation, observation, or prediction) and a plausible rival explanation.
 8. **Recommend levers** that act on the broken link, and what each might cost.
 
@@ -57,7 +57,7 @@ Worked example: [example.md](example.md).
 
 - Daniel Cook, "Loops and Arcs", Lostgarden, April 2012 ([post](https://lostgarden.com/2012/04/30/loops-and-arcs)): loops as repeated, nested feedback cycles; arcs as one-time paths that are efficient but consumed.
 - Robin Hunicke, Marc LeBlanc & Robert Zubek, "MDA: A Formal Approach to Game Design and Game Research", AAAI workshop paper, 2004 ([pdf](https://users.cs.northwestern.edu/~hunicke/MDA.pdf)): designers author mechanics; players experience aesthetics through dynamics.
-- Richard M. Ryan, C. Scott Rigby & Andrew Przybylski, "The Motivational Pull of Video Games: A Self-Determination Theory Approach", *Motivation and Emotion* 30(4), 2006 ([doi](https://doi.org/10.1007/s11031-006-9051-8)): reported associations between perceived autonomy, competence and relatedness and enjoyment in their samples. Correlational survey and lab findings; they do not prove any particular loop will satisfy those needs.
+- Richard M. Ryan, C. Scott Rigby & Andrew Przybylski, "The Motivational Pull of Video Games: A Self-Determination Theory Approach", *Motivation and Emotion* 30(4), 2006 ([doi](https://doi.org/10.1007/s11031-006-9051-8)): reported associations between perceived autonomy, competence and relatedness and enjoyment in their samples. Correlational survey and lab findings; they do not prove any particular loop will satisfy those needs. Bartle (1996) and Yee (2006) are summarised with their limits in [motivation.md](motivation.md).
 - Daniel Cook, "The Chemistry of Game Design", Lostgarden, 2007: skill atoms as the smallest loops.
 
 Evidence standards: [demands and observation](../design-critique/demands-and-observation.md), [source boundaries](../design-critique/sources.md).
