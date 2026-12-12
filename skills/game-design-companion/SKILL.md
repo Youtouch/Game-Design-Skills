@@ -36,6 +36,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | difficulty ramps, bands, spikes | `difficulty-matrix` | `level-beat-chart` |
 | checkpoints, lives, respawn, "dying is tedious", whether to have a fail state | `difficulty-matrix` (failure-cost reference) | `level-beat-chart`, `narrative-design` |
 | tutorials, onboarding, teaching order | `mechanic-introduction-plan` | `feedback-and-readability` |
+| educational, serious or training game; quizzes between rounds; "they love it but test scores don't move" | `educational-game-design` | `mechanic-introduction-plan`, `playtest-plan-and-report` |
 | players misreading or missing something | `feedback-and-readability` | `accessibility-review` |
 | hit chances, success odds, "the RNG is rigged" | `feedback-and-readability` (displayed-odds reference) | `loot-table-design` |
 | HUD, menus, settings screens, navigation | `ui-and-hud` | `accessibility-review` |
