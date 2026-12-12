@@ -55,6 +55,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | player trading, auction house, market, "nobody farms, they just buy" | `economy-model` (player trading reference) | `loot-table-design`, `telemetry-plan` |
 | shop, premium currency, loot boxes, live-ops offers | `monetization-review` | `economy-model` |
 | update or season calendar, events, reward tracks, "events feel like a chore" | `live-content-plan` | `economy-model`, `monetization-review` |
+| level editor, player-made levels, sharing, ratings, curation, "nobody plays new levels" | `live-content-plan` (player-made content reference) | `telemetry-plan`, `level-brief` |
 | drop rates, gacha, pity, collections | `loot-table-design` | `economy-model` |
 | XP and power curves, time-to-level | `progression-curve` | — |
 | idle or incremental game, generators, prestige resets, "the wall" | `progression-curve` (incremental reference) | `economy-model`, `telemetry-plan` |
