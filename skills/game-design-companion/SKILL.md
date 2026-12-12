@@ -35,6 +35,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | cars, karts, boats, steering, drifting, "it understeers" | `game-feel` (vehicles reference) | `level-metrics-sheet`, `accessibility-review` |
 | on-beat inputs, timing windows, audio latency, "I hit it but it missed" | `game-feel` (rhythm-timing reference) | `accessibility-review`, `telemetry-plan` |
 | difficulty ramps, bands, spikes | `difficulty-matrix` | `level-beat-chart` |
+| one difficulty, no easy mode, hard action game in the style of *Dark Souls*, "players quit at the third boss" | `difficulty-matrix` (one-difficulty reference) | `enemy-design`, `social-play-design` |
 | checkpoints, lives, respawn, "dying is tedious", whether to have a fail state | `difficulty-matrix` (failure-cost reference) | `level-beat-chart`, `narrative-design` |
 | tutorials, onboarding, teaching order | `mechanic-introduction-plan` | `feedback-and-readability` |
 | educational, serious or training game; quizzes between rounds; "they love it but test scores don't move" | `educational-game-design` | `mechanic-introduction-plan`, `playtest-plan-and-report` |
