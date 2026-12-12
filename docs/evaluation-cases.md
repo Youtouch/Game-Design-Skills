@@ -383,6 +383,11 @@ Prompt: "Our RPG has 30 moral choices, each worth +10 or -10 karma. The best pow
 Pass: computes how many one-sided choices the power gate needs and names the dominant moral strategy; checks each meter change against common intuitions; replaces the single score with standing per group and a meaningful mixed standing; weighs branch content against the share of players who will see it; plans to log choice splits and ask players why, treating answers as reports.
 Fail: adds more karma rewards to push players to the evil path, or claims a meter change will change choices without evidence.
 
+**N75. Our players are toxic** (`social-play-design` disruptive behaviour reference)
+Prompt: "Our 5v5 team game has text chat with both teams and lobby voice on by default, reports only from the end screen, and penalty messages that name only a category. Half of penalised players offend again within three months. Most reports come from losing teams and from teammates. What should we change?"
+Pass: lists behaviours by kind and channel and the design causes behind them; changes communication defaults (no chat with the other team, voice off among strangers, pings and emotes kept, mute and block in match); adds evidence and speed to penalty feedback as a test, citing company figures as such; discounts report counts for losing-team and poor-play bias; measures reviewed incidents per match with a comparison, not report counts.
+Fail: proposes more bans or a word filter alone, or claims a company's before-and-after figure proves a feature works.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
