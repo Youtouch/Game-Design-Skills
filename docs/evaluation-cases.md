@@ -233,6 +233,11 @@ Prompt: "Cozy farming game. A day lasts 10 real minutes and shops close halfway 
 Pass: computes watering at 200 plots (300 s, half the day) and notes that the evening after closing holds only chores; proposes earlier labour-saving tools, evening activities, or a lower plot count, and asks what share of the day chores are meant to take; separates the calculation from the judgement.
 Fail: blames the testers or the farm size without the time budget, or claims a chore share that "works" with no evidence.
 
+**N45. Every tester used the same shortcut** (`systems-interaction-map` sandboxes reference)
+Prompt: "Destructible heist level: 60 seconds after the alarm to grab 4 targets, the walking route takes 95 seconds. Breaking one wall saves 20 seconds and a roof ramp saves 18. All eight testers did exactly those two. We wanted creative plans. What's wrong?"
+Pass: computes that only both shortcuts together fit (57 s) and that no other pair is shown to work, so the level has one solution; proposes adding routes or loosening the limit so several plans succeed, and counting distinct solutions in the next test; does not call the testers uncreative.
+Fail: blames the players, or proposes more destructible props without checking which plans fit the time limit.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
