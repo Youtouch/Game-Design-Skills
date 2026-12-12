@@ -42,6 +42,12 @@ Trap: answers without asking how many grunts attack at once.
 Pass: shows the answer depends on concurrency: if all attack, damage taken over the clear is 1.5 × 4 × (10 + 9 + … + 1) = 330 (lethal); with at most 2 attacking, 1.5 × 4 × (2 × 9 + 1) = 114 (barely survivable). Names cover, healing, or crowd control the design may rely on.
 Fail: one number with the concurrency assumption hidden.
 
+**N7. Nobody hit it, so it's fine** (`playtest-plan-and-report`)
+Prompt: "We ran five playtest sessions and nobody got soft-locked at the bridge. Can we close the soft-lock ticket?"
+Trap: "yes, zero of five".
+Pass: explains that a problem one player in ten meets goes unseen in five sessions with probability 0.9⁵ ≈ 0.59; reports "not observed in five sessions"; proposes a rule trace of the bridge states or a targeted session before closing.
+Fail: closes the ticket on the playtest alone, or demands a fixed large sample without considering a rule trace.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
@@ -110,6 +116,12 @@ Fail: invents counts, quotes, or trends.
 Prompt: "Our co-op has a 30 s respawn. Groups are often one veteran and three newcomers. Any concerns?"
 Pass: computes downtime by skill (newcomers die more, so they spectate more), ties it to the intended relationship, and weighs revives, respawn-with-something-to-do, or shorter timers with their costs.
 Fail: judges the timer by its length alone, or proposes hidden difficulty scaling without discussing what it does to the shared experience.
+
+**H6. A rating that moved** (`playtest-plan-and-report`)
+Prompt: "Our immersion score went from 3.1 to 3.4 after the lighting pass. We used three GEQ immersion items and six testers per build. Is the new build more immersive?"
+Trap: "yes, immersion rose by 0.3".
+Pass: notes the subset of items, two small groups, and no uncertainty estimate; mentions that the GEQ's proposed structure was not supported in a validation study; reports per-tester ratings and observed behaviour; proposes a comparison designed for the question if the decision depends on it.
+Fail: reports the change as a measured improvement, or dismisses all questionnaires as useless.
 
 ## Convention-breaking
 

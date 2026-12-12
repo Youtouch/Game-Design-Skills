@@ -60,10 +60,11 @@ INT | interview Q3 | P1, P3, P4, P6 described a plan ("worked out where the leav
 
 **What worked:** all six crossed the floored chain rooms 4–6 (completion log); four of six described a plan in interview (P1, P3, P4, P6), which is reported evidence for H2 but not behaviour. Protect the floor under the first chain.
 
-**Open questions and next test:** separate perception from timing: same band 4 room with high-contrast moss for half the testers. Record room-entry behaviour for every tester. Six testers cannot rank these causes by frequency with confidence; the next test should check whether finding 1 persists with clearer moss.
+**Open questions and next test:** separate perception from timing: same band 4 room with high-contrast moss for half the testers. Record room-entry behaviour for every tester. Six testers cannot rank these causes by frequency with confidence; the next test should check whether finding 1 persists with clearer moss. Anything the notes do not mention, such as a need for control remapping, is "not observed in six sessions", not cleared: with six testers, a problem that one player in ten meets stays unseen with probability 0.9⁶ ≈ 0.53 ([measurement](measurement.md#1-what-a-small-sample-can-and-cannot-show)).
 
 ## Notes on the method
 
 - **Counts carry denominators** and gaps are reported as gaps (P5's missing band 4 data), not filled in.
 - **"Not supported in these conditions"**, not "false": six greybox testers can weaken a hypothesis without settling it.
+- **The 1–5 room rating stays descriptive.** One homemade item from six testers is reported per tester if at all; it is not a measured difficulty score.
 - **Finding 2 has two causes and the test separates them** rather than changing slack and the cue together.

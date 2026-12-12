@@ -9,6 +9,8 @@ Before interpreting a result, record:
 - Comparison: which aspects changed together, observation window, group differences, and assistance conditions.
 - Uncertainty: denominators, distributions or summaries available, intervals when justified, and null or adverse outcomes as well as favorable ones.
 
+For how many sessions can reveal a problem, iterating the build between sessions, and validated rating scales, see [measurement](measurement.md).
+
 Randomization can strengthen an inference about an assigned package within its sampled conditions. It does not isolate each feature inside that package or establish the cause of differences between self-selected game populations. Nonsignificance alone does not prove equivalence. Different rank distributions can coexist with equal medians.
 
 ## Controlled-study precedent
