@@ -77,6 +77,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | item affixes, rarity tiers, item power, legendary effects, "every drop is junk", "too much time in the inventory" | `loot-table-design` (itemization reference) | `economy-model`, `progression-curve` |
 | XP and power curves, time-to-level | `progression-curve` | — |
 | achievements, trophies, secret achievements, "nobody earns our achievements", "the trophy list is a grind" | `progression-curve` (achievements reference) | `core-loop-analysis`, `telemetry-plan` |
+| collectibles, collect-a-thons, hidden items across a map, "nobody bothers collecting", "players use a guide to find them" | `progression-curve` (collectibles reference) | `level-metrics-sheet`, `level-beat-chart`, `telemetry-plan` |
 | idle or incremental game, generators, prestige resets, "the wall" | `progression-curve` (incremental reference) | `economy-model`, `telemetry-plan` |
 | 4X or grand strategy late game, victory conditions, "the last hours are just clicking end turn" | `progression-curve` (strategy endgames reference) | `social-play-design`, `telemetry-plan` |
 | skill, talent or tech trees, builds, respec, "everyone takes the same build" | `progression-curve` (skill trees reference) | `ability-kit-design`, `telemetry-plan` |

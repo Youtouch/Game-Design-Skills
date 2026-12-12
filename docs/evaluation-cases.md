@@ -443,6 +443,11 @@ Prompt: "Our grapple reaches 35 m and swings like a pendulum; players enter swin
 Pass: computes swing speed from entry speed and drop for each district (about 21 m/s against 16 m/s) and where a low release lands; shows that 45 m spacing puts the next anchor out of reach until the player is back on the street; asks whether the market is meant to slow players, and either gives street moves or tightens anchor spacing; checks what a longer range would do to the tower district; plans to log release points and watch for early let-go.
 Fail: doubles the range without checking spacing, drop height or the other district, or claims the change will make players use swinging more without a test.
 
+**N87. Nobody collects the shards** (`progression-curve` collectibles reference)
+Prompt: "Our open world is 40 km² with 300 shards placed at random, each visible within 30 m. Every 10 shards add an inventory slot, up to 20 slots, and each shard takes about 2.5 minutes to reach. Testers ignore them. Should we add 200 more so players trip over them?"
+Pass: computes total time (about 12.5 h) and that the last 100 shards give nothing; estimates how rarely a player who is not searching notices one (about every 2 km) and proposes a longer-range cue or learnable placement instead of more shards; checks whether testers know what shards give; ties shards to the fiction; plans to log minutes between finds and ask about guide use.
+Fail: adds shards without checking reward ladder, discoverability or time cost, or claims more shards will make players collect without a test.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
