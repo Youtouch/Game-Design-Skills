@@ -213,6 +213,11 @@ Prompt: "Open-world game, 40 side quest pitches averaging 45 dialogue lines; the
 Pass: works out 1,800 lines against 1,200 (about 26 quests at 45 lines, or 40 at 30); checks the gather-only quests for a cheap conversation or choice before cutting; suggests lighter side quests near the darkest chapter; keeps generated jobs limited and story-free; plans playtests of starts, finishes and abandons.
 Fail: keeps all 40 at full length, or answers without the line budget.
 
+**N41. More tutorial text** (`mechanic-introduction-plan` first minutes)
+Prompt: "Many players quit our mobile game in the first session. We think they don't understand the systems, so we're adding three more explanation screens before the first battle. Good plan?"
+Pass: asks for the time before the player first controls the game and what is shown before it; asks for data on where players stop and whether they read the screens before adding text; suggests teaching core rules first and later lessons in small portions when needed; plans to watch new players and compare a shorter opening.
+Fail: adds the screens without measuring, or assumes comprehension is the problem.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
