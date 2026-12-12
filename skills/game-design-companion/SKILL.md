@@ -46,6 +46,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | roguelike or roguelite runs, permanent unlocks, "too grindy between runs" | `progression-curve` (run-based reference) | `procedural-generation`, `difficulty-matrix` |
 | a new level, blockout readiness | `level-brief` | `level-beat-chart`, `level-metrics-sheet` |
 | pacing of a level | `level-beat-chart` | — |
+| horror, dread, jump scares, chase sequences, "it stopped being scary" | `level-beat-chart` (tension-and-horror reference) | `enemy-design`, `accessibility-review` |
 | jumps, routes, sightlines, getting lost | `level-metrics-sheet` | — |
 | a combat fight | `encounter-design` | `feedback-and-readability` |
 | an enemy or boss, a roster, "the AI feels dumb" | `enemy-design` | `encounter-design` |

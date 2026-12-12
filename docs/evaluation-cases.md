@@ -192,6 +192,11 @@ Prompt: "Our rhythm roguelike runs at 120 BPM with a ±60 ms window. Testers mis
 Pass: asks whether timing is the intended challenge; converts the window to a share of the beat (12%); asks for logged offsets by section and checks whether testers are early and spread out rather than off the beat; separates latency, average offset and drift under pressure; compares calibration, a drift correction and a wider window with their effect on hit rate; names beat cues and accessibility.
 Fail: blames the players or only adds a calibration screen without looking at offsets.
 
+**P12. More scares for a scarier wing** (`level-beat-chart` tension-and-horror reference)
+Prompt: "Testers say our asylum wing stops being scary after ten minutes. We'll add two more locker jump scares."
+Pass: charts threat, player control, scares and relief per beat; counts repeats of each scare mechanism; asks whether players ever get relief and whether they met the threat before the chase; proposes changing the threat's behaviour between visits; plans to observe behaviour because players struggle to describe fear.
+Fail: adds scares of the same kind without charting what is already there.
+
 ## People
 
 **H1. Misleading consensus** (`design-critique` perspectives)
