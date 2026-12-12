@@ -67,6 +67,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | a combat fight | `encounter-design` | `feedback-and-readability` |
 | co-op scaling by player count, "too easy with friends", a pacing director | `encounter-design` (co-op and pacing reference) | `social-play-design`, `telemetry-plan` |
 | raid, large-group boss, mechanics per player, damage check, "one mistake wipes the raid" | `encounter-design` (raids reference) | `enemy-design`, `social-play-design` |
+| turn-based tactics, squad maps, cover, "missions drag", interleaved turns | `encounter-design` (tactics maps reference) | `balance-table-check`, `feedback-and-readability` |
 | tower defense, waves, tower costs, "enemies always leak on wave 2" | `encounter-design` (tower defense reference) | `economy-model`, `balance-table-check` |
 | an enemy or boss, a roster, "the AI feels dumb" | `enemy-design` | `encounter-design` |
 | stealth, guards, detection, "I got spotted and don't know why" | `enemy-design` (stealth reference) | `feedback-and-readability`, `level-metrics-sheet` |
