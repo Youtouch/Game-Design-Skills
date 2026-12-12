@@ -21,7 +21,7 @@ Design-level economy modelling. No engine code: output is a flow diagram, a rate
 
 ## Procedure
 
-1. **Map nodes.** List every resource and tag each node: *source* (creates), *sink* (destroys), *converter* (A -> B), *trader* (player-to-player), *stock* (pool). Draw as a Machinations-style graph (text or Mermaid). For needs that drain over time (hunger, thirst, warmth), and the time budget they set for each trip: [survival-needs.md](survival-needs.md).
+1. **Map nodes.** List every resource and tag each node: *source* (creates), *sink* (destroys), *converter* (A -> B), *trader* (player-to-player), *stock* (pool). Draw as a Machinations-style graph (text or Mermaid). For needs that drain over time (hunger, thirst, warmth), and the time budget they set for each trip: [survival-needs.md](survival-needs.md). For trade between players (what can trade, friction, fees, and whether buying replaces finding): [player-trading.md](player-trading.md).
 2. **Rate table.** For each flow, write rate per minute of play for each archetype:
    `| flow | type | resource | rate/min (casual) | rate/min (core) | gate/condition |`
    Where simulated workers and carriers run the flows (colony and city builders), rates depend on staffing and walking distance: [colony-builders.md](colony-builders.md).

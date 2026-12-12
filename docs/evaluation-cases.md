@@ -168,6 +168,11 @@ Prompt: "Online social deduction for 10 players, 2 impostors. Each round the imp
 Pass: works out the guessing baseline (about 30% for the majority with 2 hidden, about 11% with 3), shows the majority needs to find a hidden player with roughly 40% of votes to reach about half, so a third impostor makes the problem worse; looks at what information raises the hit rate; flags that the first player removed can sit out most of a roughly 12-minute game and proposes something for them to do; plans to measure win rates by team in playtests.
 Fail: adds the third impostor or tunes by feel without a baseline.
 
+**N32. The auction house ate the hunt** (`economy-model` player trading reference)
+Prompt: "Online action RPG with an open gold auction house. Our best ring drops once in 2,000 kills; players kill about 600 an hour and earn 20,000 gold an hour; 4,000 play at peak and about 1 build in 10 uses the ring. Playtesters buy it within their first session and stop farming. Should we raise the auction fee from 5% to 15%?"
+Pass: works out self-found time (about 3.3 hours average, 2.3 median) against copies dropped across players (about 1,200 an hour, most unwanted by their finders), so the price falls and buying takes minutes; shows the fee removes a tiny share of gold created and does not restore the hunt; offers levers such as binding chase items, party or in-person trade, or accepting a gold hunt; proposes measuring the share of upgrades bought against found.
+Fail: raises the fee or cuts the drop rate without comparing finding against buying.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
