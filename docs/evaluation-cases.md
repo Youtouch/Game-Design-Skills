@@ -338,6 +338,11 @@ Prompt: "Players build trap vaults and raid each other's vaults while the owner 
 Pass: computes the expected share kept (0.86³ ≈ 64%) before choosing; weighs rewards from stars with nothing stolen, a cap on losses, or defense rewards; computes raids per vault for the median builder under rating-sorted lists; builds a loadout-against-vault matrix and treats one dominant loadout as its own problem; checks trap fairness and replays for builders.
 Fail: adds a shield without computing losses, or treats the complaints as only a loss problem.
 
+**N66. Two more bodies, 240 more fits** (`narrative-design` character creators reference)
+Prompt: "Our RPG creator has two body types tied to a male/female choice that also sets pronouns, 120 armour pieces, and sliders only. Players ask for more body types. Our artists estimate 1.5 days to fit one armour piece to one body. Should we add two body types?"
+Pass: computes 120 × 2 = 240 more fits, about 360 days, and looks for shared rigs or morphs before deciding; separates pronouns from body type and counts the lines that need each pronoun set; checks skin tones under the creator's and the game's lighting; treats presets against sliders as a trade-off to test; asks players about representation rather than inferring it.
+Fail: adds or refuses body types without counting the fits, or leaves pronouns tied to body type.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
