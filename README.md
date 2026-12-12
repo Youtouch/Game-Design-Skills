@@ -69,6 +69,7 @@ Not sure where to start? [game-design-companion](skills/game-design-companion/SK
 | Skill | Use it to |
 |---|---|
 | [design-critique](skills/design-critique/SKILL.md) | give a prioritized critique against the design's goals, with optional [perspective synthesis](skills/design-critique/perspectives.md) |
+| [ranking-and-matchmaking](skills/ranking-and-matchmaking/SKILL.md) | skill estimates and their uncertainty, first games, parties, match quality against waiting time, rating incentives, visible rank |
 | [social-play-design](skills/social-play-design/SKILL.md) | design co-op, competitive, and asymmetric play around the intended relationship between players |
 | [accessibility-review](skills/accessibility-review/SKILL.md) | separate intended challenge from incidental barriers and propose options ([flash thresholds, CVAA, APX](skills/accessibility-review/references.md)) |
 | [playtest-plan-and-report](skills/playtest-plan-and-report/SKILL.md) | plan a playtest and turn notes into a findings report ([sample size, RITE, rating scales](skills/playtest-plan-and-report/measurement.md)) |
@@ -110,6 +111,7 @@ graph LR
   loop --> social[social-play-design]
   kit[ability-kit-design] --> balance
   kit --> social
+  social --> rank[ranking-and-matchmaking]
   beats --> test[playtest-plan-and-report]
   test --> tele[telemetry-plan]
   test --> critique[design-critique]
