@@ -25,6 +25,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | controls, jumping, camera, "feels floaty" | `game-feel` | `level-metrics-sheet` |
 | third-person or 3D camera, "the camera fights me", motion sickness | `game-feel` (camera-3d reference) | `accessibility-review`, `level-metrics-sheet` |
 | melee attacks, combos, cancels, "unsafe" or "can't punish" | `game-feel` (combat-timing reference) | `enemy-design`, `ability-kit-design` |
+| on-beat inputs, timing windows, audio latency, "I hit it but it missed" | `game-feel` (rhythm-timing reference) | `accessibility-review`, `telemetry-plan` |
 | difficulty ramps, bands, spikes | `difficulty-matrix` | `level-beat-chart` |
 | tutorials, onboarding, teaching order | `mechanic-introduction-plan` | `feedback-and-readability` |
 | players misreading or missing something | `feedback-and-readability` | `accessibility-review` |
