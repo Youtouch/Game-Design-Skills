@@ -193,6 +193,11 @@ Prompt: "One Warden against four Runners. Our target is 60% of Runners caught. I
 Pass: works out that each match needs 20% Wardens, so per 1,000 players about 29% of Runners wait; proposes incentives or dual queueing; asks for results split by grouped against solo Runners and by region before a global change, showing how the player mix alone moves the average; plans to wait after changes and to weigh both sides' sentiment.
 Fail: buffs the Warden globally from one average, or ignores the queue ratio.
 
+**N37. Missions take forever** (`encounter-design` tactics maps reference)
+Prompt: "Squad tactics game, four units with two actions each, sides take turns. Testers take about 15 seconds per action and the enemy phase about 30 seconds. We want 20-minute missions, but the first map is 30 tiles from start to enemy and units move 6 tiles per action. Missions run long, so we plan to raise the time target to 30 minutes."
+Pass: works out about 150 seconds per turn and about 8 turns in 20 minutes, of which about 5 go to walking; suggests shortening the approach or starting nearer the fight instead of lengthening the mission; if the turn structure changes, rechecks reaction fire and area attacks; plans tests with people outside the team for reading enemy intentions.
+Fail: raises the time target without counting turns, or answers without the approach distance.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
