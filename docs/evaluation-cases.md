@@ -143,6 +143,11 @@ Prompt: "Path 30 tiles, grunts move 1 tile a second, spawn 0.5 s apart. Wave 1: 
 Pass: computes the 8.5 s window and 170-damage cap per Archer, shows 3 Archers cap at 510 against 600 so at least 2 grunts leak, carries the reduced income into wave 2 (570 or at most 760 against 840), states the cap ignores overkill and targeting, and proposes more starting money or lower health.
 Fail: judges fairness from tower and enemy stats without timing a wave.
 
+**N27. Half the village carries flour** (`economy-model` colony builders reference)
+Prompt: "60 villagers each eat a bread every 10 minutes. Farms make 4 wheat a minute (2 workers), mills turn wheat to flour 1:1 up to 10 a minute (1 worker), bakeries turn 2 flour into 1 bread up to 3 a minute (2 workers). Carriers hold 5 and walk 1.5 m/s; the mill is 200 m from the fields and 100 m from the bakeries. Why does the village keep running short of workers?"
+Pass: balances the chain (3 farms, 2 mills, 2 bakeries, 12 workers), adds carriers from round-trip times (about 11 for wheat and 6 for flour), shows 29 of 60 villagers on bread, shows moving the mill 40 m from the fields saves about 8 carriers, and states the hauling assumptions.
+Fail: balances building outputs only and misses hauling.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
