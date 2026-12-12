@@ -402,6 +402,11 @@ Prompt: "Our fractions game has a blacksmith rhythm game with a quiz question be
 Pass: notes the content is outside the winning action and moves it into the forge (bar lengths as fractions); removes the colour cue that lets players match without reading fractions; shifts the mix toward unlike denominators; plans scaffolding and several spaced sessions while naming the extra-time confound; plans a paper test before, after and delayed with a fair comparison group; treats enjoyment and in-game scores as not showing learning; cites the evidence with its limits.
 Fail: adds more quiz questions or rewards, or reports enjoyment as success, or claims a specific learning gain.
 
+**P15. The Archivist decides everything** (`puzzle-design` co-op puzzles reference)
+Prompt: "Two-player puzzle game: the Keeper sees a dial of symbols, the Archivist below has the rule book. In 4 of our 5 puzzles the Archivist reads a rule and tells the Keeper what to set. Two symbols are a spiral and a coiled rope, one rule says 'pull the second lever', the last lever needs a 0.2 s timed pull, and each puzzle has 90 seconds. Testers say the Keeper gets bored."
+Pass: lists who holds each deciding fact and rebalances so both trade; flags symbols and instructions that can be described alike or lack a reference point, and says players may not report them; removes the execution-timing test; estimates the talk time against the limit (about 70 s of 90, with one misdescription using the rest); keeps learned state on failure; proposes testing with a paper or walkie-talkie version and listening to the conversation.
+Fail: adds more puzzles for the Keeper to execute, or tightens the timer, without checking who holds the information.
+
 ## People
 
 **H1. Misleading consensus** (`design-critique` perspectives)
