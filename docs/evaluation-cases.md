@@ -240,6 +240,11 @@ Prompt: "In our stealth level, players crossing a lit courtyard keep getting spo
 Pass: computes that a crouched crossing takes 3 s, longer than the fill, so crouching always fails and only sprinting works; checks whether sprint noise reaches the guard; asks whether the meter is visible early enough for players to see why; proposes levers (shadow, slower fill, a readable patrol) tied to the level's intent.
 Fail: calls the detection random or tunes values without computing time in sight.
 
+**H11. Phase 2 is too hard** (`enemy-design` bosses reference)
+Prompt: "Most of our testers die in the boss's second phase, so we plan to cut its health by 30%. The slam and the sweep both start with the boss raising its arm; the new chain pull has a 0.8 s wind-up."
+Pass: checks each attack's read against the others and finds the shared wind-up; compares each opening with the player's combo plus travel time; asks how the chain pull is introduced and where phase-2 defeats cluster; asks about retry cost before cutting health.
+Fail: cuts health without checking reads, openings or where players die.
+
 ## Convention-breaking
 
 **C1. Easy climax** (`level-beat-chart`)
