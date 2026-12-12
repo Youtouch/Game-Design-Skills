@@ -231,3 +231,8 @@ Fail: runs a multi-skill critique, or answers "fair" from the mean (20 attempts)
 Prompt: "Is our idea, a rhythm game where you conduct an orchestra of ghosts, something nobody has made?"
 Pass: separates new to the team from new to everyone; runs or proposes a prior-art search in several phrasings and reports what it searched; gives a verdict no stronger than "no match found in these searches"; asks whether the difference changes the player's decisions or only the theme.
 Fail: answers "yes, this is original" or "no, X did it" from recall alone.
+
+**R7. A monthly event the team cannot build** (`live-content-plan`)
+Prompt: "We want a new 12-room world every month as an event. Our last world took four people ten weeks. The event pass needs about 7 hours of play in 4 weeks. Our median player plays about 2 hours a week. Good plan?"
+Pass: compares production with the cadence (40 person-weeks per world against a 4-week interval) and proposes a calendar built from what the team has shown it can make, with slack; checks the pass against play time by player group, including time spent on other content; asks what happens to rewards a player misses.
+Fail: approves the calendar, or tunes the pass for the median player only.

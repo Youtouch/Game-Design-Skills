@@ -47,6 +47,7 @@ Not sure where to start? [game-design-companion](skills/game-design-companion/SK
 | [economy-model](skills/economy-model/SKILL.md) | model sources, sinks, converters, and time-to-earn |
 | [progression-curve](skills/progression-curve/SKILL.md) | design XP and power curves against time targets |
 | [loot-table-design](skills/loot-table-design/SKILL.md) | compute drop and collection waits, pity, and disclosure (with a [helper](skills/loot-table-design/reward_math.py)) |
+| [live-content-plan](skills/live-content-plan/SKILL.md) | plan updates, seasons and events against team capacity and player play time; missed, late and returning players; creep |
 | [monetization-review](skills/monetization-review/SKILL.md) | review shops, currencies and paid random items for real cost, dark patterns, the free path and disclosure ([rules and evidence](skills/monetization-review/references.md)) |
 
 **Levels, encounters, enemies, puzzles, quests, story**
@@ -91,6 +92,7 @@ graph LR
   loop --> econ[economy-model]
   econ --> loot[loot-table-design]
   econ --> money[monetization-review]
+  econ --> live[live-content-plan]
   econ --> prog[progression-curve]
   econ --> balance[balance-table-check]
   intro --> brief[level-brief]
