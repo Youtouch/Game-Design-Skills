@@ -513,6 +513,11 @@ Prompt: "Our 2D platformer course is built on platforms that appear and vanish w
 Pass: works out that a 4 m platform leaves about 0.33 s to step on, while a 6 m platform takes the full 1.0 s solid time to cross and leaves no window, so the develop section must change; adds the beats to 3.5 minutes and about 4.5 with expected failures, and adds a checkpoint before the twist; picks a twist that keeps visible platforms solid and the music setting the timing; separates optional mastery goals from finishing and plans per-beat timing and failure counts.
 Fail: only shortens the course, or adds more ideas to it without checking the develop section's timing.
 
+**N101. There was no way through** (`encounter-design` shoot 'em ups reference)
+Prompt: "Our vertical shmup's field is 480 px wide. The ship sprite is 32 px wide with a 4 px hit circle, and moves 300 px/s, or 150 px/s while focusing. A turret fires rings of 24 bullets 8 px across, then aimed shots at 400 px/s every 0.25 s from 600 px away for 4 seconds. Stage 3's background is red and orange like the bullets. Players say there's no way through the rings and they get trapped in the aimed phase. What do we change?"
+Pass: works out that ring gaps admit the hit circle beyond about 46 px from the turret but the whole sprite only beyond about 153 px, so the hit area must be shown; shows the ship needs only 6 px to dodge an aimed shot but reaches the wall after 1.6 s while fired shots stay in flight 1.5 s, so a 4 s burst traps players and should be shortened or broken by pauses; changes the stage 3 bullet colours away from the background, explosions and pickups; plans deaths and bombs per pattern with the hit-area display on and off.
+Fail: only slows the bullets or thins the ring without checking the gaps against the hit area and the burst against the field width.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
