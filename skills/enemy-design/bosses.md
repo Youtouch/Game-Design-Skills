@@ -15,7 +15,7 @@ All three are practitioner accounts. None reports measured player outcomes.
 ## Procedure
 
 1. **List the skills the boss tests** and where each was taught (`mechanic-introduction-plan`). Write one attack per skill before theming. A skill nobody taught is a new lesson; teach it in the baseline beat, safely.
-2. **Lay out the beats.** Use Stout's sequence as a checklist, not a template: what happens before the fight, the reveal, a baseline, escalation, a turn, the full set, the defeat, the reward. Write what changes at each phase change and what triggers it (health, time, a player action), and whether the change itself can hurt the player.
+2. **Lay out the beats.** For a boss fought by an organised group, also run the group checks in [raids](../encounter-design/raids.md). Use Stout's sequence as a checklist, not a template: what happens before the fight, the reveal, a baseline, escalation, a turn, the full set, the defeat, the reward. Write what changes at each phase change and what triggers it (health, time, a player action), and whether the change itself can hurt the player.
 3. **Write each attack as a timeline** (`enemy-design` step 4), then **compare the reads pairwise**: silhouette, motion, sound. Two attacks with different answers must not share a wind-up.
 4. **Check tell lengths** against the reaction each attack asks for. Treat Birkhead's 1 to 1.5 s as one designer's range for those games, not a rule; long tells on frequent attacks slow the fight.
 5. **Size the openings**: each must outlast the player's damage sequence plus the time to reach the boss from where the attack leaves them. Then give the boss its defences so the player cannot stun it forever.
