@@ -283,6 +283,11 @@ Prompt: "Our time-trial room is a 180 m main route at 6 m/s with four 1.5 s seed
 Pass: computes a clean main-route run (36 s) and shows that 24 s needs the shortcut; defines tiers by route and mistakes instead of developer bests; gives the shortcut pickup a main-route use; moves the leaderboard behind the top tier; notes the never-falling multiplier asks for no decisions; considers moving the puzzle's reward before blocking the skip; marks times as provisional until tested with players.
 Fail: keeps the developer-based gold time, or blocks the skip without weighing it, or claims a reveal order is proven.
 
+**N55. One rifle for every range** (`balance-table-check` shooter weapons reference)
+Prompt: "Players have 150 health. SMG: 0.07 s between shots, 18/12/9 damage at 5/20/40 m. Rifle: 0.10 s, 25 at all ranges. Marksman: 0.60 s, 60. Shotgun: 0.90 s, 108/40/10. Nobody uses the marksman or shotgun. Should we buff their damage by 20%?"
+Pass: computes shots and time to kill per range (rifle 0.50 s everywhere, fastest at every range; marksman 1.20 s and shotgun fastest nowhere); shows a 20% buff alone does not give them a range (marksman 72 still needs 3 shots); proposes changes that give each weapon a range and recomputes; notes every-shot-hits times favour fast-firing weapons; asks what the overall time to kill should reward; plans provisional bounds for post-launch data.
+Fail: applies the buff without computing per-range times, or treats the table as a ranking without accuracy.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
