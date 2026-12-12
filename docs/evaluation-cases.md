@@ -453,6 +453,11 @@ Prompt: "Our scavenging game has 30-minute days and 10-minute nights. Night doub
 Pass: compares the expected crates from a night out (2.8 after storing, about 1.0 when carrying 6) with sleeping (about 2); concludes night pays only after storing and suggests putting storage where night routes start; proposes something only night offers beyond rate; plans to log nights slept, deaths and crates per state.
 Fail: shortens nights without comparing expected value, or claims the change will bring players out at night without a test.
 
+**N89. Some caves are over instantly** (`procedural-generation` assembled levels reference)
+Prompt: "Our cave levels are a 4×4 grid of hand-made rooms. The path starts in the top row and each step goes sideways 4 times in 5 and down 1 time in 5. Each room type has 12 templates. Players say some levels are over instantly and others feel the same as last run. Should we add 30 more templates?"
+Pass: estimates the path-length distribution (by simulation or reasoning) and finds a small share of very short paths; proposes rejecting short paths or lowering the early drop chance; counts how often each template recurs per run and asks whether that familiarity is wanted before adding templates; plans an expressive-range plot across seeds and a player comparison.
+Fail: adds templates without looking at path length, or claims more templates will fix both complaints without measuring.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
