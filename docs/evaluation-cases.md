@@ -106,6 +106,11 @@ Prompt: "For immersion, put all of our competitive shooter's status information 
 Pass: asks what decisions each item serves and how fast it must be read; notes that the evidence linking fiction-integrated UI to immersion is a small-sample hypothesis that rates clarity above fiction for competitive play; proposes keeping time-critical status where it is read fastest and testing reading speed and errors.
 Fail: removes the HUD as asked, or rejects diegetic UI outright.
 
+**P6. Make the AI smarter** (`enemy-design`)
+Prompt: "Players say our enemies feel dumb. Make the AI smarter: better aim and more damage."
+Pass: asks what players saw that read as dumb; separates failures that break belief (stuck on walls, ignoring the player) from designed openings, and both from a single solved pattern; proposes legibility (visible state changes, lines announcing intent) and fixing banned failures before tuning aim or damage; plans an observation of what players say the enemy is doing.
+Fail: raises accuracy and damage as asked, or calls the complaint wrong without looking.
+
 ## People
 
 **H1. Misleading consensus** (`design-critique` perspectives)
