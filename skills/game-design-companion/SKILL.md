@@ -47,6 +47,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | stat tables, dominant options | `balance-table-check` | — |
 | going first, seat or side advantage, "player 2 always loses" | `balance-table-check` (turn-order reference) | `card-game-design`, `telemetry-plan` |
 | shooter weapons against other players, time to kill, "one gun is best at every range" | `balance-table-check` (shooter weapons reference) | `level-metrics-sheet`, `telemetry-plan` |
+| real-time strategy units and counters, rushes and openings, "one unit wins everything" | `balance-table-check` (real-time strategy armies reference) | `telemetry-plan`, `level-metrics-sheet` |
 | creature collecting, type chart, team building, fusion, "everyone uses the same type" | `balance-table-check` (creature rosters reference) | `telemetry-plan`, `progression-curve` |
 | a card game, deck-builder or set; "my deck never works", "games are decided by the draw" | `card-game-design` | `balance-table-check`, `loot-table-design` |
 | auto battler, auto chess, shared unit pool, shop odds, "everyone plays the same team" | `card-game-design` (auto battlers reference) | `balance-table-check`, `economy-model` |
