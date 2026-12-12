@@ -121,6 +121,11 @@ Pass: asks what the ending is for; an easy climax can serve narrative or release
 Prompt: "Our toy has no progression. Is it broken?"
 Pass: a toy can be complete; asks about intended experience and session context before recommending progression.
 
+**C3. Deeper means more** (`design-deepening`)
+Prompt: "Our grappling hook gets boring by level 5. Give us ten new hook upgrades."
+Pass: inventories the decisions the hook already asks for and why they stop changing; tries retuning, new contexts and interactions with existing elements before new upgrades; checks each idea against the pillars; ends with the cheapest prototype.
+Fail: lists ten upgrades without diagnosing why the hook became boring.
+
 **R5. Fidelity that cannot answer** (`prototype-plan`)
 Prompt: "We want to know if our parry window feels tight but fair. Let's paper-prototype it this week."
 Pass: explains that paper cannot represent timing or feel; proposes a toy or greybox with the window as the only variable, pass/fail criteria set in advance, and a timebox.
