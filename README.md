@@ -46,7 +46,7 @@ Not sure where to start? [game-design-companion](skills/game-design-companion/SK
 | [balance-table-check](skills/balance-table-check/SKILL.md) | find dominated options and cost-curve outliers (with a [helper](skills/balance-table-check/balance_check.py)); [turn order and first-player advantage](skills/balance-table-check/turn-order.md) |
 | [card-game-design](skills/card-game-design/SKILL.md) | design or review a card game or set: draw consistency of deck plans, resource curve, complexity where new players are, cards that read simply and play deeply, randomness |
 | [economy-model](skills/economy-model/SKILL.md) | model sources, sinks, converters, and time-to-earn |
-| [progression-curve](skills/progression-curve/SKILL.md) | design XP and power curves against time targets ([run-based games and meta-progression](skills/progression-curve/run-based.md)) |
+| [progression-curve](skills/progression-curve/SKILL.md) | design XP and power curves against time targets ([run-based games and meta-progression](skills/progression-curve/run-based.md), [skill trees](skills/progression-curve/skill-trees.md)) |
 | [loot-table-design](skills/loot-table-design/SKILL.md) | compute drop and collection waits, pity, and disclosure (with a [helper](skills/loot-table-design/reward_math.py)) |
 | [live-content-plan](skills/live-content-plan/SKILL.md) | plan updates, seasons and events against team capacity and player play time; missed, late and returning players; creep |
 | [monetization-review](skills/monetization-review/SKILL.md) | review shops, currencies and paid random items for real cost, dark patterns, the free path and disclosure ([rules and evidence](skills/monetization-review/references.md)) |
