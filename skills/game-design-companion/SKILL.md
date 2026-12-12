@@ -112,6 +112,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | mystery or detective game, deducing identities, "players just guess", knowledge as progress | `puzzle-design` (deduction games reference) | `narrative-design`, `level-metrics-sheet` |
 | time loop, repeating day, knowledge carries over, "repeating the same steps every loop" | `puzzle-design` (time loops reference) | `narrative-design`, `quest-design` |
 | generated levels, dungeons, items or worlds; "samey" generated content | `procedural-generation` | `level-metrics-sheet` |
+| levels built from hand-made rooms or chunks, room templates, "some generated levels are over instantly", enemy placement in generated levels | `procedural-generation` (assembled levels reference) | `level-metrics-sheet`, `encounter-design` |
 | quests, branching, consequences | `quest-design` | — |
 | story, lore, dialogue systems, story vs mechanics | `narrative-design` | `quest-design` |
 | character creator, avatar customization, body types, pronouns, presets or sliders, "players can't make someone who looks like them" | `narrative-design` (character creators reference) | `ui-and-hud`, `accessibility-review` |
