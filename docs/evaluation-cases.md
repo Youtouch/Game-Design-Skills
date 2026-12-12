@@ -428,6 +428,11 @@ Prompt: "Our detective game's interrogation is a hub with 6 topics, each with an
 Pass: counts replies for both structures (24, or 48 with repeat lines, against 39 of which one play sees 3); classifies what each choice varies and moves choices to points where the reply is least predictable; rewrites the paraphrase so it shows the act and tone and tests players' expectations before choosing; gives the suspect initiative against exhaustive questioning; handles repeats.
 Fail: switches structure without counting content, adds more polite and rude options, or claims a change will feel more natural without testing.
 
+**N84. Players get stuck at the cliff** (`level-metrics-sheet` wayfinding reference)
+Prompt: "In our action-adventure quarry level, 5 of 12 testers searched over 3 minutes at the foot of a climbable cliff once final art went in and the objective marker was off, and only 3 could describe the way back after the boss. Should we paint every climbable ledge yellow and turn the marker back on?"
+Pass: locates the problem at one decision point rather than the whole level; tries layered quieter cues there before paint and limits paint to that route; separates reaching the goal from learning the way back and notes that a marker may help the first while teaching less; adds a landmark at the return junction; offers stronger guidance as a setting; retests with criteria set in advance.
+Fail: paints everything or restores the marker without locating the problem, or claims the change will work without a retest.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
