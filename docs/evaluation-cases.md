@@ -118,6 +118,11 @@ Prompt: "Merchants buy at 0.6× value and sell at 1.4×. Our Fine Sword is worth
 Pass: closes each loop with both prices (buy parts, craft, sell: pays 98, gets 72; buy, dismantle, sell: pays 168, gets 42), so neither pays; then finds the gather-and-craft gain of 30 per sword over selling raw and asks how fast it runs against other income before calling it a problem.
 Fail: calls 120 against 70 an exploit without the merchant spread, or misses that crafting is a faucet.
 
+**N22. Forty activities on four square kilometres** (`level-beat-chart` open worlds reference)
+Prompt: "Our 2 km by 2 km island has 40 activities, 10 per square kilometre, 36 of them on the coast. Players run at 6 m/s. That's dense enough, right?"
+Pass: works by region, not island-wide (about 20 s to the nearest activity on the coast against about a minute inland, if placement were random, and says the formula is rough); asks for the main routes and times the gaps along them; asks whether the inland quiet is intended; checks what is visible from the routes and what is marked on the map.
+Fail: answers from the island-wide average alone.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)

@@ -56,7 +56,7 @@ Not sure where to start? [game-design-companion](skills/game-design-companion/SK
 | Skill | Use it to |
 |---|---|
 | [level-brief](skills/level-brief/SKILL.md) | set a level's goals, mechanics, constraints, and success criteria |
-| [level-beat-chart](skills/level-beat-chart/SKILL.md) | chart pacing and demands for linear and nonlinear routes ([tension and horror](skills/level-beat-chart/tension-and-horror.md)) |
+| [level-beat-chart](skills/level-beat-chart/SKILL.md) | chart pacing and demands for linear and nonlinear routes ([tension and horror](skills/level-beat-chart/tension-and-horror.md), [open worlds](skills/level-beat-chart/open-worlds.md)) |
 | [level-metrics-sheet](skills/level-metrics-sheet/SKILL.md) | model routes, traversal, and sightlines; audit a layout ([spatial lessons](skills/level-metrics-sheet/spatial-reasoning.md), [multiplayer maps](skills/level-metrics-sheet/multiplayer-maps.md)) |
 | [encounter-design](skills/encounter-design/SKILL.md) | design combat encounters with roles, arenas, waves, and a pressure check ([co-op scaling and adaptive pacing](skills/encounter-design/coop-and-pacing.md)) |
 | [enemy-design](skills/enemy-design/SKILL.md) | specify enemies and rosters: senses, states, attack timelines and punish windows, designed mistakes, intent signals ([stealth](skills/enemy-design/stealth.md); [bosses](skills/enemy-design/bosses.md)) |

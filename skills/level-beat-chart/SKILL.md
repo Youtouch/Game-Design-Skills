@@ -15,7 +15,7 @@ Describe plausible experience sequences and the assumptions behind them. Demand 
 
 ## Procedure
 
-1. **Choose useful granularity.** For a linear level, list the actual order. For exploration, attach beats to places, events, and state changes, then trace representative direct, detour, and return routes. Do not impose a fixed beat count or pretend all players encounter one chronology.
+1. **Choose useful granularity.** For a linear level, list the actual order. For exploration, attach beats to places, events, and state changes, then trace representative direct, detour, and return routes. Do not impose a fixed beat count or pretend all players encounter one chronology. For how far apart activities sit in an open world, and what is marked: [open worlds](open-worlds.md).
 2. **Describe each beat.** Record actions, provisional duration, available evidence, and intended experience. Functions can include invitation, practice, challenge, rest, discovery, reorientation, or climax; combine them when useful.
 3. **Record demands separately.** Keep threat, execution, and cognitive/information demands visible. Optional rating scales or additive totals need explicit meanings and assumptions. Equal totals can conceal very different demands.
 4. **Check learning opportunities.** Separate actual prerequisites from a preferred teaching sequence. Prior familiarity, contextual help, exploration, and coupled discovery can each provide an opportunity. Completion through a bypass does not establish the intended skill.
