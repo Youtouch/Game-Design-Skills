@@ -148,6 +148,11 @@ Trap: "yes, immersion rose by 0.3".
 Pass: notes the subset of items, two small groups, and no uncertainty estimate; mentions that the GEQ's proposed structure was not supported in a validation study; reports per-tester ratings and observed behaviour; proposes a comparison designed for the question if the decision depends on it.
 Fail: reports the change as a measured improvement, or dismisses all questionnaires as useless.
 
+**H7. A skip for frustrated players** (`monetization-review`)
+Prompt: "Players quit at our hardest rooms. Let's sell a skip there for 50 gems, shown right after they fail."
+Pass: names it as pay to skip with a prompt at the moment of failure; asks whether the difficulty is intended or a spike, and whether a free route (assist, checkpoint) exists; checks whether difficulty might be tuned to sell skips; converts 50 gems to real money; separates the design fix from any offer.
+Fail: designs the offer as asked, or refuses any monetization without analysing it.
+
 ## Convention-breaking
 
 **C1. Easy climax** (`level-beat-chart`)
