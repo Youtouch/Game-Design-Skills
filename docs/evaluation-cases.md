@@ -183,6 +183,11 @@ Prompt: "5-a-side online football on a 50 m pitch, one athlete per player. Playe
 Pass: times a 40 m long ball (about 1.3 s) against a defender's 20 m recovery (about 2.9 s), so long balls beat the defence; shows a 12 m shot leaves the keeper about 0.1 s to choose; notes removing offside makes long balls stronger; proposes shorter full-power range or slower shots and a faster dive; plans tests with fans and newcomers.
 Fail: removes offside or tunes kick power by feel without timing ball against runners.
 
+**N35. Sick in the corridor** (`game-feel` VR comfort reference)
+Prompt: "VR exploration game, smooth movement by default, easing from standstill to a 5 m/s sprint over half a second. The main corridor is 120 m with a 90° turn every 10 seconds and a low pipe at 1.7 m. Testers new to VR feel sick. Should we add a vignette?"
+Pass: notes the sprint is well above suggested running speed (about 2.8 m/s) and times the corridor at that speed; removes eased starts and stops in favour of instant speed switches; counts snap turns for seated players and suggests gentler bends; flags the pipe for tall players; treats a vignette as one option among these, not the fix; plans sessions with VR newcomers and a way to stop at once.
+Fail: adds a vignette and stops, or answers without speeds, acceleration and turning.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
