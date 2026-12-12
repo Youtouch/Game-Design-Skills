@@ -23,7 +23,7 @@ How a lead changes over a match: whether being ahead makes it easier to get furt
    - make losses fade (refunds, delayed or temporary penalties, Sirlin's limited slippery slope);
    - give the trailing side a way back that is earned, such as a bounty claimed by beating the leader (Riot);
    - raise the opposition as the player grows, in single-player games (Adams; see `progression-curve`);
-   - end decided games sooner (conceding, a victory condition that can arrive early);
+   - end decided games sooner (conceding, a victory condition that can arrive early; for long strategy games against AI, see [strategy endgames](../progression-curve/strategy-endgames.md));
    - add chance, knowing it can hurt the trailing side as much as help (Adams).
 5. **Key catch-up on the score, not the last event.** A bonus for whoever lost the last round also helps a leader who lost one round. The example shows the effect.
 6. **Check the costs.** Leaders who feel punished; players who hold back from leading (Sirlin's Mario Kart point); outcomes that feel random; advantages players cannot see, so a comeback looks unfair (Riot). Say which you accept.

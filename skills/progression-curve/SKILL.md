@@ -32,7 +32,7 @@ Cumulative XP `X(L) = Σ x(i)` for i < L. A leading integral approximation for a
 4. **Level table.** Columns: `L | x(L) | X(L) | xp_rate | minutes for this level | cumulative hours | unlock`. When unlocks are bought with points in a skill, talent or tech tree (budget against cost, real choices, respec): [skill-trees.md](skill-trees.md).
 5. **Pacing checkpoints.** Choose intervals from session context and intended experience; there is no universal unlock cadence. Long stretches may support mastery, ritual, or exploration. Explain the suspected cost and what observation could distinguish it from a valuable quiet interval.
 6. **Power vs challenge.** Plot player power `P(L)` against enemy/content difficulty `D(L)`. A ratio `P/D` is meaningful only if the model makes those quantities comparable; it cannot establish flow, boredom, or frustration. Examine ability, information, strategy, and access alongside numeric power. Name deliberate spikes (boss gates) vs accidental ones.
-7. **Catch-up and outliers.** Check a player who skips side content (lower income) and a power gamer (high income). Report time-to-cap spread. For games played in runs that reset (what carries over, runs to first win by player): [run-based.md](run-based.md).
+7. **Catch-up and outliers.** Check a player who skips side content (lower income) and a power gamer (high income). Report time-to-cap spread. For games played in runs that reset (what carries over, runs to first win by player): [run-based.md](run-based.md). For long strategy games against AI (when the outcome is decided, the turns after it, victory conditions, late pressure on a leader): [strategy-endgames.md](strategy-endgames.md).
 
 A worked example lives in [example.md](example.md).
 
