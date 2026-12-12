@@ -43,6 +43,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | co-op, versus, roles, griefing | `social-play-design` | — |
 | barriers for disabled players, assist options | `accessibility-review` | — |
 | a playtest plan or notes to summarize | `playtest-plan-and-report` | — |
+| what to log, analytics, heatmaps, a dashboard number | `telemetry-plan` | `playtest-plan-and-report` |
 | "what do you think?", reviewing a design | `design-critique` | whichever skill its main finding points to |
 
 ## 3. Shared rules
