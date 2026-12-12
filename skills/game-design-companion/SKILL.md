@@ -50,6 +50,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | roguelike or roguelite runs, permanent unlocks, "too grindy between runs" | `progression-curve` (run-based reference) | `procedural-generation`, `difficulty-matrix` |
 | a new level, blockout readiness | `level-brief` | `level-beat-chart`, `level-metrics-sheet` |
 | pacing of a level | `level-beat-chart` | — |
+| open world, map density, "empty world", too many map icons | `level-beat-chart` (open worlds reference) | `level-metrics-sheet`, `quest-design` |
 | horror, dread, jump scares, chase sequences, "it stopped being scary" | `level-beat-chart` (tension-and-horror reference) | `enemy-design`, `accessibility-review` |
 | jumps, routes, sightlines, getting lost | `level-metrics-sheet` | — |
 | multiplayer map, spawns, lanes, choke points, high ground, "one side always wins" | `level-metrics-sheet` (multiplayer maps reference) | `social-play-design`, `telemetry-plan` |
