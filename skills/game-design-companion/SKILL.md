@@ -22,6 +22,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | what to prototype next, a prototype nobody can interpret | `prototype-plan` | `playtest-plan-and-report` |
 | writing or updating a doc or spec | `game-design-doc` | — |
 | breaking down a mechanic, tuning parameters | `mechanic-atomizer` | `difficulty-matrix` |
+| controls, jumping, camera, "feels floaty" | `game-feel` | `level-metrics-sheet` |
 | difficulty ramps, bands, spikes | `difficulty-matrix` | `level-beat-chart` |
 | tutorials, onboarding, teaching order | `mechanic-introduction-plan` | `feedback-and-readability` |
 | players misreading or missing something | `feedback-and-readability` | `accessibility-review` |
