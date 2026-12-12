@@ -308,6 +308,11 @@ Prompt: "Our party RPG dungeon has 8 wolf-pack battles (3 wolves, 120 HP each) a
 Pass: computes rounds to win (360 / 81, 5 rounds) and the MP budget (16 MP a battle, 2.5 battles of 8) and concludes players will save MP and attack plainly; changes what a weakness earns and the MP budget so it becomes a choice across the dungeon, and checks whether one character then dominates; computes the boss slam's chance of killing the healer over the fight (about 80%) and telegraphs or removes it; offers a field skip for battles the party outlevels, with the same rewards and only for low-level enemies.
 Fail: adds HP or more enemies to ordinary battles, or lowers the boss's damage without addressing the random target.
 
+**N60. The triangle with a missing side** (`balance-table-check` real-time strategy armies reference)
+Prompt: "Our strategy game has Spears (60 cost, 100 HP, 10 DPS, ×3 against Riders), Archers (60, 60 HP, 12 DPS, ×1.5 against Spears) and Riders (100, 160 HP, 16 DPS, ×2 against Archers). An early Spear rush lands at 2:40 and the first tower can finish at 3:05. Games where Riders are built are won 68% of the time. Testers say Spears are too strong and Riders are overpowered. What should change?"
+Pass: prices each counter at equal spend and finds the Archer edge close to even (about 1.1) while the others are hard (above 2); softens or strengthens counters by phase with the model's limits stated; lays out scout, attack and defense times and adds a starting defense or similar so the rush becomes a trade; splits the Rider win rate by who was ahead when Riders unlocked before calling them too strong; mentions readability and how players learn counters.
+Fail: nerfs Spears or Riders straight from tester comments or the 68%, or adds units without checking the matrix.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
