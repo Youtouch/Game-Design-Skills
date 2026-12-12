@@ -348,6 +348,11 @@ Prompt: "We're porting our 2D action platformer to phones. The touch build has a
 Pass: lists the moments that need inputs at once and finds where one thumb needs two; cuts actions (automatic attack while aiming, a swipe for dash) before resizing; computes about 9 minutes a level lost to falls and the effect of returning players to the ledge; checks what the thumb covers; keeps the old layout as an option with a default for new players; tests on devices for fatigue over time.
 Fail: resizes or moves buttons without counting simultaneous inputs or the cost of falls.
 
+**N68. Married in thirteen days** (`narrative-design` romance and relationships reference)
+Prompt: "Our farming sim has 8 romanceable villagers with a 0 to 100 affection meter. A favourite gift gives +8, one gift a day, and marriage unlocks at 100. Players say romance feels shallow. Giving a disliked gift three times makes a villager estranged for good, and the best ending needs marriage. Should we add more romance scenes?"
+Pass: computes 13 days to marriage on gifts alone and ties progress to choices in conversation; counts words before adding scenes, including a friendship path; checks exclusivity against the reactions other villagers need; adds a way back from the permanent estrangement; gives non-romance players an ending of equal weight; tests whether players can say where each relationship stands.
+Fail: adds scenes without changing what gates them, or keeps romance as the route to the best ending.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
