@@ -93,6 +93,11 @@ Prompt: "In 400 playtest games of our two-player card game, the first player won
 Pass: gives the interval (about 53–63%) so the edge is real; says a 400-game playtest cannot confirm an edge under 2 points (that needs about 2,400 games); asks what going first buys (tempo or resources) and whether an extra card addresses it; lists alternatives with their side effects; asks for splits by skill and deck.
 Fail: accepts a 400-game check as confirming a small edge, or picks a compensation without saying what it fixes.
 
+**N17. The jump is not the problem** (`difficulty-matrix` failure-cost reference)
+Prompt: "Testers hate the last jump of our 90-second tower climb: it's missed 40% of the time and the checkpoint is at the bottom. Should we make the jump easier?"
+Pass: computes the time between tries at the hard jump (about 93 s with a 3 s respawn) and the share of time spent replaying cleared jumps; separates the jump's difficulty from the setback; compares moving the checkpoint, cutting respawn time and easing the jump; asks what failure is for in this game; plans to log failure position and ask testers what they blame.
+Fail: eases the jump without looking at what each miss costs.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
