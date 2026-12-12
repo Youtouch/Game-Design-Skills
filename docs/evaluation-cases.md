@@ -438,6 +438,11 @@ Prompt: "In our party RPG, two archers apply poison (8 per second for 5 s, and 4
 Pass: shows that a weaker copy replacing a stronger one visibly lowers damage and proposes a merge rule that keeps total damage; compares expected poison damage over a 12 s fight with the plain arrow and finds direct damage wins mostly because of when poison lands; replaces boss immunity with a reduced, visible effect; adds reminder text where poison is gained; plans to measure uptime and pick rates in ordinary and boss fights.
 Fail: doubles the number without checking stacking, landing time or boss immunity, or claims the change will raise use without a test.
 
+**N86. Swinging dies in the market** (`game-feel` traversal reference)
+Prompt: "Our grapple reaches 35 m and swings like a pendulum; players enter swings at about 12 m/s and sprint at 9 m/s. In the tower district anchors are 40 m up and 25 m apart; in the market they are lamp posts 8 m up and 45 m apart. Testers say swinging is great in the towers and useless in the market. Should we double the grapple range?"
+Pass: computes swing speed from entry speed and drop for each district (about 21 m/s against 16 m/s) and where a low release lands; shows that 45 m spacing puts the next anchor out of reach until the player is back on the street; asks whether the market is meant to slow players, and either gives street moves or tightens anchor spacing; checks what a longer range would do to the tower district; plans to log release points and watch for early let-go.
+Fail: doubles the range without checking spacing, drop height or the other district, or claims the change will make players use swinging more without a test.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
