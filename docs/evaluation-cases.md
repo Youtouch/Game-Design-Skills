@@ -153,6 +153,11 @@ Prompt: "In our 4X the player's score grows about 4% a turn from turn 50 and the
 Pass: computes double the AI's score at about turn 98, conquest no earlier than turn 194, and about 1 hour before against about 4.2 hours after the double-score point; says double the score is not proven decisive and proposes logging it; offers an earlier victory condition, an offer to finish, or late pressure, each with its cost.
 Fail: blames the AI or proposes a catch-up rule without measuring the tail.
 
+**N29. One way forward in an open map** (`level-metrics-sheet` ability-gated worlds reference)
+Prompt: "Our world has a Hub and four areas, each screen about 6 s to cross. Forest is open; Dash is 10 screens in and opens Mines (gate in the Hub). Double Jump is 12 screens into Mines and opens Spire (gate 4 screens into Forest). Swim is 8 screens into Spire and opens Lake (gate in the Hub). It feels open to us. Does it play that way?"
+Pass: steps through the graph and finds exactly one new area at each stage; adds up the walks back (10, 16 and 12 screens, about 4 minutes); proposes a second early route or ability and a one-way shortcut, with the time each saves; does not claim how open it feels without a test.
+Fail: calls it open because the areas connect.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
