@@ -70,6 +70,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | level editor, player-made levels, sharing, ratings, curation, "nobody plays new levels" | `live-content-plan` (player-made content reference) | `telemetry-plan`, `level-brief` |
 | drop rates, gacha, pity, collections | `loot-table-design` | `economy-model` |
 | XP and power curves, time-to-level | `progression-curve` | — |
+| achievements, trophies, secret achievements, "nobody earns our achievements", "the trophy list is a grind" | `progression-curve` (achievements reference) | `core-loop-analysis`, `telemetry-plan` |
 | idle or incremental game, generators, prestige resets, "the wall" | `progression-curve` (incremental reference) | `economy-model`, `telemetry-plan` |
 | 4X or grand strategy late game, victory conditions, "the last hours are just clicking end turn" | `progression-curve` (strategy endgames reference) | `social-play-design`, `telemetry-plan` |
 | skill, talent or tech trees, builds, respec, "everyone takes the same build" | `progression-curve` (skill trees reference) | `ability-kit-design`, `telemetry-plan` |
