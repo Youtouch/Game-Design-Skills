@@ -44,7 +44,7 @@ Not sure where to start? [game-design-companion](skills/game-design-companion/SK
 | [progression-curve](skills/progression-curve/SKILL.md) | design XP and power curves against time targets |
 | [loot-table-design](skills/loot-table-design/SKILL.md) | compute drop and collection waits, pity, and disclosure (with a [helper](skills/loot-table-design/reward_math.py)) |
 
-**Levels, encounters, puzzles, quests**
+**Levels, encounters, puzzles, quests, story**
 
 | Skill | Use it to |
 |---|---|
@@ -54,6 +54,7 @@ Not sure where to start? [game-design-companion](skills/game-design-companion/SK
 | [encounter-design](skills/encounter-design/SKILL.md) | design combat encounters with roles, arenas, waves, and a pressure check |
 | [puzzle-design](skills/puzzle-design/SKILL.md) | prove solvability, find unintended solutions and soft-locks, write hint ladders |
 | [quest-design](skills/quest-design/SKILL.md) | structure quests and trace branch state for dead ends and lost content |
+| [narrative-design](skills/narrative-design/SKILL.md) | fit story to play: rules against fiction, delivery channels, choice structure and its content cost |
 
 **Review and evidence**
 
@@ -85,6 +86,8 @@ graph LR
   brief --> enc[encounter-design]
   brief --> puzzle[puzzle-design]
   brief --> quest[quest-design]
+  gdd --> story[narrative-design]
+  story --> quest
   atom --> systems[systems-interaction-map]
   feedback --> access[accessibility-review]
   loop --> social[social-play-design]

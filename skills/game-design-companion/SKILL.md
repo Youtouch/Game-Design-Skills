@@ -36,6 +36,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | a combat fight | `encounter-design` | `feedback-and-readability` |
 | a puzzle or puzzle chain | `puzzle-design` | — |
 | quests, branching, consequences | `quest-design` | — |
+| story, lore, dialogue systems, story vs mechanics | `narrative-design` | `quest-design` |
 | co-op, versus, roles, griefing | `social-play-design` | — |
 | barriers for disabled players, assist options | `accessibility-review` | — |
 | a playtest plan or notes to summarize | `playtest-plan-and-report` | — |
