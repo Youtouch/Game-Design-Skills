@@ -48,7 +48,7 @@ Worked example: [example.md](example.md).
 ## Sources (paraphrased, not quoted)
 
 - Steve Swink, "Game Feel: The Secret Ingredient", *Game Developer* (then Gamasutra), November 23, 2007 ([article](https://www.gamedeveloper.com/design/game-feel-the-secret-ingredient)): game feel as the sensation of controlling a digital agent; input, response, context, polish, metaphor and rules. His book *Game Feel* (2008) expands this; the book was not reviewed here.
-- Itay Keren, "Scroll Back: The Theory and Practice of Cameras in Side-Scrollers", *Game Developer*, May 11, 2015, adapted from his GDC 2015 talk ([article](https://www.gamedeveloper.com/design/scroll-back-the-theory-and-practice-of-cameras-in-side-scrollers)): attention, interaction and comfort; a catalogue of camera behaviours.
+- Itay Keren, "Scroll Back: The Theory and Practice of Cameras in Side-Scrollers", *Game Developer*, May 11, 2015, adapted from Keren's GDC 2015 talk ([article](https://www.gamedeveloper.com/design/scroll-back-the-theory-and-practice-of-cameras-in-side-scrollers)): attention, interaction and comfort; a catalogue of camera behaviours.
 - Maddy Thorson, "Celeste & Forgiveness", Maddy Makes Games (undated) ([article](https://maddymakesgames.com/articles/celeste_and_forgiveness/)): one developer's list of forgiveness techniques in one game; it gives few exact values.
 - Kieran Hicks, *Juicy Game Design: Exploring the Impact of Juiciness on the Player Experience*, PhD thesis, University of Lincoln, 2020 ([pdf](https://core.ac.uk/download/492524999.pdf)): lab studies (40, 32 and 36 participants) and one deployment; effects depended on implementation and genre. Most of the thesis was reviewed, not all of it.
 

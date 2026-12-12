@@ -20,7 +20,7 @@ Counts are in frames at a stated frame rate; at 60 frames per second one frame i
 
 ## What the choices do (practitioner accounts)
 
-- **Pre-hit cancels** make an attack easy to abandon: more forgiving play, and feints. **Post-hit-only cancels** commit the player until the hit lands. Williams describes *God of War* allowing many pre-hit cancels for accessibility, while its special moves cancel only after a hit, which he says limits lockdown loops and teaches risk against reward.
+- **Pre-hit cancels** make an attack easy to abandon: more forgiving play, and feints. **Post-hit-only cancels** commit the player until the hit lands. Williams describes *God of War* allowing many pre-hit cancels for accessibility, while its special moves cancel only after a hit, which Williams says limits lockdown loops and teaches risk against reward.
 - **Unsafe on block** is a common deliberate cost for large or combo-starting attacks (Wagar). A move that is unsafe even on hit usually needs another property, such as a knockdown, or it has no reason to be used.
 - **Infinite loops** appear when late parts of a combo can lead back to early parts. Wagar lists the usual levers: more recovery, less hitstun, more pushback.
 - **Hitstop** may matter a great deal to how a hit feels: Lin and colleagues ranked action games by an analysis of Steam player comments, compared the 8 highest and 8 lowest, and named hitstop, sound coherence and camera control as the most influential impact features (preprint, correlational). Hitstop also changes timing, so decide whether it pauses stun counters, cancel windows and buffers.

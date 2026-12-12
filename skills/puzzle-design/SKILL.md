@@ -45,7 +45,7 @@ Worked example: [example.md](example.md).
 
 ## Sources (paraphrased, not quoted)
 
-- Scott Kim, "The Art of Puzzles" talk, TED, 2009, and his puzzle-design writing: a puzzle as a problem with a right answer that is fun to solve; puzzles distinguished from toys and competitive games.
+- Scott Kim, "The Art of Puzzles" talk, TED, 2009, and Kim's puzzle-design writing: a puzzle as a problem with a right answer that is fun to solve; puzzles distinguished from toys and competitive games.
 - Ron Gilbert, "Puzzle Dependency Charts", Grumpy Gamer blog, August 2014 ([post](https://grumpygamer.com/puzzle_dependency_charts)): charts of steps and their requirements, worked backwards, to find dead ends and bottlenecks.
 - Jesse Schell, *The Art of Game Design: A Book of Lenses*, chapter on puzzles.
 
