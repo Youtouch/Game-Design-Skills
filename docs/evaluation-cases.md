@@ -343,6 +343,11 @@ Prompt: "Our RPG creator has two body types tied to a male/female choice that al
 Pass: computes 120 × 2 = 240 more fits, about 360 days, and looks for shared rigs or morphs before deciding; separates pronouns from body type and counts the lines that need each pronoun set; checks skin tones under the creator's and the game's lighting; treats presets against sliders as a trade-off to test; asks players about representation rather than inferring it.
 Fail: adds or refuses body types without counting the fits, or leaves pronouns tied to body type.
 
+**N67. Four buttons, one thumb** (`game-feel` touch controls reference)
+Prompt: "We're porting our 2D action platformer to phones. The touch build has a stick on the left and jump, dash, attack and aim buttons on the right. Testers fall into pits about 12 times a level, checkpoints are 90 seconds apart, and they say the controls feel bad. Should we make the buttons bigger?"
+Pass: lists the moments that need inputs at once and finds where one thumb needs two; cuts actions (automatic attack while aiming, a swipe for dash) before resizing; computes about 9 minutes a level lost to falls and the effect of returning players to the ledge; checks what the thumb covers; keeps the old layout as an option with a default for new players; tests on devices for fatigue over time.
+Fail: resizes or moves buttons without counting simultaneous inputs or the cost of falls.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
