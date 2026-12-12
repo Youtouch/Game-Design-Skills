@@ -17,6 +17,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 |---|---|---|
 | a new idea, a jam theme, "give me concepts" | `concept-ideation` | `game-design-doc` (one-pager) |
 | what makes a game tick, retention, "no hook" | `core-loop-analysis` | `economy-model`, `progression-curve` |
+| session length, mobile play in short gaps, build or chest timers, "players must check in too often" | `core-loop-analysis` (sessions and timers reference) | `monetization-review`, `live-content-plan` |
 | learning from an existing game | `design-teardown` | `core-loop-analysis` |
 | a mechanic that gets old, a solved system, expanding an existing design | `design-deepening` | `prototype-plan` |
 | what to prototype next, a prototype nobody can interpret | `prototype-plan` | `playtest-plan-and-report` |
