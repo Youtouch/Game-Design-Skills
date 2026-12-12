@@ -17,7 +17,7 @@ The research read these firsthand accounts; no fresh gameplay study was conducte
 
 ## Spatial craft attribution
 
-[The Metrics of Space: Molecule Design](https://www.gamedeveloper.com/design/the-metrics-of-space-molecule-design) is by Nassib Azar. Its graph vocabulary can inform a route model without proving an optimal path arrangement. Luke McMillan's [Tactical Level Design](https://www.gamedeveloper.com/design/the-metrics-of-space-tactical-level-design) primarily frames its sightline advice around FPS play; do not apply that ranking universally. His [Four Primary Metrics](https://www.gamedeveloper.com/design/the-rational-design-handbook-four-primary-metrics) includes illustrative modeling assumptions, not measured universal difficulty multipliers. These source families are distinct from official Ubisoft/Odyssey lessons, whose full content was not reviewed.
+[The Metrics of Space: Molecule Design](https://www.gamedeveloper.com/design/the-metrics-of-space-molecule-design) is by Nassib Azar. Its graph vocabulary can inform a route model without proving an optimal path arrangement. Luke McMillan's [Tactical Level Design](https://www.gamedeveloper.com/design/the-metrics-of-space-tactical-level-design) primarily frames its sightline advice around FPS play; do not apply that ranking universally. McMillan's [Four Primary Metrics](https://www.gamedeveloper.com/design/the-rational-design-handbook-four-primary-metrics) includes illustrative modeling assumptions, not measured universal difficulty multipliers. These source families are distinct from official Ubisoft/Odyssey lessons, whose full content was not reviewed.
 
 ## Participation and evidence
 
