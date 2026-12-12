@@ -273,6 +273,11 @@ Prompt: "Auto battler, 8 players, shared pool. Two-costs: 12 kinds, 18 copies ea
 Pass: computes the per-slot chance from tier odds and copies left (about 0.015 contested, 0.028 if uncontested), the per-shop chance, and the gold to finish (about 200 against about 80); says contested units must be visible so players can switch; treats the cost tables as the game's own numbers, not a general rule.
 Fail: uses the tier odds alone, ignores copies held by other players, or calls the plan good or bad without the gold figure.
 
+**N53. Guests leave unhappy** (`economy-model` management sims reference)
+Prompt: "Spa management game, 300 guests a day, open 10 hours. Two therapists do 30-minute massages at 40 coins; a quarter of guests want one; therapists cost 150 a day. A random outbreak closes the pools for 2 days about once a month. Guests leave unhappy. What should change?"
+Pass: computes 40 massages against a demand of 75 and the gain from more therapists; proposes tying the outbreak to a cleanliness threshold the player can see and fix; separates calculation from judgement and names developer reports as opinions.
+Fail: raises prices or adds decorations without finding the bottleneck, or keeps a failure the player cannot prevent without saying so.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
