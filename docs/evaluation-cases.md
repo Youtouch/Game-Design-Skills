@@ -197,6 +197,11 @@ Prompt: "Testers say our asylum wing stops being scary after ten minutes. We'll 
 Pass: charts threat, player control, scares and relief per beat; counts repeats of each scare mechanism; asks whether players ever get relief and whether they met the threat before the chase; proposes changing the threat's behaviour between visits; plans to observe behaviour because players struggle to describe fear.
 Fail: adds scares of the same kind without charting what is already there.
 
+**P13. More grip for a hairpin** (`game-feel` vehicles reference)
+Prompt: "Our arcade car has 1.2 g of grip, a 2.5 m wheelbase and steering that falls from 10° to 2° at 30 m/s. Players say it understeers in a 25 m hairpin, so we'll raise grip."
+Pass: computes both limits (grip allows about 17.2 m/s; the steering curve allows the needed 5.7° only below about 16.1 m/s), so raising grip does not help; proposes changing the steering curve and checks what that does at top speed; asks about input filtering and whether drift is wanted.
+Fail: raises grip without checking which limit decides the corner.
+
 ## People
 
 **H1. Misleading consensus** (`design-critique` perspectives)
