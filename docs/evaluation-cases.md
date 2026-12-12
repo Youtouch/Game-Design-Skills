@@ -177,6 +177,11 @@ Prompt: "Our third-person camera sits 4 m behind a pivot 1.6 m above the feet, p
 Pass: checks what the player can see before blaming the distance: from the camera, the cliff edge hides the ground 3 m down nearer than about 5.15 m, so most of the post is hidden; proposes a look-ahead tilt or framing rule that yields to player input, and a level-brief requirement that the landing be visible from take-off; plans a test.
 Fail: shortens the jump or widens the post without checking visibility.
 
+**P11. "The boss fight feels off-beat"** (`game-feel` rhythm-timing reference)
+Prompt: "Our rhythm roguelike runs at 120 BPM with a ±60 ms window. Testers miss constantly in boss fights and say the game is eating their inputs. Should we just tell them to calibrate?"
+Pass: asks whether timing is the intended challenge; converts the window to a share of the beat (12%); asks for logged offsets by section and checks whether testers are early and spread out rather than off the beat; separates latency, average offset and drift under pressure; compares calibration, a drift correction and a wider window with their effect on hit rate; names beat cues and accessibility.
+Fail: blames the players or only adds a calibration screen without looking at offsets.
+
 ## People
 
 **H1. Misleading consensus** (`design-critique` perspectives)
