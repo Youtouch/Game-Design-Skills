@@ -46,7 +46,7 @@ Not sure where to start? [game-design-companion](skills/game-design-companion/SK
 | [progression-curve](skills/progression-curve/SKILL.md) | design XP and power curves against time targets |
 | [loot-table-design](skills/loot-table-design/SKILL.md) | compute drop and collection waits, pity, and disclosure (with a [helper](skills/loot-table-design/reward_math.py)) |
 
-**Levels, encounters, puzzles, quests, story**
+**Levels, encounters, enemies, puzzles, quests, story**
 
 | Skill | Use it to |
 |---|---|
@@ -54,6 +54,7 @@ Not sure where to start? [game-design-companion](skills/game-design-companion/SK
 | [level-beat-chart](skills/level-beat-chart/SKILL.md) | chart pacing and demands for linear and nonlinear routes |
 | [level-metrics-sheet](skills/level-metrics-sheet/SKILL.md) | model routes, traversal, and sightlines; audit a layout ([spatial lessons](skills/level-metrics-sheet/spatial-reasoning.md)) |
 | [encounter-design](skills/encounter-design/SKILL.md) | design combat encounters with roles, arenas, waves, and a pressure check |
+| [enemy-design](skills/enemy-design/SKILL.md) | specify enemies and rosters: senses, states, attack timelines and punish windows, designed mistakes, intent signals |
 | [puzzle-design](skills/puzzle-design/SKILL.md) | prove solvability, find unintended solutions and soft-locks, write hint ladders |
 | [quest-design](skills/quest-design/SKILL.md) | structure quests and trace branch state for dead ends and lost content |
 | [narrative-design](skills/narrative-design/SKILL.md) | fit story to play: rules against fiction, delivery channels, choice structure and its content cost |
@@ -88,6 +89,7 @@ graph LR
   brief --> beats[level-beat-chart]
   brief --> metrics[level-metrics-sheet]
   brief --> enc[encounter-design]
+  enemy[enemy-design] --> enc
   brief --> puzzle[puzzle-design]
   brief --> quest[quest-design]
   gdd --> story[narrative-design]

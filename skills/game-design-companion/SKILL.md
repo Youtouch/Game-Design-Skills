@@ -36,6 +36,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | pacing of a level | `level-beat-chart` | — |
 | jumps, routes, sightlines, getting lost | `level-metrics-sheet` | — |
 | a combat fight | `encounter-design` | `feedback-and-readability` |
+| an enemy or boss, a roster, "the AI feels dumb" | `enemy-design` | `encounter-design` |
 | a puzzle or puzzle chain | `puzzle-design` | — |
 | quests, branching, consequences | `quest-design` | — |
 | story, lore, dialogue systems, story vs mechanics | `narrative-design` | `quest-design` |
