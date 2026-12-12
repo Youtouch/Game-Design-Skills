@@ -60,6 +60,7 @@ Not sure where to start? [game-design-companion](skills/game-design-companion/SK
 | [level-metrics-sheet](skills/level-metrics-sheet/SKILL.md) | model routes, traversal, and sightlines; audit a layout ([spatial lessons](skills/level-metrics-sheet/spatial-reasoning.md)) |
 | [encounter-design](skills/encounter-design/SKILL.md) | design combat encounters with roles, arenas, waves, and a pressure check |
 | [enemy-design](skills/enemy-design/SKILL.md) | specify enemies and rosters: senses, states, attack timelines and punish windows, designed mistakes, intent signals |
+| [companion-design](skills/companion-design/SKILL.md) | design allies, pets and escorts: job in play and story, burden, what it must never take from the player, rule bends, presence |
 | [puzzle-design](skills/puzzle-design/SKILL.md) | prove solvability, find unintended solutions and soft-locks, write hint ladders |
 | [procedural-generation](skills/procedural-generation/SKILL.md) | specify a generator's purpose, guarantees, intent metrics and expressive range; seeds and player evaluation |
 | [quest-design](skills/quest-design/SKILL.md) | structure quests and trace branch state for dead ends and lost content |
@@ -103,6 +104,7 @@ graph LR
   brief --> metrics[level-metrics-sheet]
   brief --> enc[encounter-design]
   enemy[enemy-design] --> enc
+  enemy --> comp[companion-design]
   brief --> puzzle[puzzle-design]
   brief --> pcg[procedural-generation]
   brief --> quest[quest-design]
