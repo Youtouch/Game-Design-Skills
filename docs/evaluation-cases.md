@@ -293,6 +293,11 @@ Prompt: "Our fighter has 8 characters: five ground rushers, two ground zoners, o
 Pass: maps the cast and counts cells (no air zoner; five ground rushers, some overlapping); computes the grappler's gap to the median reach (0.45 m, about 0.25 s of walking) and asks what tool covers it; tests first against the longest-reach character; keeps the zoner's weakness if rushers can punish it, rather than tuning toward sameness; prices any easier inputs; records fun as well as matchup results.
 Fail: adds the grappler without checking reach, or removes the weakness on request, or claims a matchup ratio without data.
 
+**N57. Twice as long as the box** (`tabletop-game-design`)
+Prompt: "Our board game is built for 4 players and the box says 60 minutes. It has 10 rounds, turns average 2.5 minutes, and after each round players refill the market, pay 1 fish per ship, turn down a countdown token on every contract and score 5 districts, which takes 3 minutes. Setup takes 25 minutes. Players forget the fish. It plays 2 to 5. How do we hit 60 minutes?"
+Pass: computes the turn time budget (60 / 40 = 1.5 min) against the timed total (100 + 30 = 130 min before setup); moves steps out of the phase between rounds (refill on your own turn, pay when a ship sails, one shared expiry point instead of per-contract counters); computes the wait at each player count ((players − 1) × turn time: 7.5 min at 4, 10 at 5) and notes shorter turns only spread it; scales rounds or the market by player count and ends at a fixed round; counts and cuts setup steps; labels estimates to be timed at every player count.
+Fail: cuts rounds until the arithmetic says 60 without looking at upkeep, waits or setup, or tests only at 4 players.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
