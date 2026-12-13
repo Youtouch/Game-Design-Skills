@@ -543,6 +543,11 @@ Prompt: "Our co-op firefighting board game runs 10 rounds with 4 actions per pla
 Pass: notes a 78% win rate against a target of about two wins per loss in a campaign (about 4 losses in 12, against about 2.6 expected now) and checks first games separately; shows that open hands let one person plan all 160 actions and offers hidden hands, a timer or owner-only actions with each one's cost to teaching; computes 2.25 flare-ups per game on average but about 15% of games with one or none, and spreads them through the deck; plans to log who proposes actions with strangers and mixed groups; says the sources are designers' accounts and essays, not measurements.
 Fail: tells players to stop quarterbacking, or only raises difficulty without addressing open information and flare-up spacing.
 
+**N107. A campaign most groups will fail** (`tabletop-game-design` legacy and campaign games reference)
+Prompt: "Our cooperative legacy board game has 12 chapters with two attempts each. Groups win 55% of attempts so far. We have 9 sealed boxes numbered 1 to 9 and 9 story cards numbered 1 to 9, and two boxes whose triggers fired in the same game in 6 of 20 tests. 14 of our 30 permanent upgrades unlock in chapters 1 to 3. What should change before we test the full campaign?"
+Pass: shows that wins are a share p of attempts, so 55% gives about 1.2 wins per loss against a target near two (p ≈ 67%), and that even then about 75% of groups lose some chapter twice, so the rule after a double loss is core content; separates the numbering of boxes and cards and adds an order rule for triggers that can fire together; spreads the 47% of permanent upgrades now in the first quarter; budgets about 17 games and 22 hours per full-campaign test group because flaws can surface about twelve games in; says the sources are designers' accounts, not measurements.
+Fail: only tunes difficulty, or plans tests that stop after the first few chapters.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
