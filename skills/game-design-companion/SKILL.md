@@ -30,6 +30,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | controls, jumping, camera, "feels floaty" | `game-feel` | `level-metrics-sheet` |
 | VR movement, teleport, snap turning, "testers feel sick in VR" | `game-feel` (VR comfort reference) | `accessibility-review`, `playtest-plan-and-report` |
 | touchscreen controls, mobile port, virtual sticks, gestures, "the controls feel bad on phones" | `game-feel` (touch controls reference) | `ui-and-hud`, `accessibility-review` |
+| motion controls, fitness game, exergame, dance or boxing game played with the body, VR workout, arm fatigue, "is this real exercise?", "players stop after a week" | `game-feel` (movement and fitness games reference) | `accessibility-review`, `playtest-plan-and-report` |
 | third-person or 3D camera, "the camera fights me", motion sickness | `game-feel` (camera-3d reference) | `accessibility-review`, `level-metrics-sheet` |
 | melee attacks, combos, cancels, "unsafe" or "can't punish" | `game-feel` (combat-timing reference) | `enemy-design`, `ability-kit-design` |
 | online lag, tick rate, netcode, rollback, peeker's advantage, "I died behind the wall" | `game-feel` (online latency reference) | `level-metrics-sheet`, `ranking-and-matchmaking` |
