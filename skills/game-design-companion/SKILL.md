@@ -52,6 +52,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | randomness, RNG, luck versus skill, input or output randomness, "it's all luck", how often the better player wins | `design-deepening` (randomness reference) | `feedback-and-readability`, `loot-table-design` |
 | rumble, vibration, haptics, adaptive or resistive triggers, "the controller never stops buzzing" | `feedback-and-readability` (haptics reference) | `game-feel`, `accessibility-review` |
 | HUD, menus, settings screens, navigation | `ui-and-hud` | `accessibility-review` |
+| options menu, graphics settings, presets, settings before the first scene, "players can't find the subtitles setting", "every change needs a restart" | `ui-and-hud` (settings screens reference) | `accessibility-review`, `game-feel` |
 | health bars, damage numbers, diegetic or no HUD, "players can't tell if a hit landed", "players die without knowing they were low" | `ui-and-hud` (status display reference) | `feedback-and-readability`, `accessibility-review` |
 | sound, music, cluttered mix, "play by sound" | `audio-design` | `feedback-and-readability` |
 | adaptive or interactive music, combat music, music layers, stingers, music repeats too often | `audio-design` (adaptive music reference) | `feedback-and-readability`, `level-beat-chart` |
