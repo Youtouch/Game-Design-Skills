@@ -593,6 +593,11 @@ Prompt: "Our falling-block game has a 10-wide, 20-row board and seven pieces dra
 Pass: computes about a 1% chance that the long piece misses the next 30 draws and about 1.4 such gaps per 1,000-piece game, against a cap of 12 with a bag of seven; computes about 0.33 s to land against about 0.47 s to reach the wall with held movement, so top speed is unplayable unless meant as an end; adds a second rotate direction; notes the cap wastes big attacks and suggests warning plus a higher or no cap, tested for abrupt endings; says the evidence is two laboratory studies, a preprint simulation and developer accounts.
 Fail: only lowers the top speed without checking the controls, or calls the random gaps fair because piece frequencies are even.
 
+**N117. Is it really exercise?** (`game-feel` movement and fitness games reference)
+Prompt: "Our camera-based fitness adventure has about 400 overhead arm raises held 2 seconds each in a 30-minute session, menus at the top of the screen, and difficulty that rises when heart rate is under 70% of predicted maximum. We want to say it gives moderate exercise and keeps players exercising; the suggested routine is 20 minutes three times a week, and each tester has played one 20-minute session. What should change?"
+Pass: computes about 13 of 30 minutes (44%) with arms raised and moves frequent actions to mid-height with gestures from the resting arm; warns that heart rate can match walking while energy use stays far lower, and asks for an energy measure before the claim; computes 60 minutes a week against the 90 to 180 minutes some reviewers suggest; asks for a home test of several weeks because use falls and early leads shrink; says the evidence is reviews, small experiments, one months-long trial and expert-checked guidelines.
+Fail: accepts heart rate as proof of moderate exercise, or judges retention from one session.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
