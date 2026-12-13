@@ -573,6 +573,11 @@ Prompt: "Our rooftop runner starts at 8 m/s and gains 0.05 m/s each second up to
 Pass: computes jump reach from 6.4 m to 12.8 m, shows a 12 m gap generated before a crate becomes impossible at 12.8 m/s and generates from the slowest arrival speed; computes warning time halving from 2.5 s to 1.25 s and offers view or placement changes before lowering the cap; computes that the median run covers about 411 m and 2,000 m needs about 165 s, so moves early goals within normal play; plans rest after a maximum number of challenges and a warm-up after restarts; says the evidence is developer accounts and one small preliminary study.
 Fail: makes all gaps smaller, or slows the whole game, without tying generation to current speed.
 
+**N113. The easy level nobody finished** (`puzzle-design` block-pushing and grid puzzles reference)
+Prompt: "Our box-pushing game has 30 levels in three areas, and all 10 in area 1 are required. Testers' median times for levels 6 to 10 are 3, 4, 31, 6 and 9 minutes; I rated level 8 easy since its board is small. A tester skipped level 17's trick by going the long way round, and level 22 needs 40 moves of setup before each attempt with restart only. What should change?"
+Pass: notes level 8 takes about 10 times level 6 despite its small board, looks at pushes away from the goals rather than size, and moves or marks it optional; computes that at 90% completion per level about 35% reach area 2 with 10 required levels and about 48% with 7; blocks the level 17 bypass, re-checks solvability and keeps the bypass as a variant; computes 200 against 30 repeated moves over five attempts and adds undo with undoable restart; says the difficulty evidence is one *Sokoban* study and the rest developer accounts.
+Fail: reorders levels by board size or box count, or removes the bypass without re-checking the level.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
