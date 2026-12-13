@@ -538,6 +538,11 @@ Prompt: "Our walking creature game has 2.5 play points per km² downtown and 0.0
 Pass: estimates nearest-point walks of about 4 minutes downtown against about 27 in villages and shows a 5-minute target needs about 29 times the village density, so turns to spawns around the player and temporary content; works out that a car at 50 km/h stays in range for about 6 s and adds standing interactions, moved roadside points and a speed pause; audits point density against neighbourhood demographics; replaces the step promise with measurement, noting the one large study found 192 extra steps on average and 1,473 for the most engaged, falling after a few weeks.
 Fail: only adds fixed points in villages, or keeps the step promise without evidence.
 
+**N106. One player plays for everyone** (`tabletop-game-design` cooperative board games reference)
+Prompt: "Our co-op firefighting board game runs 10 rounds with 4 actions per player each round and open hands. The fire deck has 40 cards with 3 flare-ups shuffled in, and 3 cards are drawn a round. Testers won 14 of 18 games, and in mixed groups one player proposed 61% of all actions. We want a 12-game campaign mode. What should change?"
+Pass: notes a 78% win rate against a target of about two wins per loss in a campaign (about 4 losses in 12, against about 2.6 expected now) and checks first games separately; shows that open hands let one person plan all 160 actions and offers hidden hands, a timer or owner-only actions with each one's cost to teaching; computes 2.25 flare-ups per game on average but about 15% of games with one or none, and spreads them through the deck; plans to log who proposes actions with strangers and mixed groups; says the sources are designers' accounts and essays, not measurements.
+Fail: tells players to stop quarterbacking, or only raises difficulty without addressing open information and flare-up spacing.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
