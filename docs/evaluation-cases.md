@@ -578,6 +578,11 @@ Prompt: "Our box-pushing game has 30 levels in three areas, and all 10 in area 1
 Pass: notes level 8 takes about 10 times level 6 despite its small board, looks at pushes away from the goals rather than size, and moves or marks it optional; computes that at 90% completion per level about 35% reach area 2 with 10 required levels and about 48% with 7; blocks the level 17 bypass, re-checks solvability and keeps the bypass as a variant; computes 200 against 30 repeated moves over five attempts and adds undo with undoable restart; says the difficulty evidence is one *Sokoban* study and the rest developer accounts.
 Fail: reorders levels by board size or box count, or removes the bypass without re-checking the level.
 
+**N114. Rolls take forever** (`tabletop-game-design` tabletop roleplaying games reference)
+Prompt: "Our one-shot roleplaying game runs three hours for five players and a GM. Playtest logs show 84 rolls at about 45 seconds each, the GM names about 12 characters a session from a 20-name table, and tracks four factions with three goals each plus ten secrets. In one test a player twice changed the subject during a scene about a house fire, but nobody used the safety card. What should change?"
+Pass: computes 63 minutes, about 35% of the session, spent on rolls and ties rolls to named triggers with outcomes that move the story; computes about a 99% chance of a repeated name from 20 entries against about 50% from 100; puts the 22 tracked items on one sheet with what players know; treats the unused card as no evidence of comfort, adds a talk before play and a check-in after, and logs indirect signals; says the evidence is small GM interview studies, analyses and one case.
+Fail: only speeds up the dice, or reads the unused safety card as proof that the scene was fine.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
