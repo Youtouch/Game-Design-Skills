@@ -553,6 +553,11 @@ Prompt: "Our 30-hour action RPG is tuned from level 1 to 60, and player damage g
 Pass: computes that a level-60 player deals about 17.8 times level-1 damage, so an opening enemy that took 12 hits now takes about 1 while a final enemy takes 18, and proposes matching enemy level to the player before the cycle multiplier; notes the multiplier compounds to about 5 times by the fourth cycle and asks for a cap or a record; shows one run sees about 73% of content and two about 87%, and suggests choosing the branch at the start of NG+; plans to test the 12 sequences with a fully carried character; says the sources are developer interviews, not player data.
 Fail: only raises the multiplier, or ignores what carries over.
 
+**N109. Subtitles after the cold open** (`ui-and-hud` settings screens reference)
+Prompt: "Our action game has 84 settings in five tabs: Graphics 38, Controls 22, Gameplay 10, Audio 9, Accessibility 5. Subtitles sit under Gameplay, Interface, Text. A new game opens with a four-minute cold open full of dialogue, and pause is locked until it ends. 14 graphics options need a 45-second restart, and the graphics list does not loop. Review the settings."
+Pass: shows that a player who needs subtitles misses the whole opening and then needs six selections, and adds a first-launch screen or accessible defaults; computes 4.5 minutes of restarts for six restart changes and asks for live changes, marked restarts, previews and cost bars; notes 37 presses to the last graphics option against 1 with looping and adds a preset and sub-groups; suggests vision, hearing and movement presets that set options across tabs; says the sources are guidelines and accounts, with one thesis read only as an abstract.
+Fail: only renames tabs, or moves subtitles without fixing access before the cold open.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
