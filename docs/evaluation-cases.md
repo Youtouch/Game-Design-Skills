@@ -568,6 +568,11 @@ Prompt: "Our daily game: guess a five-letter word in six tries. The answer is dr
 Pass: splits the answer list from the accepted guesses, computes that 80% of days now draw an unknown word and that 2,100 known non-plural answers last about 5.75 years; shows that seven _ATCH answers with four guesses left give about a 57% chance to a player guessing only candidates, and counts and spaces such families; computes 30-day streak survival falling from about 64% to 55% with three days at four times the failure rate and schedules hard answers apart; screens dates and second meanings; says the evidence is talks, interviews and one small study, mostly about one publisher.
 Fail: only shrinks the dictionary, or adds hints without changing which words can be answers.
 
+**N112. The gap was impossible** (`procedural-generation` endless runners reference)
+Prompt: "Our rooftop runner starts at 8 m/s and gains 0.05 m/s each second up to 16 m/s. Jumps last 0.8 s in the air, crates cost 20% of speed, hazards appear 20 m ahead, the median run is 45 seconds and the first mission is to reach 2,000 m. Players say some gaps are impossible, the end feels unfair and the first mission takes forever. What should change?"
+Pass: computes jump reach from 6.4 m to 12.8 m, shows a 12 m gap generated before a crate becomes impossible at 12.8 m/s and generates from the slowest arrival speed; computes warning time halving from 2.5 s to 1.25 s and offers view or placement changes before lowering the cap; computes that the median run covers about 411 m and 2,000 m needs about 165 s, so moves early goals within normal play; plans rest after a maximum number of challenges and a warm-up after restarts; says the evidence is developer accounts and one small preliminary study.
+Fail: makes all gaps smaller, or slows the whole game, without tying generation to current speed.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
