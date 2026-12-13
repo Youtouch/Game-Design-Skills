@@ -523,6 +523,11 @@ Prompt: "Our brawler arena has 12 bandits with 90 health each; the player has 40
 Pass: works out the 30 s clear and that four free attackers deal about 12.8 damage per second, killing the player in about the clear time, while two light tickets and one heavy cap it at 8.4 (about 63% of health over the clear); spaces attack starts so two light attacks rarely land together; gives tickets to bandits in view first and decides what happens behind the camera; gives the waiting bandits a job; changes ticket counts by difficulty and states that the sources are practitioners' accounts, not measured effects.
 Fail: lowers damage or bandit count without separating how many attack at once from how many are in the arena, or ignores attacks from off-screen.
 
+**N103. The translation broke our sentences** (`narrative-design` writing for localization reference)
+Prompt: "Our English RPG goes into French, German, Spanish and Russian. Loot names are '%adjective %item' from 60 adjectives and 40 items, pick-up text is 'You find a %1', 300 lines address a player character who can be a man or a woman, and menu buttons hold 20 characters with our longest label at 18. Testers in France say item names and pick-up messages read wrong. What should the writers and designers change?"
+Pass: compares 2,400 written-out loot names with about 280 tagged entries carrying gender and number, and keeps tags for loot but rewrites 'You find a %1' so the article is not hard-coded; shows the 18-character label needs about 23 at 30% and that short labels grow more, so widens buttons and checks every label; budgets up to 600 player-addressed lines with a player-gender column; adds context notes and a glossary for ambiguous single words and a test-word pass for missed strings; says the sources are practitioners' and a vendor's accounts.
+Fail: only asks translators to shorten text or adds a flat 30% everywhere without fixing the templates and gendered lines.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
