@@ -20,6 +20,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | session length, mobile play in short gaps, build or chest timers, "players must check in too often" | `core-loop-analysis` (sessions and timers reference) | `monetization-review`, `live-content-plan` |
 | farming game, life sim, cozy game, real-time clock, "the days feel like chores" | `core-loop-analysis` (farming and daily-life sims reference) | `economy-model`, `playtest-plan-and-report` |
 | minigames, side activities, a card game or fishing inside a bigger game, "the minigame is the best way to make money" | `core-loop-analysis` (minigames reference) | `economy-model`, `card-game-design` |
+| photography game, camera as the main action, photo scoring or grading, photo mode, "the game rated my best photo badly", wrong subject detected in a photo | `core-loop-analysis` (photography games and photo modes reference) | `feedback-and-readability`, `progression-curve` |
 | learning from an existing game | `design-teardown` | `core-loop-analysis` |
 | a mechanic that gets old, a solved system, expanding an existing design | `design-deepening` | `prototype-plan` |
 | what to prototype next, a prototype nobody can interpret | `prototype-plan` | `playtest-plan-and-report` |

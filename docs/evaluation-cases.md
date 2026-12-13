@@ -583,6 +583,11 @@ Prompt: "Our one-shot roleplaying game runs three hours for five players and a G
 Pass: computes 63 minutes, about 35% of the session, spent on rolls and ties rolls to named triggers with outcomes that move the story; computes about a 99% chance of a repeated name from 20 entries against about 50% from 100; puts the 22 tracked items on one sheet with what players know; treats the unused card as no evidence of comfort, adds a talk before play and a check-in after, and logs indirect signals; says the evidence is small GM interview studies, analyses and one case.
 Fail: only speeds up the dice, or reads the unused safety card as proof that the scene was fine.
 
+**N115. The game hated my best photo** (`core-loop-analysis` photography games and photo modes reference)
+Prompt: "In our on-rails creature photography game, a photo scores up to 40 for size, 30 for facing and 30 for being centred, plus 500 if the creature is asleep. Each of 12 creatures needs a 200-point photo to open the next course, and the album keeps one photo per creature. Testers take about 480 photos per course, and 34 of 200 photos aimed at a creature were tagged as something else. Testers say their best shots score badly. What should change?"
+Pass: shows any sleeping photo beats every awake one, so one composition decides each creature, and rescales the bonus or makes poses separate goals; computes 12 of 480 kept (2.5%) and adds extra slots and a chosen favourite; computes a 17% mistag rate and about an 11% chance that all 12 required photos tag correctly, and picks the subject from the focus point; names the motivation (task or expression) before changing the score; says the evidence is developer accounts and one exploratory review.
+Fail: only lowers the 200-point threshold, which keeps the dominant pose and the mistagging.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
