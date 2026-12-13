@@ -518,6 +518,11 @@ Prompt: "Our vertical shmup's field is 480 px wide. The ship sprite is 32 px wid
 Pass: works out that ring gaps admit the hit circle beyond about 46 px from the turret but the whole sprite only beyond about 153 px, so the hit area must be shown; shows the ship needs only 6 px to dodge an aimed shot but reaches the wall after 1.6 s while fired shots stay in flight 1.5 s, so a 4 s burst traps players and should be shortened or broken by pauses; changes the stage 3 bullet colours away from the background, explosions and pickups; plans deaths and bombs per pattern with the hit-area display on and off.
 Fail: only slows the bullets or thins the ring without checking the gaps against the hit area and the burst against the field width.
 
+**N102. Ganged up on** (`encounter-design` crowd combat reference)
+Prompt: "Our brawler arena has 12 bandits with 90 health each; the player has 400 health and deals 45 damage per second. Light attacks deal 20 every 2.5 s and land 40% of the time, heavies 40 every 5 s and land 25%. About four bandits can reach the player at once and any of them may attack. Players say they die to hits they never saw coming. How many should attack at once?"
+Pass: works out the 30 s clear and that four free attackers deal about 12.8 damage per second, killing the player in about the clear time, while two light tickets and one heavy cap it at 8.4 (about 63% of health over the clear); spaces attack starts so two light attacks rarely land together; gives tickets to bandits in view first and decides what happens behind the camera; gives the waiting bandits a job; changes ticket counts by difficulty and states that the sources are practitioners' accounts, not measured effects.
+Fail: lowers damage or bandit count without separating how many attack at once from how many are in the arena, or ignores attacks from off-screen.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)

@@ -113,6 +113,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | turn-based RPG battles, party commands, weaknesses and extra turns, MP across a dungeon, "every battle is just attack" | `encounter-design` (turn-based party battles reference) | `enemy-design`, `balance-table-check` |
 | tower defense, waves, tower costs, "enemies always leak on wave 2" | `encounter-design` (tower defense reference) | `economy-model`, `balance-table-check` |
 | shoot 'em up, shmup, bullet hell, bullet patterns, hitbox, bombs, "there was no way through" | `encounter-design` (shoot 'em ups reference) | `feedback-and-readability`, `difficulty-matrix` |
+| beat 'em up, brawler, hack-and-slash crowds, attack tokens or tickets, enemies taking turns, "I got hit from behind" | `encounter-design` (crowd combat reference) | `enemy-design`, `game-feel` |
 | an enemy or boss, a roster, "the AI feels dumb" | `enemy-design` | `encounter-design` |
 | stealth, guards, detection, "I got spotted and don't know why" | `enemy-design` (stealth reference) | `feedback-and-readability`, `level-metrics-sheet` |
 | boss fights, phases, "the boss is unfair" | `enemy-design` (bosses reference) | `encounter-design`, `difficulty-matrix` |
