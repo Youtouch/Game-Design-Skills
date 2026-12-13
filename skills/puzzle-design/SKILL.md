@@ -15,7 +15,7 @@ A puzzle is a problem with a right answer (one or several) that is satisfying to
 
 ## Procedure
 
-1. **Write the rules as the player must understand them.** Separate rules the game has taught, rules the player must discover here, and rules the player must never need. A puzzle that depends on an untaught, undiscoverable rule is a guess, not a puzzle.
+1. **Write the rules as the player must understand them.** Separate rules the game has taught, rules the player must discover here, and rules the player must never need. A puzzle that depends on an untaught, undiscoverable rule is a guess, not a puzzle. In word games the vocabulary the player must know is part of the rules: [word games](word-games.md) (answer and guess lists, familiar answers, second meanings, counting solutions, misdirection, daily play).
 2. **Prove solvability.** Trace a solution from the initial state. For small state spaces, enumerate every state; for larger ones, look for invariants (parity, conservation, ordering) that make goals impossible. A designer's redesign can silently break solvability; re-prove after every rule or layout change.
 3. **List all solutions.** Enumerate or argue which other answers exist. Unintended solutions are not defects by default: decide whether each is welcome (an alternate insight), harmless, or a bypass of the intended inference.
 4. **Measure the search space.** If the player can try every option faster than they can reason, the puzzle teaches trial and error. Shrink the space by teaching, or make attempts costly or informative so reasoning pays off. Cost should not be punishing for its own sake. For games where the player deduces facts and the game checks the answers, see [deduction games](deduction.md).

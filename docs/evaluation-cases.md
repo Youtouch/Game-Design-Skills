@@ -563,6 +563,11 @@ Prompt: "Our 60-minute escape room takes 2 to 6 players. Nine puzzles form one c
 Pass: shows the chain needs 60 minutes with one puzzle open at a time, so large teams wait and no team has slack; regroups into paths and computes about 24 minutes for three or more players against about 42 for a pair, then fills the hour and plans earlier hints for pairs; computes that at 95% per item only about 49% of teams find all fourteen hidden items and cuts or marks them; moves hints to a screen or in-character device that teams can ask for; says the evidence is an enthusiast survey and practitioners' accounts.
 Fail: only shortens the puzzles or adds a hint limit.
 
+**N111. Nobody knew that word** (`puzzle-design` word games reference)
+Prompt: "Our daily game: guess a five-letter word in six tries. The answer is drawn at random from the same 12,000-word dictionary that checks guesses. Testers marked only 2,400 words as known, 300 of them plurals. Players complain about obscure answers, broken streaks on words like _ATCH, and a holiday answer that matched the holiday. What should change?"
+Pass: splits the answer list from the accepted guesses, computes that 80% of days now draw an unknown word and that 2,100 known non-plural answers last about 5.75 years; shows that seven _ATCH answers with four guesses left give about a 57% chance to a player guessing only candidates, and counts and spaces such families; computes 30-day streak survival falling from about 64% to 55% with three days at four times the failure rate and schedules hard answers apart; screens dates and second meanings; says the evidence is talks, interviews and one small study, mostly about one publisher.
+Fail: only shrinks the dictionary, or adds hints without changing which words can be answers.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
