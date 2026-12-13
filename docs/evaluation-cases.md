@@ -548,6 +548,11 @@ Prompt: "Our cooperative legacy board game has 12 chapters with two attempts eac
 Pass: shows that wins are a share p of attempts, so 55% gives about 1.2 wins per loss against a target near two (p ≈ 67%), and that even then about 75% of groups lose some chapter twice, so the rule after a double loss is core content; separates the numbering of boxes and cards and adds an order rule for triggers that can fire together; spreads the 47% of permanent upgrades now in the first quarter; budgets about 17 games and 22 hours per full-campaign test group because flaws can surface about twelve games in; says the sources are designers' accounts, not measurements.
 Fail: only tunes difficulty, or plans tests that stop after the first few chapters.
 
+**N108. The second run is a walkover** (`progression-curve` new game plus reference)
+Prompt: "Our 30-hour action RPG is tuned from level 1 to 60, and player damage grows 5% per level. New game plus keeps level, gear and abilities and multiplies enemy health and damage by 1.5 each cycle. 40% of the content is in three exclusive branches near the end. Twelve early scripted sequences assume no double jump, which carries over. Testers say NG+ is boring. What should change?"
+Pass: computes that a level-60 player deals about 17.8 times level-1 damage, so an opening enemy that took 12 hits now takes about 1 while a final enemy takes 18, and proposes matching enemy level to the player before the cycle multiplier; notes the multiplier compounds to about 5 times by the fourth cycle and asks for a cap or a record; shows one run sees about 73% of content and two about 87%, and suggests choosing the branch at the start of NG+; plans to test the 12 sequences with a fully carried character; says the sources are developer interviews, not player data.
+Fail: only raises the multiplier, or ignores what carries over.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
