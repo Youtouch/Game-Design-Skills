@@ -588,6 +588,11 @@ Prompt: "In our on-rails creature photography game, a photo scores up to 40 for 
 Pass: shows any sleeping photo beats every awake one, so one composition decides each creature, and rescales the bonus or makes poses separate goals; computes 12 of 480 kept (2.5%) and adds extra slots and a chosen favourite; computes a 17% mistag rate and about an 11% chance that all 12 required photos tag correctly, and picks the subject from the focus point; names the motivation (task or expression) before changing the score; says the evidence is developer accounts and one exploratory review.
 Fail: only lowers the 200-point threshold, which keeps the dominant pose and the mistagging.
 
+**N116. Nobody can reach the wall** (`puzzle-design` falling-block puzzles reference)
+Prompt: "Our falling-block game has a 10-wide, 20-row board and seven pieces drawn independently at random. At top speed a piece falls one row per frame at 60 fps. Held movement waits 16 frames, then repeats every 6; pieces enter in column 4. There is one rotate button, and versus attacks are capped at 4 rows. Testers call the long-piece waits unfair, top speed impossible and big combos pointless. What should change?"
+Pass: computes about a 1% chance that the long piece misses the next 30 draws and about 1.4 such gaps per 1,000-piece game, against a cap of 12 with a bag of seven; computes about 0.33 s to land against about 0.47 s to reach the wall with held movement, so top speed is unplayable unless meant as an end; adds a second rotate direction; notes the cap wastes big attacks and suggests warning plus a higher or no cap, tested for abrupt endings; says the evidence is two laboratory studies, a preprint simulation and developer accounts.
+Fail: only lowers the top speed without checking the controls, or calls the random gaps fair because piece frequencies are even.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
