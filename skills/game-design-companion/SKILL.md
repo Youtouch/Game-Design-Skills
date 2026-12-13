@@ -94,6 +94,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | 4X or grand strategy late game, victory conditions, "the last hours are just clicking end turn" | `progression-curve` (strategy endgames reference) | `social-play-design`, `telemetry-plan` |
 | skill, talent or tech trees, builds, respec, "everyone takes the same build" | `progression-curve` (skill trees reference) | `ability-kit-design`, `telemetry-plan` |
 | roguelike or roguelite runs, permanent unlocks, "too grindy between runs" | `progression-curve` (run-based reference) | `procedural-generation`, `difficulty-matrix` |
+| new game plus, NG+, second playthrough, carrying gear into a replay, "the second run is too easy" | `progression-curve` (new game plus reference) | `difficulty-matrix`, `narrative-design` |
 | a new level, blockout readiness | `level-brief` | `level-beat-chart`, `level-metrics-sheet` |
 | match-3 or tile puzzle levels, move limits, blockers, pass rates, "players quit at level 44" | `level-brief` (match-3 levels reference) | `telemetry-plan`, `monetization-review` |
 | one gimmick per level, kishōtenketsu, introduce-develop-twist-conclude, platformer course ideas, "the level runs out of ideas" | `level-brief` (one-idea courses reference) | `mechanic-introduction-plan`, `level-metrics-sheet` |
