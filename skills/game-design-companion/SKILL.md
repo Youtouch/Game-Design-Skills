@@ -130,6 +130,7 @@ Ask, or infer and state: what is being decided, for whom, at what stage, under w
 | mystery or detective game, deducing identities, "players just guess", knowledge as progress | `puzzle-design` (deduction games reference) | `narrative-design`, `level-metrics-sheet` |
 | time loop, repeating day, knowledge carries over, "repeating the same steps every loop" | `puzzle-design` (time loops reference) | `narrative-design`, `quest-design` |
 | escape room, puzzle room against a clock, game master hints, meta puzzle, "half the team stands around", "too much searching" | `puzzle-design` (escape rooms reference) | `social-play-design`, `educational-game-design` |
+| word game, daily word puzzle, guess-the-word, word list, letter set, grouping puzzle, red herring words, "nobody knew that word", "today's word broke my streak" | `puzzle-design` (word games reference) | `procedural-generation`, `telemetry-plan` |
 | generated levels, dungeons, items or worlds; "samey" generated content | `procedural-generation` | `level-metrics-sheet` |
 | levels built from hand-made rooms or chunks, room templates, "some generated levels are over instantly", enemy placement in generated levels | `procedural-generation` (assembled levels reference) | `level-metrics-sheet`, `encounter-design` |
 | quests, branching, consequences | `quest-design` | — |
