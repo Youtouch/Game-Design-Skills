@@ -558,6 +558,11 @@ Prompt: "Our action game has 84 settings in five tabs: Graphics 38, Controls 22,
 Pass: shows that a player who needs subtitles misses the whole opening and then needs six selections, and adds a first-launch screen or accessible defaults; computes 4.5 minutes of restarts for six restart changes and asks for live changes, marked restarts, previews and cost bars; notes 37 presses to the last graphics option against 1 with looping and adds a preset and sub-groups; suggests vision, hearing and movement presets that set options across tabs; says the sources are guidelines and accounts, with one thesis read only as an abstract.
 Fail: only renames tabs, or moves subtitles without fixing access before the cold open.
 
+**N110. Half the team stands around** (`puzzle-design` escape rooms reference)
+Prompt: "Our 60-minute escape room takes 2 to 6 players. Nine puzzles form one chain, each about 6 minutes, then a 6-minute final puzzle. Fourteen hidden items must be found, and the game master walks in to give hints. Big groups say they were bored and pairs run out of time. What should change?"
+Pass: shows the chain needs 60 minutes with one puzzle open at a time, so large teams wait and no team has slack; regroups into paths and computes about 24 minutes for three or more players against about 42 for a pair, then fills the hour and plans earlier hints for pairs; computes that at 95% per item only about 49% of teams find all fourteen hidden items and cuts or marks them; moves hints to a screen or in-character device that teams can ask for; says the evidence is an enthusiast survey and practitioners' accounts.
+Fail: only shortens the puzzles or adds a hint limit.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
