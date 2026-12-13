@@ -528,6 +528,11 @@ Prompt: "Our English RPG goes into French, German, Spanish and Russian. Loot nam
 Pass: compares 2,400 written-out loot names with about 280 tagged entries carrying gender and number, and keeps tags for loot but rewrites 'You find a %1' so the article is not hard-coded; shows the 18-character label needs about 23 at 30% and that short labels grow more, so widens buttons and checks every label; budgets up to 600 player-addressed lines with a player-gender column; adds context notes and a glossary for ambiguous single words and a test-word pass for missed strings; says the sources are practitioners' and a vendor's accounts.
 Fail: only asks translators to shorten text or adds a flat 30% everywhere without fixing the templates and gendered lines.
 
+**N104. It's all luck** (`design-deepening` randomness reference)
+Prompt: "Our one-on-one card game uses 30-card decks with 3 copies of a two-cost card most decks need early; players see 5 cards to start and 7 by their second turn. A common card deals 1 to 6 random damage to a target chosen first. Our best-of-three final is often won by the weaker finalist, who wins about 40% of single games, and new players say the game is all luck. Should we remove the random damage?"
+Pass: computes about a 43% chance of the key card in the opening hand and 56% by turn two; shows the stronger finalist wins a best of three about 65% of the time and that longer series add little; separates input from output randomness and offers showing the damage before targeting, while noting that practitioners prefer input randomness but one small study found lower satisfaction with its input randomness, so both should be tested; checks rating-band win rates and asks losers to explain losses before blaming randomness.
+Fail: removes all randomness or lengthens the final without computing how often luck decides, or treats the "all luck" complaint as proof.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
