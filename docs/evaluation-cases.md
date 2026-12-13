@@ -533,6 +533,11 @@ Prompt: "Our one-on-one card game uses 30-card decks with 3 copies of a two-cost
 Pass: computes about a 43% chance of the key card in the opening hand and 56% by turn two; shows the stronger finalist wins a best of three about 65% of the time and that longer series add little; separates input from output randomness and offers showing the damage before targeting, while noting that practitioners prefer input randomness but one small study found lower satisfaction with its input randomness, so both should be tested; checks rating-band win rates and asks losers to explain losses before blaming randomness.
 Fail: removes all randomness or lengthens the final without computing how often luck decides, or treats the "all luck" complaint as proof.
 
+**N105. Nothing to do out here** (`level-metrics-sheet` location-based games reference)
+Prompt: "Our walking creature game has 2.5 play points per km² downtown and 0.05 in outlying villages; points have a 40 m interaction radius and were taken from a public map of landmarks and businesses. Village players say there's nothing to do, we've had reports of people playing while driving, and our pitch promises 2,000 extra steps a day. What should we change before the wide launch?"
+Pass: estimates nearest-point walks of about 4 minutes downtown against about 27 in villages and shows a 5-minute target needs about 29 times the village density, so turns to spawns around the player and temporary content; works out that a car at 50 km/h stays in range for about 6 s and adds standing interactions, moved roadside points and a speed pause; audits point density against neighbourhood demographics; replaces the step promise with measurement, noting the one large study found 192 extra steps on average and 1,473 for the most engaged, falling after a few weeks.
+Fail: only adds fixed points in villages, or keeps the step promise without evidence.
+
 ## Rules and state
 
 **S1. Parity trap** (`puzzle-design`)
